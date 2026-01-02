@@ -1,0 +1,75 @@
+2025-06-19 14:15:09 [Debug] Registered model binder providers, in the following order: ["Microsoft.AspNetCore.Mvc.ModelBinding.Binders.BinderTypeModelBinderProvider", "Microsoft.AspNetCore.Mvc.ModelBinding.Binders.ServicesModelBinderProvider", "Microsoft.AspNetCore.Mvc.ModelBinding.Binders.BodyModelBinderProvider", "Microsoft.AspNetCore.Mvc.ModelBinding.Binders.HeaderModelBinderProvider", "Microsoft.AspNetCore.Mvc.ModelBinding.Binders.FloatingPointTypeModelBinderProvider", "Microsoft.AspNetCore.Mvc.ModelBinding.Binders.EnumTypeModelBinderProvider", "Microsoft.AspNetCore.Mvc.ModelBinding.Binders.DateTimeModelBinderProvider", "Microsoft.AspNetCore.Mvc.ModelBinding.Binders.SimpleTypeModelBinderProvider", "Microsoft.AspNetCore.Mvc.ModelBinding.Binders.CancellationTokenModelBinderProvider", "Microsoft.AspNetCore.Mvc.ModelBinding.Binders.ByteArrayModelBinderProvider", "Microsoft.AspNetCore.Mvc.ModelBinding.Binders.FormFileModelBinderProvider", "Microsoft.AspNetCore.Mvc.ModelBinding.Binders.FormCollectionModelBinderProvider", "Microsoft.AspNetCore.Mvc.ModelBinding.Binders.KeyValuePairModelBinderProvider", "Microsoft.AspNetCore.Mvc.ModelBinding.Binders.DictionaryModelBinderProvider", "Microsoft.AspNetCore.Mvc.ModelBinding.Binders.ArrayModelBinderProvider", "Microsoft.AspNetCore.Mvc.ModelBinding.Binders.CollectionModelBinderProvider", "Microsoft.AspNetCore.Mvc.ModelBinding.Binders.ComplexObjectModelBinderProvider"]
+2025-06-19 14:15:09 [Debug] Hosting starting
+2025-06-19 14:15:09 [Information] User profile is available. Using '"C:\Users\Symbios\AppData\Local\ASP.NET\DataProtection-Keys"' as key repository and Windows DPAPI to encrypt keys at rest.
+2025-06-19 14:15:09 [Debug] Reading data from file '"C:\Users\Symbios\AppData\Local\ASP.NET\DataProtection-Keys\key-c3e730c3-0386-4715-a6cd-3669e39caa9f.xml"'.
+2025-06-19 14:15:09 [Debug] Reading data from file '"C:\Users\Symbios\AppData\Local\ASP.NET\DataProtection-Keys\key-de31df2a-cbfe-400c-a3cd-5d390904cfcb.xml"'.
+2025-06-19 14:15:09 [Debug] Reading data from file '"C:\Users\Symbios\AppData\Local\ASP.NET\DataProtection-Keys\key-e179bf94-bb6e-4690-b010-e2ff1ca923fd.xml"'.
+2025-06-19 14:15:09 [Debug] Found key {c3e730c3-0386-4715-a6cd-3669e39caa9f}.
+2025-06-19 14:15:09 [Debug] Found key {de31df2a-cbfe-400c-a3cd-5d390904cfcb}.
+2025-06-19 14:15:09 [Debug] Found key {e179bf94-bb6e-4690-b010-e2ff1ca923fd}.
+2025-06-19 14:15:09 [Debug] Considering key {e179bf94-bb6e-4690-b010-e2ff1ca923fd} with expiration date 2025-04-24 05:39:25Z as default key.
+2025-06-19 14:15:09 [Debug] Key {e179bf94-bb6e-4690-b010-e2ff1ca923fd} is no longer under consideration as default key because it is expired, revoked, or cannot be deciphered.
+2025-06-19 14:15:09 [Debug] Forwarded activator type request from "Microsoft.AspNetCore.DataProtection.XmlEncryption.DpapiXmlDecryptor, Microsoft.AspNetCore.DataProtection, Version=6.0.0.0, Culture=neutral, PublicKeyToken=adb9793829ddae60" to "Microsoft.AspNetCore.DataProtection.XmlEncryption.DpapiXmlDecryptor, Microsoft.AspNetCore.DataProtection, Culture=neutral, PublicKeyToken=adb9793829ddae60"
+2025-06-19 14:15:09 [Debug] Decrypting secret element using Windows DPAPI.
+2025-06-19 14:15:09 [Debug] Forwarded activator type request from "Microsoft.AspNetCore.DataProtection.AuthenticatedEncryption.ConfigurationModel.AuthenticatedEncryptorDescriptorDeserializer, Microsoft.AspNetCore.DataProtection, Version=6.0.0.0, Culture=neutral, PublicKeyToken=adb9793829ddae60" to "Microsoft.AspNetCore.DataProtection.AuthenticatedEncryption.ConfigurationModel.AuthenticatedEncryptorDescriptorDeserializer, Microsoft.AspNetCore.DataProtection, Culture=neutral, PublicKeyToken=adb9793829ddae60"
+2025-06-19 14:15:09 [Debug] Opening CNG algorithm '"AES"' from provider 'null' with chaining mode CBC.
+2025-06-19 14:15:09 [Debug] Opening CNG algorithm '"SHA256"' from provider 'null' with HMAC.
+2025-06-19 14:15:09 [Debug] Repository contains no viable default key. Caller should generate a key with immediate activation.
+2025-06-19 14:15:09 [Debug] Policy resolution states that a new key should be added to the key ring.
+2025-06-19 14:15:09 [Information] Creating key {64bc0f6e-5db9-4477-9449-7e5024137dc1} with creation date 2025-06-19 08:45:09Z, activation date 2025-06-19 08:45:09Z, and expiration date 2025-09-17 08:45:09Z.
+2025-06-19 14:15:09 [Debug] Descriptor deserializer type for key {64bc0f6e-5db9-4477-9449-7e5024137dc1} is '"Microsoft.AspNetCore.DataProtection.AuthenticatedEncryption.ConfigurationModel.AuthenticatedEncryptorDescriptorDeserializer, Microsoft.AspNetCore.DataProtection, Version=6.0.0.0, Culture=neutral, PublicKeyToken=adb9793829ddae60"'.
+2025-06-19 14:15:09 [Debug] No key escrow sink found. Not writing key {64bc0f6e-5db9-4477-9449-7e5024137dc1} to escrow.
+2025-06-19 14:15:09 [Debug] Encrypting to Windows DPAPI for current user account ("DESKTOP-ML73LHT\Symbios").
+2025-06-19 14:15:09 [Information] Writing data to file '"C:\Users\Symbios\AppData\Local\ASP.NET\DataProtection-Keys\key-64bc0f6e-5db9-4477-9449-7e5024137dc1.xml"'.
+2025-06-19 14:15:09 [Debug] Key cache expiration token triggered by '"CreateNewKey"' operation.
+2025-06-19 14:15:09 [Debug] Reading data from file '"C:\Users\Symbios\AppData\Local\ASP.NET\DataProtection-Keys\key-64bc0f6e-5db9-4477-9449-7e5024137dc1.xml"'.
+2025-06-19 14:15:09 [Debug] Reading data from file '"C:\Users\Symbios\AppData\Local\ASP.NET\DataProtection-Keys\key-c3e730c3-0386-4715-a6cd-3669e39caa9f.xml"'.
+2025-06-19 14:15:09 [Debug] Reading data from file '"C:\Users\Symbios\AppData\Local\ASP.NET\DataProtection-Keys\key-de31df2a-cbfe-400c-a3cd-5d390904cfcb.xml"'.
+2025-06-19 14:15:09 [Debug] Reading data from file '"C:\Users\Symbios\AppData\Local\ASP.NET\DataProtection-Keys\key-e179bf94-bb6e-4690-b010-e2ff1ca923fd.xml"'.
+2025-06-19 14:15:09 [Debug] Found key {64bc0f6e-5db9-4477-9449-7e5024137dc1}.
+2025-06-19 14:15:09 [Debug] Found key {c3e730c3-0386-4715-a6cd-3669e39caa9f}.
+2025-06-19 14:15:09 [Debug] Found key {de31df2a-cbfe-400c-a3cd-5d390904cfcb}.
+2025-06-19 14:15:09 [Debug] Found key {e179bf94-bb6e-4690-b010-e2ff1ca923fd}.
+2025-06-19 14:15:09 [Debug] Considering key {64bc0f6e-5db9-4477-9449-7e5024137dc1} with expiration date 2025-09-17 08:45:09Z as default key.
+2025-06-19 14:15:09 [Debug] Forwarded activator type request from "Microsoft.AspNetCore.DataProtection.XmlEncryption.DpapiXmlDecryptor, Microsoft.AspNetCore.DataProtection, Version=6.0.0.0, Culture=neutral, PublicKeyToken=adb9793829ddae60" to "Microsoft.AspNetCore.DataProtection.XmlEncryption.DpapiXmlDecryptor, Microsoft.AspNetCore.DataProtection, Culture=neutral, PublicKeyToken=adb9793829ddae60"
+2025-06-19 14:15:09 [Debug] Decrypting secret element using Windows DPAPI.
+2025-06-19 14:15:09 [Debug] Forwarded activator type request from "Microsoft.AspNetCore.DataProtection.AuthenticatedEncryption.ConfigurationModel.AuthenticatedEncryptorDescriptorDeserializer, Microsoft.AspNetCore.DataProtection, Version=6.0.0.0, Culture=neutral, PublicKeyToken=adb9793829ddae60" to "Microsoft.AspNetCore.DataProtection.AuthenticatedEncryption.ConfigurationModel.AuthenticatedEncryptorDescriptorDeserializer, Microsoft.AspNetCore.DataProtection, Culture=neutral, PublicKeyToken=adb9793829ddae60"
+2025-06-19 14:15:09 [Debug] Opening CNG algorithm '"AES"' from provider 'null' with chaining mode CBC.
+2025-06-19 14:15:09 [Debug] Opening CNG algorithm '"SHA256"' from provider 'null' with HMAC.
+2025-06-19 14:15:09 [Debug] Using key {64bc0f6e-5db9-4477-9449-7e5024137dc1} as the default key.
+2025-06-19 14:15:09 [Debug] Key ring with default key {64bc0f6e-5db9-4477-9449-7e5024137dc1} was loaded during application startup.
+2025-06-19 14:15:09 [Information] Now listening on: "http://localhost:8000"
+2025-06-19 14:15:09 [Debug] Loaded hosting startup assembly "SymBiosBroadbandAPI2"
+2025-06-19 14:15:09 [Debug] Loaded hosting startup assembly "Microsoft.AspNetCore.Watch.BrowserRefresh"
+2025-06-19 14:15:09 [Debug] Loaded hosting startup assembly "Microsoft.WebTools.BrowserLink.Net"
+2025-06-19 14:15:09 [Information] Application started. Press Ctrl+C to shut down.
+2025-06-19 14:15:09 [Information] Hosting environment: "Production"
+2025-06-19 14:15:09 [Information] Content root path: "D:\SymBios Office Project\AppleWebAPIs\Apple_SymBiosBroadbandAPI\"
+2025-06-19 14:15:09 [Debug] Hosting started
+2025-06-19 14:16:45 [Debug] Registered model binder providers, in the following order: ["Microsoft.AspNetCore.Mvc.ModelBinding.Binders.BinderTypeModelBinderProvider", "Microsoft.AspNetCore.Mvc.ModelBinding.Binders.ServicesModelBinderProvider", "Microsoft.AspNetCore.Mvc.ModelBinding.Binders.BodyModelBinderProvider", "Microsoft.AspNetCore.Mvc.ModelBinding.Binders.HeaderModelBinderProvider", "Microsoft.AspNetCore.Mvc.ModelBinding.Binders.FloatingPointTypeModelBinderProvider", "Microsoft.AspNetCore.Mvc.ModelBinding.Binders.EnumTypeModelBinderProvider", "Microsoft.AspNetCore.Mvc.ModelBinding.Binders.DateTimeModelBinderProvider", "Microsoft.AspNetCore.Mvc.ModelBinding.Binders.SimpleTypeModelBinderProvider", "Microsoft.AspNetCore.Mvc.ModelBinding.Binders.CancellationTokenModelBinderProvider", "Microsoft.AspNetCore.Mvc.ModelBinding.Binders.ByteArrayModelBinderProvider", "Microsoft.AspNetCore.Mvc.ModelBinding.Binders.FormFileModelBinderProvider", "Microsoft.AspNetCore.Mvc.ModelBinding.Binders.FormCollectionModelBinderProvider", "Microsoft.AspNetCore.Mvc.ModelBinding.Binders.KeyValuePairModelBinderProvider", "Microsoft.AspNetCore.Mvc.ModelBinding.Binders.DictionaryModelBinderProvider", "Microsoft.AspNetCore.Mvc.ModelBinding.Binders.ArrayModelBinderProvider", "Microsoft.AspNetCore.Mvc.ModelBinding.Binders.CollectionModelBinderProvider", "Microsoft.AspNetCore.Mvc.ModelBinding.Binders.ComplexObjectModelBinderProvider"]
+2025-06-19 14:16:46 [Debug] Hosting starting
+2025-06-19 14:16:46 [Information] User profile is available. Using '"C:\Users\Symbios\AppData\Local\ASP.NET\DataProtection-Keys"' as key repository and Windows DPAPI to encrypt keys at rest.
+2025-06-19 14:16:46 [Debug] Reading data from file '"C:\Users\Symbios\AppData\Local\ASP.NET\DataProtection-Keys\key-64bc0f6e-5db9-4477-9449-7e5024137dc1.xml"'.
+2025-06-19 14:16:46 [Debug] Reading data from file '"C:\Users\Symbios\AppData\Local\ASP.NET\DataProtection-Keys\key-c3e730c3-0386-4715-a6cd-3669e39caa9f.xml"'.
+2025-06-19 14:16:46 [Debug] Reading data from file '"C:\Users\Symbios\AppData\Local\ASP.NET\DataProtection-Keys\key-de31df2a-cbfe-400c-a3cd-5d390904cfcb.xml"'.
+2025-06-19 14:16:46 [Debug] Reading data from file '"C:\Users\Symbios\AppData\Local\ASP.NET\DataProtection-Keys\key-e179bf94-bb6e-4690-b010-e2ff1ca923fd.xml"'.
+2025-06-19 14:16:46 [Debug] Found key {64bc0f6e-5db9-4477-9449-7e5024137dc1}.
+2025-06-19 14:16:46 [Debug] Found key {c3e730c3-0386-4715-a6cd-3669e39caa9f}.
+2025-06-19 14:16:46 [Debug] Found key {de31df2a-cbfe-400c-a3cd-5d390904cfcb}.
+2025-06-19 14:16:46 [Debug] Found key {e179bf94-bb6e-4690-b010-e2ff1ca923fd}.
+2025-06-19 14:16:46 [Debug] Considering key {64bc0f6e-5db9-4477-9449-7e5024137dc1} with expiration date 2025-09-17 08:45:09Z as default key.
+2025-06-19 14:16:46 [Debug] Forwarded activator type request from "Microsoft.AspNetCore.DataProtection.XmlEncryption.DpapiXmlDecryptor, Microsoft.AspNetCore.DataProtection, Version=6.0.0.0, Culture=neutral, PublicKeyToken=adb9793829ddae60" to "Microsoft.AspNetCore.DataProtection.XmlEncryption.DpapiXmlDecryptor, Microsoft.AspNetCore.DataProtection, Culture=neutral, PublicKeyToken=adb9793829ddae60"
+2025-06-19 14:16:46 [Debug] Decrypting secret element using Windows DPAPI.
+2025-06-19 14:16:46 [Debug] Forwarded activator type request from "Microsoft.AspNetCore.DataProtection.AuthenticatedEncryption.ConfigurationModel.AuthenticatedEncryptorDescriptorDeserializer, Microsoft.AspNetCore.DataProtection, Version=6.0.0.0, Culture=neutral, PublicKeyToken=adb9793829ddae60" to "Microsoft.AspNetCore.DataProtection.AuthenticatedEncryption.ConfigurationModel.AuthenticatedEncryptorDescriptorDeserializer, Microsoft.AspNetCore.DataProtection, Culture=neutral, PublicKeyToken=adb9793829ddae60"
+2025-06-19 14:16:46 [Debug] Opening CNG algorithm '"AES"' from provider 'null' with chaining mode CBC.
+2025-06-19 14:16:46 [Debug] Opening CNG algorithm '"SHA256"' from provider 'null' with HMAC.
+2025-06-19 14:16:46 [Debug] Using key {64bc0f6e-5db9-4477-9449-7e5024137dc1} as the default key.
+2025-06-19 14:16:46 [Debug] Key ring with default key {64bc0f6e-5db9-4477-9449-7e5024137dc1} was loaded during application startup.
+2025-06-19 14:16:46 [Information] Now listening on: "http://localhost:8000"
+2025-06-19 14:16:46 [Debug] Loaded hosting startup assembly "SymBiosBroadbandAPI2"
+2025-06-19 14:16:46 [Debug] Loaded hosting startup assembly "Microsoft.AspNetCore.Watch.BrowserRefresh"
+2025-06-19 14:16:46 [Debug] Loaded hosting startup assembly "Microsoft.WebTools.BrowserLink.Net"
+2025-06-19 14:16:46 [Information] Application started. Press Ctrl+C to shut down.
+2025-06-19 14:16:46 [Information] Hosting environment: "Production"
+2025-06-19 14:16:46 [Information] Content root path: "D:\SymBios Office Project\AppleWebAPIs\Apple_SymBiosBroadbandAPI\"
+2025-06-19 14:16:46 [Debug] Hosting started

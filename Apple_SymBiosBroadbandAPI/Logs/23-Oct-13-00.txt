@@ -1,0 +1,277 @@
+2025-10-23 13:26:20 [Debug] Registered model binder providers, in the following order: ["Microsoft.AspNetCore.Mvc.ModelBinding.Binders.BinderTypeModelBinderProvider", "Microsoft.AspNetCore.Mvc.ModelBinding.Binders.ServicesModelBinderProvider", "Microsoft.AspNetCore.Mvc.ModelBinding.Binders.BodyModelBinderProvider", "Microsoft.AspNetCore.Mvc.ModelBinding.Binders.HeaderModelBinderProvider", "Microsoft.AspNetCore.Mvc.ModelBinding.Binders.FloatingPointTypeModelBinderProvider", "Microsoft.AspNetCore.Mvc.ModelBinding.Binders.EnumTypeModelBinderProvider", "Microsoft.AspNetCore.Mvc.ModelBinding.Binders.DateTimeModelBinderProvider", "Microsoft.AspNetCore.Mvc.ModelBinding.Binders.SimpleTypeModelBinderProvider", "Microsoft.AspNetCore.Mvc.ModelBinding.Binders.CancellationTokenModelBinderProvider", "Microsoft.AspNetCore.Mvc.ModelBinding.Binders.ByteArrayModelBinderProvider", "Microsoft.AspNetCore.Mvc.ModelBinding.Binders.FormFileModelBinderProvider", "Microsoft.AspNetCore.Mvc.ModelBinding.Binders.FormCollectionModelBinderProvider", "Microsoft.AspNetCore.Mvc.ModelBinding.Binders.KeyValuePairModelBinderProvider", "Microsoft.AspNetCore.Mvc.ModelBinding.Binders.DictionaryModelBinderProvider", "Microsoft.AspNetCore.Mvc.ModelBinding.Binders.ArrayModelBinderProvider", "Microsoft.AspNetCore.Mvc.ModelBinding.Binders.CollectionModelBinderProvider", "Microsoft.AspNetCore.Mvc.ModelBinding.Binders.ComplexObjectModelBinderProvider"]
+2025-10-23 13:26:20 [Debug] Hosting starting
+2025-10-23 13:26:21 [Information] User profile is available. Using '"C:\Users\Symbios\AppData\Local\ASP.NET\DataProtection-Keys"' as key repository and Windows DPAPI to encrypt keys at rest.
+2025-10-23 13:26:21 [Debug] Reading data from file '"C:\Users\Symbios\AppData\Local\ASP.NET\DataProtection-Keys\key-64bc0f6e-5db9-4477-9449-7e5024137dc1.xml"'.
+2025-10-23 13:26:21 [Debug] Reading data from file '"C:\Users\Symbios\AppData\Local\ASP.NET\DataProtection-Keys\key-c3e730c3-0386-4715-a6cd-3669e39caa9f.xml"'.
+2025-10-23 13:26:21 [Debug] Reading data from file '"C:\Users\Symbios\AppData\Local\ASP.NET\DataProtection-Keys\key-de31df2a-cbfe-400c-a3cd-5d390904cfcb.xml"'.
+2025-10-23 13:26:21 [Debug] Reading data from file '"C:\Users\Symbios\AppData\Local\ASP.NET\DataProtection-Keys\key-e179bf94-bb6e-4690-b010-e2ff1ca923fd.xml"'.
+2025-10-23 13:26:21 [Debug] Found key {64bc0f6e-5db9-4477-9449-7e5024137dc1}.
+2025-10-23 13:26:21 [Debug] Found key {c3e730c3-0386-4715-a6cd-3669e39caa9f}.
+2025-10-23 13:26:21 [Debug] Found key {de31df2a-cbfe-400c-a3cd-5d390904cfcb}.
+2025-10-23 13:26:21 [Debug] Found key {e179bf94-bb6e-4690-b010-e2ff1ca923fd}.
+2025-10-23 13:26:21 [Debug] Considering key {64bc0f6e-5db9-4477-9449-7e5024137dc1} with expiration date 2025-09-17 08:45:09Z as default key.
+2025-10-23 13:26:21 [Debug] Key {64bc0f6e-5db9-4477-9449-7e5024137dc1} is no longer under consideration as default key because it is expired, revoked, or cannot be deciphered.
+2025-10-23 13:26:21 [Debug] Forwarded activator type request from "Microsoft.AspNetCore.DataProtection.XmlEncryption.DpapiXmlDecryptor, Microsoft.AspNetCore.DataProtection, Version=6.0.0.0, Culture=neutral, PublicKeyToken=adb9793829ddae60" to "Microsoft.AspNetCore.DataProtection.XmlEncryption.DpapiXmlDecryptor, Microsoft.AspNetCore.DataProtection, Culture=neutral, PublicKeyToken=adb9793829ddae60"
+2025-10-23 13:26:21 [Debug] Decrypting secret element using Windows DPAPI.
+2025-10-23 13:26:21 [Debug] Forwarded activator type request from "Microsoft.AspNetCore.DataProtection.AuthenticatedEncryption.ConfigurationModel.AuthenticatedEncryptorDescriptorDeserializer, Microsoft.AspNetCore.DataProtection, Version=6.0.0.0, Culture=neutral, PublicKeyToken=adb9793829ddae60" to "Microsoft.AspNetCore.DataProtection.AuthenticatedEncryption.ConfigurationModel.AuthenticatedEncryptorDescriptorDeserializer, Microsoft.AspNetCore.DataProtection, Culture=neutral, PublicKeyToken=adb9793829ddae60"
+2025-10-23 13:26:21 [Debug] Opening CNG algorithm '"AES"' from provider 'null' with chaining mode CBC.
+2025-10-23 13:26:21 [Debug] Opening CNG algorithm '"SHA256"' from provider 'null' with HMAC.
+2025-10-23 13:26:21 [Debug] Repository contains no viable default key. Caller should generate a key with immediate activation.
+2025-10-23 13:26:21 [Debug] Policy resolution states that a new key should be added to the key ring.
+2025-10-23 13:26:21 [Information] Creating key {c8080aec-540a-4794-8f5e-a6e4aee82e79} with creation date 2025-10-23 07:56:21Z, activation date 2025-10-23 07:56:21Z, and expiration date 2026-01-21 07:56:21Z.
+2025-10-23 13:26:21 [Debug] Descriptor deserializer type for key {c8080aec-540a-4794-8f5e-a6e4aee82e79} is '"Microsoft.AspNetCore.DataProtection.AuthenticatedEncryption.ConfigurationModel.AuthenticatedEncryptorDescriptorDeserializer, Microsoft.AspNetCore.DataProtection, Version=6.0.0.0, Culture=neutral, PublicKeyToken=adb9793829ddae60"'.
+2025-10-23 13:26:21 [Debug] No key escrow sink found. Not writing key {c8080aec-540a-4794-8f5e-a6e4aee82e79} to escrow.
+2025-10-23 13:26:21 [Debug] Encrypting to Windows DPAPI for current user account ("DESKTOP-ML73LHT\Symbios").
+2025-10-23 13:26:21 [Information] Writing data to file '"C:\Users\Symbios\AppData\Local\ASP.NET\DataProtection-Keys\key-c8080aec-540a-4794-8f5e-a6e4aee82e79.xml"'.
+2025-10-23 13:26:21 [Debug] Key cache expiration token triggered by '"CreateNewKey"' operation.
+2025-10-23 13:26:21 [Debug] Reading data from file '"C:\Users\Symbios\AppData\Local\ASP.NET\DataProtection-Keys\key-64bc0f6e-5db9-4477-9449-7e5024137dc1.xml"'.
+2025-10-23 13:26:21 [Debug] Reading data from file '"C:\Users\Symbios\AppData\Local\ASP.NET\DataProtection-Keys\key-c3e730c3-0386-4715-a6cd-3669e39caa9f.xml"'.
+2025-10-23 13:26:21 [Debug] Reading data from file '"C:\Users\Symbios\AppData\Local\ASP.NET\DataProtection-Keys\key-c8080aec-540a-4794-8f5e-a6e4aee82e79.xml"'.
+2025-10-23 13:26:21 [Debug] Reading data from file '"C:\Users\Symbios\AppData\Local\ASP.NET\DataProtection-Keys\key-de31df2a-cbfe-400c-a3cd-5d390904cfcb.xml"'.
+2025-10-23 13:26:21 [Debug] Reading data from file '"C:\Users\Symbios\AppData\Local\ASP.NET\DataProtection-Keys\key-e179bf94-bb6e-4690-b010-e2ff1ca923fd.xml"'.
+2025-10-23 13:26:21 [Debug] Found key {64bc0f6e-5db9-4477-9449-7e5024137dc1}.
+2025-10-23 13:26:21 [Debug] Found key {c3e730c3-0386-4715-a6cd-3669e39caa9f}.
+2025-10-23 13:26:21 [Debug] Found key {c8080aec-540a-4794-8f5e-a6e4aee82e79}.
+2025-10-23 13:26:21 [Debug] Found key {de31df2a-cbfe-400c-a3cd-5d390904cfcb}.
+2025-10-23 13:26:21 [Debug] Found key {e179bf94-bb6e-4690-b010-e2ff1ca923fd}.
+2025-10-23 13:26:21 [Debug] Considering key {c8080aec-540a-4794-8f5e-a6e4aee82e79} with expiration date 2026-01-21 07:56:21Z as default key.
+2025-10-23 13:26:21 [Debug] Forwarded activator type request from "Microsoft.AspNetCore.DataProtection.XmlEncryption.DpapiXmlDecryptor, Microsoft.AspNetCore.DataProtection, Version=6.0.0.0, Culture=neutral, PublicKeyToken=adb9793829ddae60" to "Microsoft.AspNetCore.DataProtection.XmlEncryption.DpapiXmlDecryptor, Microsoft.AspNetCore.DataProtection, Culture=neutral, PublicKeyToken=adb9793829ddae60"
+2025-10-23 13:26:21 [Debug] Decrypting secret element using Windows DPAPI.
+2025-10-23 13:26:21 [Debug] Forwarded activator type request from "Microsoft.AspNetCore.DataProtection.AuthenticatedEncryption.ConfigurationModel.AuthenticatedEncryptorDescriptorDeserializer, Microsoft.AspNetCore.DataProtection, Version=6.0.0.0, Culture=neutral, PublicKeyToken=adb9793829ddae60" to "Microsoft.AspNetCore.DataProtection.AuthenticatedEncryption.ConfigurationModel.AuthenticatedEncryptorDescriptorDeserializer, Microsoft.AspNetCore.DataProtection, Culture=neutral, PublicKeyToken=adb9793829ddae60"
+2025-10-23 13:26:21 [Debug] Opening CNG algorithm '"AES"' from provider 'null' with chaining mode CBC.
+2025-10-23 13:26:21 [Debug] Opening CNG algorithm '"SHA256"' from provider 'null' with HMAC.
+2025-10-23 13:26:21 [Debug] Using key {c8080aec-540a-4794-8f5e-a6e4aee82e79} as the default key.
+2025-10-23 13:26:21 [Debug] Key ring with default key {c8080aec-540a-4794-8f5e-a6e4aee82e79} was loaded during application startup.
+2025-10-23 13:26:21 [Debug] Middleware loaded
+2025-10-23 13:26:21 [Debug] Middleware loaded. Script "/_framework/aspnetcore-browser-refresh.js" ("16525" B).
+2025-10-23 13:26:21 [Debug] Middleware loaded. Script "/_framework/blazor-hotreload.js" ("799" B).
+2025-10-23 13:26:21 [Debug] Middleware loaded: DOTNET_MODIFIABLE_ASSEMBLIES="debug", __ASPNETCORE_BROWSER_TOOLS="true"
+2025-10-23 13:26:21 [Information] Now listening on: "http://localhost:8000"
+2025-10-23 13:26:21 [Debug] Loaded hosting startup assembly "SymBiosBroadbandAPI2"
+2025-10-23 13:26:21 [Debug] Loaded hosting startup assembly "Microsoft.WebTools.ApiEndpointDiscovery"
+2025-10-23 13:26:21 [Debug] Loaded hosting startup assembly "Microsoft.AspNetCore.Watch.BrowserRefresh"
+2025-10-23 13:26:21 [Debug] Loaded hosting startup assembly "Microsoft.WebTools.BrowserLink.Net"
+2025-10-23 13:26:22 [Information] Application started. Press Ctrl+C to shut down.
+2025-10-23 13:26:22 [Information] Hosting environment: "Development"
+2025-10-23 13:26:22 [Information] Content root path: "D:\SymBios Office Project\AppleWebAPIs\Apple_SymBiosBroadbandAPI\"
+2025-10-23 13:26:22 [Debug] Hosting started
+2025-10-23 13:26:58 [Debug] Connection id ""0HNGI16V0TL5C"" accepted.
+2025-10-23 13:26:58 [Debug] Connection id ""0HNGI16V0TL5D"" accepted.
+2025-10-23 13:26:58 [Debug] Connection id ""0HNGI16V0TL5C"" started.
+2025-10-23 13:26:58 [Debug] Connection id ""0HNGI16V0TL5D"" started.
+2025-10-23 13:26:58 [Information] Request starting HTTP/1.1 GET http://localhost:8000/ - -
+2025-10-23 13:26:59 [Debug] Wildcard detected, all requests with hosts will be allowed.
+2025-10-23 13:26:59 [Debug] The request path "" does not match the path filter
+2025-10-23 13:26:59 [Debug] No candidates found for the request path '"/"'
+2025-10-23 13:26:59 [Debug] Request did not match any endpoints
+2025-10-23 13:26:59 [Debug] Connection id ""0HNGI16V0TL5C"" completed keep alive response.
+2025-10-23 13:26:59 [Information] Request finished HTTP/1.1 GET http://localhost:8000/ - - - 404 0 - 592.0142ms
+2025-10-23 13:27:10 [Information] Request starting HTTP/1.1 GET http://localhost:8000/swagger/index.html - -
+2025-10-23 13:27:10 [Debug] Response markup is scheduled to include Browser Link script injection.
+2025-10-23 13:27:10 [Debug] Response markup is scheduled to include browser refresh script injection.
+2025-10-23 13:27:10 [Debug] Response markup was updated to include Browser Link script injection.
+2025-10-23 13:27:10 [Debug] Response markup was updated to include browser refresh script injection.
+2025-10-23 13:27:10 [Debug] Connection id ""0HNGI16V0TL5C"" completed keep alive response.
+2025-10-23 13:27:10 [Information] Request finished HTTP/1.1 GET http://localhost:8000/swagger/index.html - - - 200 - text/html;charset=utf-8 283.4056ms
+2025-10-23 13:27:10 [Information] Request starting HTTP/1.1 GET http://localhost:8000/swagger/swagger-ui.css - -
+2025-10-23 13:27:10 [Debug] Connection id ""0HNGI16V0TL5E"" accepted.
+2025-10-23 13:27:10 [Debug] Connection id ""0HNGI16V0TL5E"" started.
+2025-10-23 13:27:10 [Debug] Connection id ""0HNGI16V0TL5F"" accepted.
+2025-10-23 13:27:10 [Debug] Connection id ""0HNGI16V0TL5F"" started.
+2025-10-23 13:27:10 [Debug] Connection id ""0HNGI16V0TL5G"" accepted.
+2025-10-23 13:27:10 [Information] Request starting HTTP/1.1 GET http://localhost:8000/swagger/swagger-ui-bundle.js - -
+2025-10-23 13:27:10 [Information] Request starting HTTP/1.1 GET http://localhost:8000/_framework/aspnetcore-browser-refresh.js - -
+2025-10-23 13:27:10 [Debug] Connection id ""0HNGI16V0TL5G"" started.
+2025-10-23 13:27:10 [Information] Request starting HTTP/1.1 GET http://localhost:8000/_vs/browserLink - -
+2025-10-23 13:27:10 [Information] Request starting HTTP/1.1 GET http://localhost:8000/swagger/swagger-ui-standalone-preset.js - -
+2025-10-23 13:27:10 [Debug] Script injected: "/_framework/aspnetcore-browser-refresh.js"
+2025-10-23 13:27:10 [Debug] Connection id ""0HNGI16V0TL5F"" completed keep alive response.
+2025-10-23 13:27:10 [Information] Request finished HTTP/1.1 GET http://localhost:8000/_framework/aspnetcore-browser-refresh.js - - - 200 16525 application/javascript;+charset=utf-8 63.7969ms
+2025-10-23 13:27:10 [Information] Sending file. Request path: '"/swagger-ui-standalone-preset.js"'. Physical path: '"N/A"'
+2025-10-23 13:27:10 [Information] Sending file. Request path: '"/swagger-ui.css"'. Physical path: '"N/A"'
+2025-10-23 13:27:10 [Debug] Connection id ""0HNGI16V0TL5E"" completed keep alive response.
+2025-10-23 13:27:10 [Debug] Connection id ""0HNGI16V0TL5C"" completed keep alive response.
+2025-10-23 13:27:10 [Information] Request finished HTTP/1.1 GET http://localhost:8000/swagger/swagger-ui-standalone-preset.js - - - 200 337162 application/javascript 129.7594ms
+2025-10-23 13:27:10 [Information] Request finished HTTP/1.1 GET http://localhost:8000/swagger/swagger-ui.css - - - 200 143632 text/css 164.2991ms
+2025-10-23 13:27:11 [Information] Sending file. Request path: '"/swagger-ui-bundle.js"'. Physical path: '"N/A"'
+2025-10-23 13:27:11 [Debug] Connection id ""0HNGI16V0TL5D"" completed keep alive response.
+2025-10-23 13:27:11 [Information] Request finished HTTP/1.1 GET http://localhost:8000/swagger/swagger-ui-bundle.js - - - 200 1092889 application/javascript 165.3135ms
+2025-10-23 13:27:11 [Debug] Connection id ""0HNGI16V0TL5G"" completed keep alive response.
+2025-10-23 13:27:11 [Information] Request finished HTTP/1.1 GET http://localhost:8000/_vs/browserLink - - - 200 - text/javascript;+charset=UTF-8 252.7731ms
+2025-10-23 13:27:11 [Information] Request starting HTTP/1.1 GET http://localhost:8000/swagger/v1/swagger.json - -
+2025-10-23 13:27:11 [Information] Request starting HTTP/1.1 GET http://localhost:8000/swagger/favicon-32x32.png - -
+2025-10-23 13:27:11 [Information] Sending file. Request path: '"/favicon-32x32.png"'. Physical path: '"N/A"'
+2025-10-23 13:27:11 [Debug] Connection id ""0HNGI16V0TL5D"" completed keep alive response.
+2025-10-23 13:27:11 [Information] Request finished HTTP/1.1 GET http://localhost:8000/swagger/favicon-32x32.png - - - 200 628 image/png 0.6469ms
+2025-10-23 13:27:11 [Debug] Connection id ""0HNGI16V0TL5G"" completed keep alive response.
+2025-10-23 13:27:11 [Information] Request finished HTTP/1.1 GET http://localhost:8000/swagger/v1/swagger.json - - - 200 - application/json;charset=utf-8 30.5963ms
+2025-10-23 13:27:35 [Information] Request starting HTTP/1.1 POST http://localhost:8000/v1/admin/login application/json 76
+2025-10-23 13:27:35 [Debug] "POST" requests are not supported
+2025-10-23 13:27:35 [Debug] 1 candidate(s) found for the request path '"/v1/admin/login"'
+2025-10-23 13:27:36 [Debug] Endpoint '"SymBiosBroadbandAPI2.Controllers.AdminController.Login (SymBiosBroadbandAPI2)"' with route pattern '"v1/admin/login"' is valid for the request path '"/v1/admin/login"'
+2025-10-23 13:27:36 [Debug] Request matched endpoint '"SymBiosBroadbandAPI2.Controllers.AdminController.Login (SymBiosBroadbandAPI2)"'
+2025-10-23 13:27:36 [Debug] The request has an origin header: '"http://localhost:8000"'.
+2025-10-23 13:27:36 [Information] CORS policy execution successful.
+2025-10-23 13:27:36 [Information] Executing endpoint '"SymBiosBroadbandAPI2.Controllers.AdminController.Login (SymBiosBroadbandAPI2)"'
+2025-10-23 13:27:36 [Information] Route matched with "{action = \"Login\", controller = \"Admin\"}". Executing controller action with signature "System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Login(SymBiosBroadbandAPI2.DTO.LoginDTO)" on controller "SymBiosBroadbandAPI2.Controllers.AdminController" ("SymBiosBroadbandAPI2").
+2025-10-23 13:27:36 [Debug] Execution plan of "authorization" filters (in the following order): ["None"]
+2025-10-23 13:27:36 [Debug] Execution plan of "resource" filters (in the following order): ["None"]
+2025-10-23 13:27:36 [Debug] Execution plan of "action" filters (in the following order): ["Microsoft.AspNetCore.Mvc.ModelBinding.UnsupportedContentTypeFilter (Order: -3000)", "Microsoft.AspNetCore.Mvc.Infrastructure.ModelStateInvalidFilter (Order: -2000)"]
+2025-10-23 13:27:36 [Debug] Execution plan of "exception" filters (in the following order): ["None"]
+2025-10-23 13:27:36 [Debug] Execution plan of "result" filters (in the following order): ["Microsoft.AspNetCore.Mvc.Infrastructure.ClientErrorResultFilter (Order: -2000)"]
+2025-10-23 13:27:36 [Debug] Executing controller factory for controller "SymBiosBroadbandAPI2.Controllers.AdminController" ("SymBiosBroadbandAPI2")
+2025-10-23 13:27:37 [Debug] An 'IServiceProvider' was created for internal use by Entity Framework.
+2025-10-23 13:27:37 [Debug] Executed controller factory for controller "SymBiosBroadbandAPI2.Controllers.AdminController" ("SymBiosBroadbandAPI2")
+2025-10-23 13:27:37 [Debug] Attempting to bind parameter '"login"' of type '"SymBiosBroadbandAPI2.DTO.LoginDTO"' ...
+2025-10-23 13:27:37 [Debug] Attempting to bind parameter '"login"' of type '"SymBiosBroadbandAPI2.DTO.LoginDTO"' using the name '""' in request data ...
+2025-10-23 13:27:37 [Debug] Selected input formatter '"Microsoft.AspNetCore.Mvc.Formatters.SystemTextJsonInputFormatter"' for content type '"application/json"'.
+2025-10-23 13:27:37 [Debug] Connection id ""0HNGI16V0TL5G"", Request id ""0HNGI16V0TL5G:00000004"": started reading request body.
+2025-10-23 13:27:37 [Debug] Connection id ""0HNGI16V0TL5G"", Request id ""0HNGI16V0TL5G:00000004"": done reading request body.
+2025-10-23 13:27:37 [Debug] JSON input formatter succeeded, deserializing to type '"SymBiosBroadbandAPI2.DTO.LoginDTO"'
+2025-10-23 13:27:37 [Debug] Done attempting to bind parameter '"login"' of type '"SymBiosBroadbandAPI2.DTO.LoginDTO"'.
+2025-10-23 13:27:37 [Debug] Done attempting to bind parameter '"login"' of type '"SymBiosBroadbandAPI2.DTO.LoginDTO"'.
+2025-10-23 13:27:37 [Debug] Attempting to validate the bound parameter '"login"' of type '"SymBiosBroadbandAPI2.DTO.LoginDTO"' ...
+2025-10-23 13:27:37 [Debug] Done attempting to validate the bound parameter '"login"' of type '"SymBiosBroadbandAPI2.DTO.LoginDTO"'.
+2025-10-23 13:27:40 [Warning] The decimal property '"Logid"' is part of a key on entity type '"Syseventlog"'. If the configured precision and scale don't match the column type in the database, this will cause values to be silently truncated if they do not fit in the default precision and scale. Consider using a different property as the key, or make sure that the database column type matches the model configuration and enable decimal rounding warnings using 'SET NUMERIC_ROUNDABORT ON'.
+2025-10-23 13:27:41 [Information] Entity Framework Core "6.0.26" initialized '"APPLE_MULTILOCATIONSContext"' using provider '"Microsoft.EntityFrameworkCore.SqlServer":"6.0.26"' with options: "None"
+2025-10-23 13:27:41 [Debug] Compiling query expression: "
+"'"DbSet<Systemusermaster>()
+    .Where(u => u.Empid.Equals(__username_0) && u.Status.Equals(\"A\"))
+    .FirstOrDefault()"'
+2025-10-23 13:27:42 [Debug] Generated query execution expression: "
+"'"queryContext => ShapedQueryCompilingExpressionVisitor.SingleOrDefaultAsync<Systemusermaster>(
+    asyncEnumerable: new SingleQueryingEnumerable<Systemusermaster>(
+        (RelationalQueryContext)queryContext, 
+        RelationalCommandCache.SelectExpression(
+            Projection Mapping:
+                EmptyProjectionMember -> Dictionary<IProperty, int> { [Property: Systemusermaster.Empid (string) Required PK AfterSave:Throw MaxLength(20), 0], [Property: Systemusermaster.Designation (string) MaxLength(100), 1], [Property: Systemusermaster.Dob (DateTime?), 2], [Property: Systemusermaster.Emailid (string) MaxLength(50), 3], [Property: Systemusermaster.Forgotpassword (bool?), 4], [Property: Systemusermaster.Locationrights (string) MaxLength(100), 5], [Property: Systemusermaster.Mobilenum (double?), 6], [Property: Systemusermaster.Modby (string) MaxLength(20), 7], [Property: Systemusermaster.Modon (DateTime?), 8], [Property: Systemusermaster.Modulerights (string) MaxLength(50), 9], [Property: Systemusermaster.Name (string) MaxLength(100), 10], [Property: Systemusermaster.Password (string) MaxLength(20), 11], [Property: Systemusermaster.Priv (decimal?), 12], [Property: Systemusermaster.Remarks (string) MaxLength(500), 13], [Property: Systemusermaster.Status (string) MaxLength(1) Ansi, 14], [Property: Systemusermaster.Whatsappno (double?), 15] }
+            SELECT TOP(1) s.EMPID, s.DESIGNATION, s.DOB, s.EMAILID, s.FORGOTPASSWORD, s.LOCATIONRIGHTS, s.MOBILENUM, s.MODBY, s.MODON, s.MODULERIGHTS, s.NAME, s.PASSWORD, s.PRIV, s.Remarks, s.STATUS, s.WHATSAPPNO
+            FROM SYSTEMUSERMASTER AS s
+            WHERE (s.EMPID == @__username_0) && (s.STATUS == 'A')), 
+        Func<QueryContext, DbDataReader, ResultContext, SingleQueryResultCoordinator, Systemusermaster>, 
+        SymBiosBroadbandAPI2.Models.MULTModel.APPLE_MULTILOCATIONS.APPLE_MULTILOCATIONSContext, 
+        False, 
+        False, 
+        True
+    ), 
+    cancellationToken: queryContext.CancellationToken)"'
+2025-10-23 13:27:43 [Debug] Creating DbCommand for '"ExecuteReader"'.
+2025-10-23 13:27:43 [Debug] Created DbCommand for '"ExecuteReader"' (137ms).
+2025-10-23 13:27:43 [Debug] Opening connection to database '"APPLE_MULTILOCATIONS"' on server '"172.20.1.3"'.
+2025-10-23 13:27:45 [Debug] Opened connection to database '"APPLE_MULTILOCATIONS"' on server '"172.20.1.3"'.
+2025-10-23 13:27:45 [Debug] Executing DbCommand [Parameters=["@__username_0='?' (Size = 20)"], CommandType='Text', CommandTimeout='30']"
+""SELECT TOP(1) [s].[EMPID], [s].[DESIGNATION], [s].[DOB], [s].[EMAILID], [s].[FORGOTPASSWORD], [s].[LOCATIONRIGHTS], [s].[MOBILENUM], [s].[MODBY], [s].[MODON], [s].[MODULERIGHTS], [s].[NAME], [s].[PASSWORD], [s].[PRIV], [s].[Remarks], [s].[STATUS], [s].[WHATSAPPNO]
+FROM [SYSTEMUSERMASTER] AS [s]
+WHERE ([s].[EMPID] = @__username_0) AND ([s].[STATUS] = 'A')"
+2025-10-23 13:27:45 [Information] Executed DbCommand ("277"ms) [Parameters=["@__username_0='?' (Size = 20)"], CommandType='Text', CommandTimeout='30']"
+""SELECT TOP(1) [s].[EMPID], [s].[DESIGNATION], [s].[DOB], [s].[EMAILID], [s].[FORGOTPASSWORD], [s].[LOCATIONRIGHTS], [s].[MOBILENUM], [s].[MODBY], [s].[MODON], [s].[MODULERIGHTS], [s].[NAME], [s].[PASSWORD], [s].[PRIV], [s].[Remarks], [s].[STATUS], [s].[WHATSAPPNO]
+FROM [SYSTEMUSERMASTER] AS [s]
+WHERE ([s].[EMPID] = @__username_0) AND ([s].[STATUS] = 'A')"
+2025-10-23 13:27:45 [Debug] Context '"APPLE_MULTILOCATIONSContext"' started tracking '"Systemusermaster"' entity. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values.
+2025-10-23 13:27:45 [Debug] A data reader was disposed.
+2025-10-23 13:27:45 [Debug] Closing connection to database '"APPLE_MULTILOCATIONS"' on server '"172.20.1.3"'.
+2025-10-23 13:27:45 [Debug] Closed connection to database '"APPLE_MULTILOCATIONS"' on server '"172.20.1.3"'.
+2025-10-23 13:27:47 [Debug] List of registered output formatters, in the following order: ["Microsoft.AspNetCore.Mvc.Formatters.HttpNoContentOutputFormatter", "Microsoft.AspNetCore.Mvc.Formatters.StringOutputFormatter", "Microsoft.AspNetCore.Mvc.Formatters.StreamOutputFormatter", "Microsoft.AspNetCore.Mvc.Formatters.SystemTextJsonOutputFormatter"]
+2025-10-23 13:27:47 [Debug] No information found on request to perform content negotiation.
+2025-10-23 13:27:47 [Debug] Attempting to select an output formatter without using a content type as no explicit content types were specified for the response.
+2025-10-23 13:27:47 [Debug] Attempting to select the first formatter in the output formatters list which can write the result.
+2025-10-23 13:27:47 [Debug] Selected output formatter '"Microsoft.AspNetCore.Mvc.Formatters.SystemTextJsonOutputFormatter"' and content type '"application/json"' to write the response.
+2025-10-23 13:27:47 [Information] Executing "OkObjectResult", writing value of type '"<>f__AnonymousType2`2[[SymBiosBroadbandAPI2.Config.HttpStatusCode, SymBiosBroadbandAPI2, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null],[<>f__AnonymousType3`1[[System.String, System.Private.CoreLib, Version=6.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]], SymBiosBroadbandAPI2, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]"'.
+2025-10-23 13:27:47 [Information] Executed action "SymBiosBroadbandAPI2.Controllers.AdminController.Login (SymBiosBroadbandAPI2)" in 11601.4513ms
+2025-10-23 13:27:47 [Information] Executed endpoint '"SymBiosBroadbandAPI2.Controllers.AdminController.Login (SymBiosBroadbandAPI2)"'
+2025-10-23 13:27:47 [Debug] Connection id ""0HNGI16V0TL5G"" completed keep alive response.
+2025-10-23 13:27:47 [Debug] '"APPLE_MULTILOCATIONSContext"' disposed.
+2025-10-23 13:27:47 [Information] Request finished HTTP/1.1 POST http://localhost:8000/v1/admin/login application/json 76 - 200 - application/json;+charset=utf-8 11791.4789ms
+2025-10-23 13:29:16 [Debug] Connection id ""0HNGI16V0TL5F"" received FIN.
+2025-10-23 13:29:16 [Debug] Connection id ""0HNGI16V0TL5E"" received FIN.
+2025-10-23 13:29:16 [Debug] Connection id ""0HNGI16V0TL5C"" received FIN.
+2025-10-23 13:29:16 [Debug] Connection id ""0HNGI16V0TL5G"" received FIN.
+2025-10-23 13:29:16 [Debug] Connection id ""0HNGI16V0TL5D"" received FIN.
+2025-10-23 13:29:16 [Debug] Connection id ""0HNGI16V0TL5G"" disconnecting.
+2025-10-23 13:29:16 [Debug] Connection id ""0HNGI16V0TL5E"" disconnecting.
+2025-10-23 13:29:16 [Debug] Connection id ""0HNGI16V0TL5C"" disconnecting.
+2025-10-23 13:29:16 [Debug] Connection id ""0HNGI16V0TL5G"" sending FIN because: ""The Socket transport's send loop completed gracefully.""
+2025-10-23 13:29:16 [Debug] Connection id ""0HNGI16V0TL5D"" disconnecting.
+2025-10-23 13:29:16 [Debug] Connection id ""0HNGI16V0TL5D"" sending FIN because: ""The Socket transport's send loop completed gracefully.""
+2025-10-23 13:29:16 [Debug] Connection id ""0HNGI16V0TL5E"" sending FIN because: ""The Socket transport's send loop completed gracefully.""
+2025-10-23 13:29:16 [Debug] Connection id ""0HNGI16V0TL5F"" disconnecting.
+2025-10-23 13:29:16 [Debug] Connection id ""0HNGI16V0TL5F"" stopped.
+2025-10-23 13:29:16 [Debug] Connection id ""0HNGI16V0TL5C"" stopped.
+2025-10-23 13:29:16 [Debug] Connection id ""0HNGI16V0TL5E"" stopped.
+2025-10-23 13:29:16 [Debug] Connection id ""0HNGI16V0TL5D"" stopped.
+2025-10-23 13:29:16 [Debug] Connection id ""0HNGI16V0TL5G"" stopped.
+2025-10-23 13:29:16 [Debug] Connection id ""0HNGI16V0TL5F"" sending FIN because: ""The Socket transport's send loop completed gracefully.""
+2025-10-23 13:29:16 [Debug] Connection id ""0HNGI16V0TL5C"" sending FIN because: ""The Socket transport's send loop completed gracefully.""
+2025-10-23 13:33:01 [Debug] Connection id ""0HNGI16V0TL5H"" accepted.
+2025-10-23 13:33:01 [Debug] Connection id ""0HNGI16V0TL5H"" started.
+2025-10-23 13:33:01 [Information] Request starting HTTP/1.1 POST http://localhost:8000/v1/notification/all application/json 0
+2025-10-23 13:33:01 [Debug] "POST" requests are not supported
+2025-10-23 13:33:01 [Debug] 1 candidate(s) found for the request path '"/v1/notification/all"'
+2025-10-23 13:33:01 [Debug] Endpoint '"SymBiosBroadbandAPI2.Controllers.PushNotificationController.SendPushNotificationToSubscribers (SymBiosBroadbandAPI2)"' with route pattern '"v1/notification/all"' is valid for the request path '"/v1/notification/all"'
+2025-10-23 13:33:01 [Debug] Request matched endpoint '"SymBiosBroadbandAPI2.Controllers.PushNotificationController.SendPushNotificationToSubscribers (SymBiosBroadbandAPI2)"'
+2025-10-23 13:33:01 [Debug] The request has an origin header: '"http://localhost:8000"'.
+2025-10-23 13:33:01 [Information] CORS policy execution successful.
+2025-10-23 13:33:01 [Information] Executing endpoint '"SymBiosBroadbandAPI2.Controllers.PushNotificationController.SendPushNotificationToSubscribers (SymBiosBroadbandAPI2)"'
+2025-10-23 13:33:01 [Information] Route matched with "{action = \"SendPushNotificationToSubscribers\", controller = \"PushNotification\"}". Executing controller action with signature "System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult] SendPushNotificationToSubscribers(SymBiosBroadbandAPI2.DTO.PushNotificationRequest)" on controller "SymBiosBroadbandAPI2.Controllers.PushNotificationController" ("SymBiosBroadbandAPI2").
+2025-10-23 13:33:01 [Debug] Execution plan of "authorization" filters (in the following order): ["None"]
+2025-10-23 13:33:01 [Debug] Execution plan of "resource" filters (in the following order): ["None"]
+2025-10-23 13:33:01 [Debug] Execution plan of "action" filters (in the following order): ["Microsoft.AspNetCore.Mvc.Filters.ControllerActionFilter (Order: -2147483648)", "Microsoft.AspNetCore.Mvc.ModelBinding.UnsupportedContentTypeFilter (Order: -3000)", "Microsoft.AspNetCore.Mvc.Infrastructure.ModelStateInvalidFilter (Order: -2000)"]
+2025-10-23 13:33:01 [Debug] Execution plan of "exception" filters (in the following order): ["None"]
+2025-10-23 13:33:01 [Debug] Execution plan of "result" filters (in the following order): ["Microsoft.AspNetCore.Mvc.Infrastructure.ClientErrorResultFilter (Order: -2000)"]
+2025-10-23 13:33:01 [Debug] Executing controller factory for controller "SymBiosBroadbandAPI2.Controllers.PushNotificationController" ("SymBiosBroadbandAPI2")
+2025-10-23 13:33:01 [Debug] Executed controller factory for controller "SymBiosBroadbandAPI2.Controllers.PushNotificationController" ("SymBiosBroadbandAPI2")
+2025-10-23 13:33:01 [Debug] Attempting to bind parameter '"request"' of type '"SymBiosBroadbandAPI2.DTO.PushNotificationRequest"' ...
+2025-10-23 13:33:01 [Debug] Attempting to bind parameter '"request"' of type '"SymBiosBroadbandAPI2.DTO.PushNotificationRequest"' using the name '""' in request data ...
+2025-10-23 13:33:01 [Debug] Selected input formatter '"Microsoft.AspNetCore.Mvc.Formatters.SystemTextJsonInputFormatter"' for content type '"application/json"'.
+2025-10-23 13:33:01 [Debug] Done attempting to bind parameter '"request"' of type '"SymBiosBroadbandAPI2.DTO.PushNotificationRequest"'.
+2025-10-23 13:33:01 [Debug] Done attempting to bind parameter '"request"' of type '"SymBiosBroadbandAPI2.DTO.PushNotificationRequest"'.
+2025-10-23 13:33:01 [Debug] Attempting to validate the bound parameter '"request"' of type '"SymBiosBroadbandAPI2.DTO.PushNotificationRequest"' ...
+2025-10-23 13:33:01 [Debug] Done attempting to validate the bound parameter '"request"' of type '"SymBiosBroadbandAPI2.DTO.PushNotificationRequest"'.
+2025-10-23 13:33:01 [Debug] The request has model state errors, returning an error response.
+2025-10-23 13:33:01 [Debug] Request was short circuited at action filter '"Microsoft.AspNetCore.Mvc.Infrastructure.ModelStateInvalidFilter"'.
+2025-10-23 13:33:01 [Debug] List of registered output formatters, in the following order: ["Microsoft.AspNetCore.Mvc.Formatters.HttpNoContentOutputFormatter", "Microsoft.AspNetCore.Mvc.Formatters.StringOutputFormatter", "Microsoft.AspNetCore.Mvc.Formatters.StreamOutputFormatter", "Microsoft.AspNetCore.Mvc.Formatters.SystemTextJsonOutputFormatter"]
+2025-10-23 13:33:01 [Debug] No information found on request to perform content negotiation.
+2025-10-23 13:33:01 [Debug] Attempting to select the first output formatter in the output formatters list which supports a content type from the explicitly specified content types '["application/problem+json", "application/problem+xml", "application/problem+json", "application/problem+xml"]'.
+2025-10-23 13:33:01 [Debug] Selected output formatter '"Microsoft.AspNetCore.Mvc.Formatters.SystemTextJsonOutputFormatter"' and content type '"application/problem+json"' to write the response.
+2025-10-23 13:33:01 [Information] Executing "BadRequestObjectResult", writing value of type '"Microsoft.AspNetCore.Mvc.ValidationProblemDetails"'.
+2025-10-23 13:33:01 [Information] Executed action "SymBiosBroadbandAPI2.Controllers.PushNotificationController.SendPushNotificationToSubscribers (SymBiosBroadbandAPI2)" in 37.76ms
+2025-10-23 13:33:01 [Information] Executed endpoint '"SymBiosBroadbandAPI2.Controllers.PushNotificationController.SendPushNotificationToSubscribers (SymBiosBroadbandAPI2)"'
+2025-10-23 13:33:01 [Debug] Connection id ""0HNGI16V0TL5H"" completed keep alive response.
+2025-10-23 13:33:01 [Information] Request finished HTTP/1.1 POST http://localhost:8000/v1/notification/all application/json 0 - 400 - application/problem+json;+charset=utf-8 67.8904ms
+2025-10-23 13:33:28 [Information] Request starting HTTP/1.1 POST http://localhost:8000/v1/notification/all application/json 4
+2025-10-23 13:33:28 [Debug] "POST" requests are not supported
+2025-10-23 13:33:28 [Debug] 1 candidate(s) found for the request path '"/v1/notification/all"'
+2025-10-23 13:33:28 [Debug] Endpoint '"SymBiosBroadbandAPI2.Controllers.PushNotificationController.SendPushNotificationToSubscribers (SymBiosBroadbandAPI2)"' with route pattern '"v1/notification/all"' is valid for the request path '"/v1/notification/all"'
+2025-10-23 13:33:28 [Debug] Request matched endpoint '"SymBiosBroadbandAPI2.Controllers.PushNotificationController.SendPushNotificationToSubscribers (SymBiosBroadbandAPI2)"'
+2025-10-23 13:33:28 [Debug] The request has an origin header: '"http://localhost:8000"'.
+2025-10-23 13:33:28 [Information] CORS policy execution successful.
+2025-10-23 13:33:28 [Information] Executing endpoint '"SymBiosBroadbandAPI2.Controllers.PushNotificationController.SendPushNotificationToSubscribers (SymBiosBroadbandAPI2)"'
+2025-10-23 13:33:28 [Information] Route matched with "{action = \"SendPushNotificationToSubscribers\", controller = \"PushNotification\"}". Executing controller action with signature "System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult] SendPushNotificationToSubscribers(SymBiosBroadbandAPI2.DTO.PushNotificationRequest)" on controller "SymBiosBroadbandAPI2.Controllers.PushNotificationController" ("SymBiosBroadbandAPI2").
+2025-10-23 13:33:28 [Debug] Execution plan of "authorization" filters (in the following order): ["None"]
+2025-10-23 13:33:28 [Debug] Execution plan of "resource" filters (in the following order): ["None"]
+2025-10-23 13:33:28 [Debug] Execution plan of "action" filters (in the following order): ["Microsoft.AspNetCore.Mvc.Filters.ControllerActionFilter (Order: -2147483648)", "Microsoft.AspNetCore.Mvc.ModelBinding.UnsupportedContentTypeFilter (Order: -3000)", "Microsoft.AspNetCore.Mvc.Infrastructure.ModelStateInvalidFilter (Order: -2000)"]
+2025-10-23 13:33:28 [Debug] Execution plan of "exception" filters (in the following order): ["None"]
+2025-10-23 13:33:28 [Debug] Execution plan of "result" filters (in the following order): ["Microsoft.AspNetCore.Mvc.Infrastructure.ClientErrorResultFilter (Order: -2000)"]
+2025-10-23 13:33:28 [Debug] Executing controller factory for controller "SymBiosBroadbandAPI2.Controllers.PushNotificationController" ("SymBiosBroadbandAPI2")
+2025-10-23 13:33:28 [Debug] Executed controller factory for controller "SymBiosBroadbandAPI2.Controllers.PushNotificationController" ("SymBiosBroadbandAPI2")
+2025-10-23 13:33:28 [Debug] Attempting to bind parameter '"request"' of type '"SymBiosBroadbandAPI2.DTO.PushNotificationRequest"' ...
+2025-10-23 13:33:28 [Debug] Attempting to bind parameter '"request"' of type '"SymBiosBroadbandAPI2.DTO.PushNotificationRequest"' using the name '""' in request data ...
+2025-10-23 13:33:28 [Debug] Selected input formatter '"Microsoft.AspNetCore.Mvc.Formatters.SystemTextJsonInputFormatter"' for content type '"application/json"'.
+2025-10-23 13:33:28 [Debug] Connection id ""0HNGI16V0TL5H"", Request id ""0HNGI16V0TL5H:00000003"": started reading request body.
+2025-10-23 13:33:28 [Debug] Connection id ""0HNGI16V0TL5H"", Request id ""0HNGI16V0TL5H:00000003"": done reading request body.
+2025-10-23 13:33:28 [Debug] JSON input formatter succeeded, deserializing to type '"SymBiosBroadbandAPI2.DTO.PushNotificationRequest"'
+2025-10-23 13:33:28 [Debug] Done attempting to bind parameter '"request"' of type '"SymBiosBroadbandAPI2.DTO.PushNotificationRequest"'.
+2025-10-23 13:33:28 [Debug] Done attempting to bind parameter '"request"' of type '"SymBiosBroadbandAPI2.DTO.PushNotificationRequest"'.
+2025-10-23 13:33:28 [Debug] Attempting to validate the bound parameter '"request"' of type '"SymBiosBroadbandAPI2.DTO.PushNotificationRequest"' ...
+2025-10-23 13:33:28 [Debug] Done attempting to validate the bound parameter '"request"' of type '"SymBiosBroadbandAPI2.DTO.PushNotificationRequest"'.
+2025-10-23 13:33:28 [Debug] The request has model state errors, returning an error response.
+2025-10-23 13:33:28 [Debug] Request was short circuited at action filter '"Microsoft.AspNetCore.Mvc.Infrastructure.ModelStateInvalidFilter"'.
+2025-10-23 13:33:28 [Debug] List of registered output formatters, in the following order: ["Microsoft.AspNetCore.Mvc.Formatters.HttpNoContentOutputFormatter", "Microsoft.AspNetCore.Mvc.Formatters.StringOutputFormatter", "Microsoft.AspNetCore.Mvc.Formatters.StreamOutputFormatter", "Microsoft.AspNetCore.Mvc.Formatters.SystemTextJsonOutputFormatter"]
+2025-10-23 13:33:28 [Debug] No information found on request to perform content negotiation.
+2025-10-23 13:33:28 [Debug] Attempting to select the first output formatter in the output formatters list which supports a content type from the explicitly specified content types '["application/problem+json", "application/problem+xml", "application/problem+json", "application/problem+xml"]'.
+2025-10-23 13:33:28 [Debug] Selected output formatter '"Microsoft.AspNetCore.Mvc.Formatters.SystemTextJsonOutputFormatter"' and content type '"application/problem+json"' to write the response.
+2025-10-23 13:33:28 [Information] Executing "BadRequestObjectResult", writing value of type '"Microsoft.AspNetCore.Mvc.ValidationProblemDetails"'.
+2025-10-23 13:33:28 [Information] Executed action "SymBiosBroadbandAPI2.Controllers.PushNotificationController.SendPushNotificationToSubscribers (SymBiosBroadbandAPI2)" in 5.0355ms
+2025-10-23 13:33:28 [Information] Executed endpoint '"SymBiosBroadbandAPI2.Controllers.PushNotificationController.SendPushNotificationToSubscribers (SymBiosBroadbandAPI2)"'
+2025-10-23 13:33:28 [Debug] Connection id ""0HNGI16V0TL5H"" completed keep alive response.
+2025-10-23 13:33:28 [Information] Request finished HTTP/1.1 POST http://localhost:8000/v1/notification/all application/json 4 - 400 - application/problem+json;+charset=utf-8 27.8446ms

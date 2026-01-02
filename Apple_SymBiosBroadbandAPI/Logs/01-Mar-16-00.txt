@@ -1,0 +1,619 @@
+2025-03-01 16:47:01 [Debug] Registered model binder providers, in the following order: ["Microsoft.AspNetCore.Mvc.ModelBinding.Binders.BinderTypeModelBinderProvider", "Microsoft.AspNetCore.Mvc.ModelBinding.Binders.ServicesModelBinderProvider", "Microsoft.AspNetCore.Mvc.ModelBinding.Binders.BodyModelBinderProvider", "Microsoft.AspNetCore.Mvc.ModelBinding.Binders.HeaderModelBinderProvider", "Microsoft.AspNetCore.Mvc.ModelBinding.Binders.FloatingPointTypeModelBinderProvider", "Microsoft.AspNetCore.Mvc.ModelBinding.Binders.EnumTypeModelBinderProvider", "Microsoft.AspNetCore.Mvc.ModelBinding.Binders.DateTimeModelBinderProvider", "Microsoft.AspNetCore.Mvc.ModelBinding.Binders.SimpleTypeModelBinderProvider", "Microsoft.AspNetCore.Mvc.ModelBinding.Binders.CancellationTokenModelBinderProvider", "Microsoft.AspNetCore.Mvc.ModelBinding.Binders.ByteArrayModelBinderProvider", "Microsoft.AspNetCore.Mvc.ModelBinding.Binders.FormFileModelBinderProvider", "Microsoft.AspNetCore.Mvc.ModelBinding.Binders.FormCollectionModelBinderProvider", "Microsoft.AspNetCore.Mvc.ModelBinding.Binders.KeyValuePairModelBinderProvider", "Microsoft.AspNetCore.Mvc.ModelBinding.Binders.DictionaryModelBinderProvider", "Microsoft.AspNetCore.Mvc.ModelBinding.Binders.ArrayModelBinderProvider", "Microsoft.AspNetCore.Mvc.ModelBinding.Binders.CollectionModelBinderProvider", "Microsoft.AspNetCore.Mvc.ModelBinding.Binders.ComplexObjectModelBinderProvider"]
+2025-03-01 16:47:01 [Debug] Hosting starting
+2025-03-01 16:47:01 [Information] User profile is available. Using '"C:\Users\Symbios\AppData\Local\ASP.NET\DataProtection-Keys"' as key repository and Windows DPAPI to encrypt keys at rest.
+2025-03-01 16:47:01 [Debug] Reading data from file '"C:\Users\Symbios\AppData\Local\ASP.NET\DataProtection-Keys\key-c3e730c3-0386-4715-a6cd-3669e39caa9f.xml"'.
+2025-03-01 16:47:01 [Debug] Reading data from file '"C:\Users\Symbios\AppData\Local\ASP.NET\DataProtection-Keys\key-de31df2a-cbfe-400c-a3cd-5d390904cfcb.xml"'.
+2025-03-01 16:47:01 [Debug] Reading data from file '"C:\Users\Symbios\AppData\Local\ASP.NET\DataProtection-Keys\key-e179bf94-bb6e-4690-b010-e2ff1ca923fd.xml"'.
+2025-03-01 16:47:01 [Debug] Found key {c3e730c3-0386-4715-a6cd-3669e39caa9f}.
+2025-03-01 16:47:01 [Debug] Found key {de31df2a-cbfe-400c-a3cd-5d390904cfcb}.
+2025-03-01 16:47:01 [Debug] Found key {e179bf94-bb6e-4690-b010-e2ff1ca923fd}.
+2025-03-01 16:47:01 [Debug] Considering key {e179bf94-bb6e-4690-b010-e2ff1ca923fd} with expiration date 2025-04-24 05:39:25Z as default key.
+2025-03-01 16:47:01 [Debug] Forwarded activator type request from "Microsoft.AspNetCore.DataProtection.XmlEncryption.DpapiXmlDecryptor, Microsoft.AspNetCore.DataProtection, Version=6.0.0.0, Culture=neutral, PublicKeyToken=adb9793829ddae60" to "Microsoft.AspNetCore.DataProtection.XmlEncryption.DpapiXmlDecryptor, Microsoft.AspNetCore.DataProtection, Culture=neutral, PublicKeyToken=adb9793829ddae60"
+2025-03-01 16:47:01 [Debug] Decrypting secret element using Windows DPAPI.
+2025-03-01 16:47:01 [Debug] Forwarded activator type request from "Microsoft.AspNetCore.DataProtection.AuthenticatedEncryption.ConfigurationModel.AuthenticatedEncryptorDescriptorDeserializer, Microsoft.AspNetCore.DataProtection, Version=6.0.0.0, Culture=neutral, PublicKeyToken=adb9793829ddae60" to "Microsoft.AspNetCore.DataProtection.AuthenticatedEncryption.ConfigurationModel.AuthenticatedEncryptorDescriptorDeserializer, Microsoft.AspNetCore.DataProtection, Culture=neutral, PublicKeyToken=adb9793829ddae60"
+2025-03-01 16:47:01 [Debug] Opening CNG algorithm '"AES"' from provider 'null' with chaining mode CBC.
+2025-03-01 16:47:01 [Debug] Opening CNG algorithm '"SHA256"' from provider 'null' with HMAC.
+2025-03-01 16:47:01 [Debug] Using key {e179bf94-bb6e-4690-b010-e2ff1ca923fd} as the default key.
+2025-03-01 16:47:01 [Debug] Key ring with default key {e179bf94-bb6e-4690-b010-e2ff1ca923fd} was loaded during application startup.
+2025-03-01 16:47:01 [Information] Now listening on: "http://localhost:8000"
+2025-03-01 16:47:01 [Debug] Loaded hosting startup assembly "SymBiosBroadbandAPI2"
+2025-03-01 16:47:01 [Debug] Loaded hosting startup assembly "Microsoft.AspNetCore.Watch.BrowserRefresh"
+2025-03-01 16:47:01 [Debug] Loaded hosting startup assembly "Microsoft.WebTools.BrowserLink.Net"
+2025-03-01 16:47:01 [Information] Application started. Press Ctrl+C to shut down.
+2025-03-01 16:47:01 [Information] Hosting environment: "Production"
+2025-03-01 16:47:01 [Information] Content root path: "D:\SymBios Office Project\AppleWebAPIs\Apple_SymBiosBroadbandAPI\"
+2025-03-01 16:47:01 [Debug] Hosting started
+2025-03-01 16:47:24 [Debug] Connection id ""0HNAOMAIAJ8J9"" accepted.
+2025-03-01 16:47:24 [Debug] Connection id ""0HNAOMAIAJ8J9"" started.
+2025-03-01 16:47:24 [Information] Request starting HTTP/1.1 GET http://localhost:8000/swagger/index.html - -
+2025-03-01 16:47:24 [Debug] Wildcard detected, all requests with hosts will be allowed.
+2025-03-01 16:47:25 [Debug] Response markup is scheduled to include Browser Link script injection.
+2025-03-01 16:47:25 [Debug] Response markup is scheduled to include browser refresh script injection.
+2025-03-01 16:47:25 [Debug] Response markup was updated to include Browser Link script injection.
+2025-03-01 16:47:25 [Debug] Response markup was updated to include browser refresh script injection.
+2025-03-01 16:47:25 [Debug] Connection id ""0HNAOMAIAJ8J9"" completed keep alive response.
+2025-03-01 16:47:25 [Information] Request finished HTTP/1.1 GET http://localhost:8000/swagger/index.html - - - 200 - text/html;charset=utf-8 470.6351ms
+2025-03-01 16:47:25 [Debug] Connection id ""0HNAOMAIAJ8JA"" accepted.
+2025-03-01 16:47:25 [Debug] Connection id ""0HNAOMAIAJ8JA"" started.
+2025-03-01 16:47:25 [Debug] Connection id ""0HNAOMAIAJ8JB"" accepted.
+2025-03-01 16:47:25 [Debug] Connection id ""0HNAOMAIAJ8JB"" started.
+2025-03-01 16:47:25 [Information] Request starting HTTP/1.1 GET http://localhost:8000/swagger/swagger-ui-standalone-preset.js - -
+2025-03-01 16:47:25 [Information] Request starting HTTP/1.1 GET http://localhost:8000/swagger/swagger-ui-bundle.js - -
+2025-03-01 16:47:25 [Information] Request starting HTTP/1.1 GET http://localhost:8000/swagger/swagger-ui.css - -
+2025-03-01 16:47:25 [Information] Sending file. Request path: '"/swagger-ui.css"'. Physical path: '"N/A"'
+2025-03-01 16:47:25 [Information] Sending file. Request path: '"/swagger-ui-standalone-preset.js"'. Physical path: '"N/A"'
+2025-03-01 16:47:25 [Debug] Connection id ""0HNAOMAIAJ8J9"" completed keep alive response.
+2025-03-01 16:47:25 [Debug] Connection id ""0HNAOMAIAJ8JB"" completed keep alive response.
+2025-03-01 16:47:25 [Information] Request finished HTTP/1.1 GET http://localhost:8000/swagger/swagger-ui-standalone-preset.js - - - 200 337162 application/javascript 88.6005ms
+2025-03-01 16:47:25 [Information] Request finished HTTP/1.1 GET http://localhost:8000/swagger/swagger-ui.css - - - 200 143632 text/css 40.1307ms
+2025-03-01 16:47:25 [Information] Request starting HTTP/1.1 GET http://localhost:8000/_framework/aspnetcore-browser-refresh.js - -
+2025-03-01 16:47:25 [Information] Request starting HTTP/1.1 GET http://localhost:8000/_vs/browserLink - -
+2025-03-01 16:47:25 [Debug] Connection id ""0HNAOMAIAJ8J9"" completed keep alive response.
+2025-03-01 16:47:25 [Information] Request finished HTTP/1.1 GET http://localhost:8000/_framework/aspnetcore-browser-refresh.js - - - 200 13776 application/javascript;+charset=utf-8 5.5465ms
+2025-03-01 16:47:25 [Information] Sending file. Request path: '"/swagger-ui-bundle.js"'. Physical path: '"N/A"'
+2025-03-01 16:47:25 [Debug] Connection id ""0HNAOMAIAJ8JA"" completed keep alive response.
+2025-03-01 16:47:25 [Information] Request finished HTTP/1.1 GET http://localhost:8000/swagger/swagger-ui-bundle.js - - - 200 1092889 application/javascript 95.8611ms
+2025-03-01 16:47:25 [Debug] Connection id ""0HNAOMAIAJ8JB"" completed keep alive response.
+2025-03-01 16:47:25 [Information] Request finished HTTP/1.1 GET http://localhost:8000/_vs/browserLink - - - 200 - text/javascript;+charset=UTF-8 136.7316ms
+2025-03-01 16:47:25 [Information] Request starting HTTP/1.1 GET http://localhost:8000/swagger/v1/swagger.json - -
+2025-03-01 16:47:25 [Information] Request starting HTTP/1.1 GET http://localhost:8000/swagger/favicon-32x32.png - -
+2025-03-01 16:47:25 [Information] Sending file. Request path: '"/favicon-32x32.png"'. Physical path: '"N/A"'
+2025-03-01 16:47:25 [Debug] Connection id ""0HNAOMAIAJ8JA"" completed keep alive response.
+2025-03-01 16:47:25 [Information] Request finished HTTP/1.1 GET http://localhost:8000/swagger/favicon-32x32.png - - - 200 628 image/png 0.8944ms
+2025-03-01 16:47:25 [Debug] Connection id ""0HNAOMAIAJ8JB"" completed keep alive response.
+2025-03-01 16:47:25 [Information] Request finished HTTP/1.1 GET http://localhost:8000/swagger/v1/swagger.json - - - 200 - application/json;charset=utf-8 187.4513ms
+2025-03-01 16:48:20 [Information] Request starting HTTP/1.1 GET http://localhost:8000/swagger/index.html - -
+2025-03-01 16:48:20 [Debug] Response markup is scheduled to include Browser Link script injection.
+2025-03-01 16:48:20 [Debug] Response markup is scheduled to include browser refresh script injection.
+2025-03-01 16:48:20 [Debug] Response markup was updated to include Browser Link script injection.
+2025-03-01 16:48:20 [Debug] Response markup was updated to include browser refresh script injection.
+2025-03-01 16:48:20 [Debug] Connection id ""0HNAOMAIAJ8JB"" completed keep alive response.
+2025-03-01 16:48:20 [Information] Request finished HTTP/1.1 GET http://localhost:8000/swagger/index.html - - - 200 - text/html;charset=utf-8 18.6569ms
+2025-03-01 16:48:20 [Information] Request starting HTTP/1.1 GET http://localhost:8000/_framework/aspnetcore-browser-refresh.js - -
+2025-03-01 16:48:20 [Debug] Connection id ""0HNAOMAIAJ8JB"" completed keep alive response.
+2025-03-01 16:48:20 [Information] Request finished HTTP/1.1 GET http://localhost:8000/_framework/aspnetcore-browser-refresh.js - - - 200 13776 application/javascript;+charset=utf-8 0.3008ms
+2025-03-01 16:48:20 [Information] Request starting HTTP/1.1 GET http://localhost:8000/_vs/browserLink - -
+2025-03-01 16:48:20 [Debug] Connection id ""0HNAOMAIAJ8JB"" completed keep alive response.
+2025-03-01 16:48:20 [Information] Request finished HTTP/1.1 GET http://localhost:8000/_vs/browserLink - - - 200 - text/javascript;+charset=UTF-8 4.8044ms
+2025-03-01 16:48:21 [Information] Request starting HTTP/1.1 GET http://localhost:8000/swagger/v1/swagger.json - -
+2025-03-01 16:48:21 [Debug] Connection id ""0HNAOMAIAJ8JB"" completed keep alive response.
+2025-03-01 16:48:21 [Information] Request finished HTTP/1.1 GET http://localhost:8000/swagger/v1/swagger.json - - - 200 - application/json;charset=utf-8 7.0603ms
+2025-03-01 16:48:59 [Debug] Connection id ""0HNAOMAIAJ8JC"" accepted.
+2025-03-01 16:48:59 [Debug] Connection id ""0HNAOMAIAJ8JC"" started.
+2025-03-01 16:48:59 [Debug] Connection id ""0HNAOMAIAJ8JD"" accepted.
+2025-03-01 16:48:59 [Debug] Connection id ""0HNAOMAIAJ8JD"" started.
+2025-03-01 16:48:59 [Debug] Connection id ""0HNAOMAIAJ8JC"" received FIN.
+2025-03-01 16:48:59 [Information] Request starting HTTP/1.1 POST http://localhost:8000/v1/payments/paytm/checkPaytmTxnStatus/301-693653_20250201060004 - 0
+2025-03-01 16:48:59 [Debug] "POST" requests are not supported
+2025-03-01 16:48:59 [Debug] The request is insecure. Skipping HSTS header.
+2025-03-01 16:48:59 [Debug] Connection id ""0HNAOMAIAJ8JC"" sending FIN because: ""The Socket transport's send loop completed gracefully.""
+2025-03-01 16:48:59 [Debug] Connection id ""0HNAOMAIAJ8JC"" disconnecting.
+2025-03-01 16:48:59 [Debug] Connection id ""0HNAOMAIAJ8JC"" stopped.
+2025-03-01 16:48:59 [Debug] 1 candidate(s) found for the request path '"/v1/payments/paytm/checkPaytmTxnStatus/301-693653_20250201060004"'
+2025-03-01 16:48:59 [Debug] Endpoint '"SymBiosBroadbandAPI2.Controllers.PaymentController.CheckPaytmTransactionStatus (SymBiosBroadbandAPI2)"' with route pattern '"v1/payments/paytm/checkPaytmTxnStatus/{orderId}"' is valid for the request path '"/v1/payments/paytm/checkPaytmTxnStatus/301-693653_20250201060004"'
+2025-03-01 16:48:59 [Debug] Request matched endpoint '"SymBiosBroadbandAPI2.Controllers.PaymentController.CheckPaytmTransactionStatus (SymBiosBroadbandAPI2)"'
+2025-03-01 16:48:59 [Information] Executing endpoint '"SymBiosBroadbandAPI2.Controllers.PaymentController.CheckPaytmTransactionStatus (SymBiosBroadbandAPI2)"'
+2025-03-01 16:48:59 [Information] Route matched with "{action = \"CheckPaytmTransactionStatus\", controller = \"Payment\"}". Executing controller action with signature "System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult] CheckPaytmTransactionStatus(System.String)" on controller "SymBiosBroadbandAPI2.Controllers.PaymentController" ("SymBiosBroadbandAPI2").
+2025-03-01 16:48:59 [Debug] Execution plan of "authorization" filters (in the following order): ["None"]
+2025-03-01 16:48:59 [Debug] Execution plan of "resource" filters (in the following order): ["None"]
+2025-03-01 16:48:59 [Debug] Execution plan of "action" filters (in the following order): ["Microsoft.AspNetCore.Mvc.Filters.ControllerActionFilter (Order: -2147483648)", "Microsoft.AspNetCore.Mvc.ModelBinding.UnsupportedContentTypeFilter (Order: -3000)", "Microsoft.AspNetCore.Mvc.Infrastructure.ModelStateInvalidFilter (Order: -2000)", "SymBiosBroadbandAPI2.Jwt_Filter.JwtFilter"]
+2025-03-01 16:48:59 [Debug] Execution plan of "exception" filters (in the following order): ["None"]
+2025-03-01 16:48:59 [Debug] Execution plan of "result" filters (in the following order): ["Microsoft.AspNetCore.Mvc.Infrastructure.ClientErrorResultFilter (Order: -2000)"]
+2025-03-01 16:48:59 [Debug] Executing controller factory for controller "SymBiosBroadbandAPI2.Controllers.PaymentController" ("SymBiosBroadbandAPI2")
+2025-03-01 16:49:00 [Debug] An 'IServiceProvider' was created for internal use by Entity Framework.
+2025-03-01 16:49:00 [Debug] Executed controller factory for controller "SymBiosBroadbandAPI2.Controllers.PaymentController" ("SymBiosBroadbandAPI2")
+2025-03-01 16:49:00 [Debug] Attempting to bind parameter '"orderId"' of type '"System.String"' ...
+2025-03-01 16:49:00 [Debug] Attempting to bind parameter '"orderId"' of type '"System.String"' using the name '"orderId"' in request data ...
+2025-03-01 16:49:00 [Debug] Done attempting to bind parameter '"orderId"' of type '"System.String"'.
+2025-03-01 16:49:00 [Debug] Done attempting to bind parameter '"orderId"' of type '"System.String"'.
+2025-03-01 16:49:00 [Debug] Attempting to validate the bound parameter '"orderId"' of type '"System.String"' ...
+2025-03-01 16:49:00 [Debug] Done attempting to validate the bound parameter '"orderId"' of type '"System.String"'.
+2025-03-01 16:49:03 [Information] Entity Framework Core "6.0.26" initialized '"SymBiosBroadbandBillsNotifierContext"' using provider '"Microsoft.EntityFrameworkCore.SqlServer":"6.0.26"' with options: "None"
+2025-03-01 16:49:03 [Debug] '"SymBiosBroadbandBillsNotifierContext"' generated a temporary value for the property '"Id"."PaytmMobileAppLog"'. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values.
+2025-03-01 16:49:03 [Debug] Context '"SymBiosBroadbandBillsNotifierContext"' started tracking '"PaytmMobileAppLog"' entity. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values.
+2025-03-01 16:49:03 [Debug] SaveChanges starting for '"SymBiosBroadbandBillsNotifierContext"'.
+2025-03-01 16:49:03 [Debug] DetectChanges starting for '"SymBiosBroadbandBillsNotifierContext"'.
+2025-03-01 16:49:03 [Debug] DetectChanges completed for '"SymBiosBroadbandBillsNotifierContext"'.
+2025-03-01 16:49:03 [Debug] Opening connection to database '"SymBiosBroadbandBillsNotifier"' on server '"172.20.1.3"'.
+2025-03-01 16:49:04 [Debug] Opened connection to database '"SymBiosBroadbandBillsNotifier"' on server '"172.20.1.3"'.
+2025-03-01 16:49:04 [Debug] Beginning transaction with isolation level '"Unspecified"'.
+2025-03-01 16:49:04 [Debug] Began transaction with isolation level '"ReadCommitted"'.
+2025-03-01 16:49:04 [Debug] Creating DbCommand for '"ExecuteReader"'.
+2025-03-01 16:49:04 [Debug] Created DbCommand for '"ExecuteReader"' (4ms).
+2025-03-01 16:49:04 [Debug] Executing DbCommand [Parameters=["@p0='?' (Size = 500), @p1='?' (Size = 4000), @p2='?' (Size = 4000), @p3='?' (DbType = DateTime)"], CommandType='Text', CommandTimeout='30']"
+""SET NOCOUNT ON;
+INSERT INTO [PaytmMobileAppLogs] ([Identifier], [Message], [MessageTemplate], [TimeStamp])
+VALUES (@p0, @p1, @p2, @p3);
+SELECT [Id]
+FROM [PaytmMobileAppLogs]
+WHERE @@ROWCOUNT = 1 AND [Id] = scope_identity();"
+2025-03-01 16:49:04 [Information] Executed DbCommand ("102"ms) [Parameters=["@p0='?' (Size = 500), @p1='?' (Size = 4000), @p2='?' (Size = 4000), @p3='?' (DbType = DateTime)"], CommandType='Text', CommandTimeout='30']"
+""SET NOCOUNT ON;
+INSERT INTO [PaytmMobileAppLogs] ([Identifier], [Message], [MessageTemplate], [TimeStamp])
+VALUES (@p0, @p1, @p2, @p3);
+SELECT [Id]
+FROM [PaytmMobileAppLogs]
+WHERE @@ROWCOUNT = 1 AND [Id] = scope_identity();"
+2025-03-01 16:49:04 [Debug] The foreign key property '"PaytmMobileAppLog"."Id"' was detected as changed. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see property values.
+2025-03-01 16:49:04 [Debug] A data reader was disposed.
+2025-03-01 16:49:04 [Debug] Committing transaction.
+2025-03-01 16:49:04 [Debug] Committed transaction.
+2025-03-01 16:49:04 [Debug] Closing connection to database '"SymBiosBroadbandBillsNotifier"' on server '"172.20.1.3"'.
+2025-03-01 16:49:04 [Debug] Closed connection to database '"SymBiosBroadbandBillsNotifier"' on server '"172.20.1.3"'.
+2025-03-01 16:49:04 [Debug] Disposing transaction.
+2025-03-01 16:49:04 [Debug] An entity of type '"PaytmMobileAppLog"' tracked by '"SymBiosBroadbandBillsNotifierContext"' changed state from 'Added' to 'Unchanged'. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values.
+2025-03-01 16:49:04 [Debug] SaveChanges completed for '"SymBiosBroadbandBillsNotifierContext"' with 1 entities written to the database.
+2025-03-01 16:49:04 [Debug] List of registered output formatters, in the following order: ["Microsoft.AspNetCore.Mvc.Formatters.HttpNoContentOutputFormatter", "Microsoft.AspNetCore.Mvc.Formatters.StringOutputFormatter", "Microsoft.AspNetCore.Mvc.Formatters.StreamOutputFormatter", "Microsoft.AspNetCore.Mvc.Formatters.SystemTextJsonOutputFormatter"]
+2025-03-01 16:49:04 [Debug] No information found on request to perform content negotiation.
+2025-03-01 16:49:04 [Debug] Attempting to select an output formatter without using a content type as no explicit content types were specified for the response.
+2025-03-01 16:49:04 [Debug] Attempting to select the first formatter in the output formatters list which can write the result.
+2025-03-01 16:49:04 [Debug] Selected output formatter '"Microsoft.AspNetCore.Mvc.Formatters.SystemTextJsonOutputFormatter"' and content type '"application/json"' to write the response.
+2025-03-01 16:49:04 [Information] Executing "OkObjectResult", writing value of type '"SymBiosBroadbandAPI2.DTO.PaytmValidateTransactionResponseBody"'.
+2025-03-01 16:49:04 [Information] Executed action "SymBiosBroadbandAPI2.Controllers.PaymentController.CheckPaytmTransactionStatus (SymBiosBroadbandAPI2)" in 4861.8863ms
+2025-03-01 16:49:04 [Information] Executed endpoint '"SymBiosBroadbandAPI2.Controllers.PaymentController.CheckPaytmTransactionStatus (SymBiosBroadbandAPI2)"'
+2025-03-01 16:49:04 [Debug] Connection id ""0HNAOMAIAJ8JD"" completed keep alive response.
+2025-03-01 16:49:04 [Debug] '"SymBiosBroadbandBillsNotifierContext"' disposed.
+2025-03-01 16:49:04 [Information] Request finished HTTP/1.1 POST http://localhost:8000/v1/payments/paytm/checkPaytmTxnStatus/301-693653_20250201060004 - 0 - 200 - application/json;+charset=utf-8 5012.0850ms
+2025-03-01 16:52:31 [Debug] Connection id ""0HNAOMAIAJ8JA"" received FIN.
+2025-03-01 16:52:31 [Debug] Connection id ""0HNAOMAIAJ8J9"" received FIN.
+2025-03-01 16:52:31 [Debug] Connection id ""0HNAOMAIAJ8JA"" disconnecting.
+2025-03-01 16:52:31 [Debug] Connection id ""0HNAOMAIAJ8JA"" stopped.
+2025-03-01 16:52:31 [Debug] Connection id ""0HNAOMAIAJ8J9"" disconnecting.
+2025-03-01 16:52:31 [Debug] Connection id ""0HNAOMAIAJ8JA"" sending FIN because: ""The Socket transport's send loop completed gracefully.""
+2025-03-01 16:52:31 [Debug] Connection id ""0HNAOMAIAJ8J9"" sending FIN because: ""The Socket transport's send loop completed gracefully.""
+2025-03-01 16:52:31 [Debug] Connection id ""0HNAOMAIAJ8J9"" stopped.
+2025-03-01 16:53:32 [Debug] Connection id ""0HNAOMAIAJ8JB"" received FIN.
+2025-03-01 16:53:32 [Debug] Connection id ""0HNAOMAIAJ8JB"" sending FIN because: ""The Socket transport's send loop completed gracefully.""
+2025-03-01 16:53:32 [Debug] Connection id ""0HNAOMAIAJ8JB"" disconnecting.
+2025-03-01 16:53:32 [Debug] Connection id ""0HNAOMAIAJ8JB"" stopped.
+2025-03-01 16:55:20 [Debug] Connection id ""0HNAOMAIAJ8JE"" accepted.
+2025-03-01 16:55:20 [Debug] Connection id ""0HNAOMAIAJ8JE"" started.
+2025-03-01 16:55:20 [Information] Request starting HTTP/1.1 POST http://localhost:8000/v1/payments/update/dynamicqr application/json 20
+2025-03-01 16:55:20 [Debug] "POST" requests are not supported
+2025-03-01 16:55:20 [Debug] The request is insecure. Skipping HSTS header.
+2025-03-01 16:55:20 [Debug] 1 candidate(s) found for the request path '"/v1/payments/update/dynamicqr"'
+2025-03-01 16:55:20 [Debug] Endpoint '"SymBiosBroadbandAPI2.Controllers.PaymentController.AutoUpdateDynamicQR (SymBiosBroadbandAPI2)"' with route pattern '"v1/payments/update/dynamicqr"' is valid for the request path '"/v1/payments/update/dynamicqr"'
+2025-03-01 16:55:20 [Debug] Request matched endpoint '"SymBiosBroadbandAPI2.Controllers.PaymentController.AutoUpdateDynamicQR (SymBiosBroadbandAPI2)"'
+2025-03-01 16:55:20 [Debug] The request has an origin header: '"http://localhost:8000"'.
+2025-03-01 16:55:20 [Information] CORS policy execution successful.
+2025-03-01 16:55:20 [Information] Executing endpoint '"SymBiosBroadbandAPI2.Controllers.PaymentController.AutoUpdateDynamicQR (SymBiosBroadbandAPI2)"'
+2025-03-01 16:55:20 [Information] Route matched with "{action = \"AutoUpdateDynamicQR\", controller = \"Payment\"}". Executing controller action with signature "System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult] AutoUpdateDynamicQR(System.String, System.String, System.Collections.Generic.List`1[System.String])" on controller "SymBiosBroadbandAPI2.Controllers.PaymentController" ("SymBiosBroadbandAPI2").
+2025-03-01 16:55:20 [Debug] Execution plan of "authorization" filters (in the following order): ["None"]
+2025-03-01 16:55:20 [Debug] Execution plan of "resource" filters (in the following order): ["None"]
+2025-03-01 16:55:20 [Debug] Execution plan of "action" filters (in the following order): ["Microsoft.AspNetCore.Mvc.Filters.ControllerActionFilter (Order: -2147483648)", "Microsoft.AspNetCore.Mvc.ModelBinding.UnsupportedContentTypeFilter (Order: -3000)", "Microsoft.AspNetCore.Mvc.Infrastructure.ModelStateInvalidFilter (Order: -2000)", "SymBiosBroadbandAPI2.Jwt_Filter.JwtFilter"]
+2025-03-01 16:55:20 [Debug] Execution plan of "exception" filters (in the following order): ["None"]
+2025-03-01 16:55:20 [Debug] Execution plan of "result" filters (in the following order): ["Microsoft.AspNetCore.Mvc.Infrastructure.ClientErrorResultFilter (Order: -2000)"]
+2025-03-01 16:55:20 [Debug] Executing controller factory for controller "SymBiosBroadbandAPI2.Controllers.PaymentController" ("SymBiosBroadbandAPI2")
+2025-03-01 16:55:20 [Debug] Executed controller factory for controller "SymBiosBroadbandAPI2.Controllers.PaymentController" ("SymBiosBroadbandAPI2")
+2025-03-01 16:55:20 [Debug] Attempting to bind parameter '"username"' of type '"System.String"' ...
+2025-03-01 16:55:20 [Debug] Attempting to bind parameter '"username"' of type '"System.String"' using the name '"username"' in request data ...
+2025-03-01 16:55:20 [Debug] Attempting to bind parameter '"username"' of type '"System.String"' using the name '"username"' in request data ...
+2025-03-01 16:55:20 [Debug] Done attempting to bind parameter '"username"' of type '"System.String"'.
+2025-03-01 16:55:20 [Debug] Done attempting to bind parameter '"username"' of type '"System.String"'.
+2025-03-01 16:55:20 [Debug] Done attempting to bind parameter '"username"' of type '"System.String"'.
+2025-03-01 16:55:20 [Debug] Attempting to validate the bound parameter '"username"' of type '"System.String"' ...
+2025-03-01 16:55:20 [Debug] Done attempting to validate the bound parameter '"username"' of type '"System.String"'.
+2025-03-01 16:55:20 [Debug] Attempting to bind parameter '"password"' of type '"System.String"' ...
+2025-03-01 16:55:20 [Debug] Attempting to bind parameter '"password"' of type '"System.String"' using the name '"password"' in request data ...
+2025-03-01 16:55:20 [Debug] Attempting to bind parameter '"password"' of type '"System.String"' using the name '"password"' in request data ...
+2025-03-01 16:55:20 [Debug] Done attempting to bind parameter '"password"' of type '"System.String"'.
+2025-03-01 16:55:20 [Debug] Done attempting to bind parameter '"password"' of type '"System.String"'.
+2025-03-01 16:55:20 [Debug] Done attempting to bind parameter '"password"' of type '"System.String"'.
+2025-03-01 16:55:20 [Debug] Attempting to validate the bound parameter '"password"' of type '"System.String"' ...
+2025-03-01 16:55:20 [Debug] Done attempting to validate the bound parameter '"password"' of type '"System.String"'.
+2025-03-01 16:55:20 [Debug] Attempting to bind parameter '"userids"' of type '"System.Collections.Generic.List`1[System.String]"' ...
+2025-03-01 16:55:20 [Debug] Attempting to bind parameter '"userids"' of type '"System.Collections.Generic.List`1[System.String]"' using the name '""' in request data ...
+2025-03-01 16:55:20 [Debug] Selected input formatter '"Microsoft.AspNetCore.Mvc.Formatters.SystemTextJsonInputFormatter"' for content type '"application/json"'.
+2025-03-01 16:55:20 [Debug] Connection id ""0HNAOMAIAJ8JE"", Request id ""0HNAOMAIAJ8JE:00000002"": started reading request body.
+2025-03-01 16:55:20 [Debug] Connection id ""0HNAOMAIAJ8JE"", Request id ""0HNAOMAIAJ8JE:00000002"": done reading request body.
+2025-03-01 16:55:20 [Debug] JSON input formatter succeeded, deserializing to type '"System.Collections.Generic.List`1[[System.String, System.Private.CoreLib, Version=6.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]"'
+2025-03-01 16:55:20 [Debug] Done attempting to bind parameter '"userids"' of type '"System.Collections.Generic.List`1[System.String]"'.
+2025-03-01 16:55:20 [Debug] Done attempting to bind parameter '"userids"' of type '"System.Collections.Generic.List`1[System.String]"'.
+2025-03-01 16:55:20 [Debug] Attempting to validate the bound parameter '"userids"' of type '"System.Collections.Generic.List`1[System.String]"' ...
+2025-03-01 16:55:20 [Debug] Done attempting to validate the bound parameter '"userids"' of type '"System.Collections.Generic.List`1[System.String]"'.
+2025-03-01 16:55:21 [Warning] The decimal property '"Logid"' is part of a key on entity type '"Syseventlog"'. If the configured precision and scale don't match the column type in the database, this will cause values to be silently truncated if they do not fit in the default precision and scale. Consider using a different property as the key, or make sure that the database column type matches the model configuration and enable decimal rounding warnings using 'SET NUMERIC_ROUNDABORT ON'.
+2025-03-01 16:55:21 [Information] Entity Framework Core "6.0.26" initialized '"APPLE_MULTILOCATIONSContext"' using provider '"Microsoft.EntityFrameworkCore.SqlServer":"6.0.26"' with options: "None"
+2025-03-01 16:55:21 [Debug] Compiling query expression: "
+"'"DbSet<Systemusermaster>()
+    .Where(s => s.Empid.Equals(\"developer\") && s.Password.Equals(__hashedPassword_0))
+    .FirstOrDefault()"'
+2025-03-01 16:55:21 [Debug] Generated query execution expression: "
+"'"queryContext => ShapedQueryCompilingExpressionVisitor.SingleOrDefaultAsync<Systemusermaster>(
+    asyncEnumerable: new SingleQueryingEnumerable<Systemusermaster>(
+        (RelationalQueryContext)queryContext, 
+        RelationalCommandCache.SelectExpression(
+            Projection Mapping:
+                EmptyProjectionMember -> Dictionary<IProperty, int> { [Property: Systemusermaster.Empid (string) Required PK AfterSave:Throw MaxLength(20), 0], [Property: Systemusermaster.Designation (string) MaxLength(100), 1], [Property: Systemusermaster.Dob (DateTime?), 2], [Property: Systemusermaster.Emailid (string) MaxLength(50), 3], [Property: Systemusermaster.Forgotpassword (bool?), 4], [Property: Systemusermaster.Locationrights (string) MaxLength(100), 5], [Property: Systemusermaster.Mobilenum (double?), 6], [Property: Systemusermaster.Modby (string) MaxLength(20), 7], [Property: Systemusermaster.Modon (DateTime?), 8], [Property: Systemusermaster.Modulerights (string) MaxLength(50), 9], [Property: Systemusermaster.Name (string) MaxLength(100), 10], [Property: Systemusermaster.Password (string) MaxLength(20), 11], [Property: Systemusermaster.Priv (decimal?), 12], [Property: Systemusermaster.Remarks (string) MaxLength(500), 13], [Property: Systemusermaster.Status (string) MaxLength(1) Ansi, 14], [Property: Systemusermaster.Whatsappno (double?), 15] }
+            SELECT TOP(1) s.EMPID, s.DESIGNATION, s.DOB, s.EMAILID, s.FORGOTPASSWORD, s.LOCATIONRIGHTS, s.MOBILENUM, s.MODBY, s.MODON, s.MODULERIGHTS, s.NAME, s.PASSWORD, s.PRIV, s.Remarks, s.STATUS, s.WHATSAPPNO
+            FROM SYSTEMUSERMASTER AS s
+            WHERE (s.EMPID == N'developer') && (s.PASSWORD == @__hashedPassword_0)), 
+        Func<QueryContext, DbDataReader, ResultContext, SingleQueryResultCoordinator, Systemusermaster>, 
+        SymBiosBroadbandAPI2.Models.MULTModel.APPLE_MULTILOCATIONS.APPLE_MULTILOCATIONSContext, 
+        False, 
+        False, 
+        True
+    ), 
+    cancellationToken: queryContext.CancellationToken)"'
+2025-03-01 16:55:21 [Debug] Creating DbCommand for '"ExecuteReader"'.
+2025-03-01 16:55:21 [Debug] Created DbCommand for '"ExecuteReader"' (0ms).
+2025-03-01 16:55:21 [Debug] Opening connection to database '"APPLE_MULTILOCATIONS"' on server '"172.20.1.3"'.
+2025-03-01 16:55:21 [Debug] Opened connection to database '"APPLE_MULTILOCATIONS"' on server '"172.20.1.3"'.
+2025-03-01 16:55:21 [Debug] Executing DbCommand [Parameters=["@__hashedPassword_0='?' (Size = 20)"], CommandType='Text', CommandTimeout='30']"
+""SELECT TOP(1) [s].[EMPID], [s].[DESIGNATION], [s].[DOB], [s].[EMAILID], [s].[FORGOTPASSWORD], [s].[LOCATIONRIGHTS], [s].[MOBILENUM], [s].[MODBY], [s].[MODON], [s].[MODULERIGHTS], [s].[NAME], [s].[PASSWORD], [s].[PRIV], [s].[Remarks], [s].[STATUS], [s].[WHATSAPPNO]
+FROM [SYSTEMUSERMASTER] AS [s]
+WHERE ([s].[EMPID] = N'developer') AND ([s].[PASSWORD] = @__hashedPassword_0)"
+2025-03-01 16:55:21 [Information] Executed DbCommand ("13"ms) [Parameters=["@__hashedPassword_0='?' (Size = 20)"], CommandType='Text', CommandTimeout='30']"
+""SELECT TOP(1) [s].[EMPID], [s].[DESIGNATION], [s].[DOB], [s].[EMAILID], [s].[FORGOTPASSWORD], [s].[LOCATIONRIGHTS], [s].[MOBILENUM], [s].[MODBY], [s].[MODON], [s].[MODULERIGHTS], [s].[NAME], [s].[PASSWORD], [s].[PRIV], [s].[Remarks], [s].[STATUS], [s].[WHATSAPPNO]
+FROM [SYSTEMUSERMASTER] AS [s]
+WHERE ([s].[EMPID] = N'developer') AND ([s].[PASSWORD] = @__hashedPassword_0)"
+2025-03-01 16:55:21 [Debug] Context '"APPLE_MULTILOCATIONSContext"' started tracking '"Systemusermaster"' entity. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values.
+2025-03-01 16:55:21 [Debug] A data reader was disposed.
+2025-03-01 16:55:21 [Debug] Closing connection to database '"APPLE_MULTILOCATIONS"' on server '"172.20.1.3"'.
+2025-03-01 16:55:21 [Debug] Closed connection to database '"APPLE_MULTILOCATIONS"' on server '"172.20.1.3"'.
+2025-03-01 16:55:21 [Information] Entity Framework Core "6.0.26" initialized '"SymBiosBroadbandBillsNotifierContext"' using provider '"Microsoft.EntityFrameworkCore.SqlServer":"6.0.26"' with options: "None"
+2025-03-01 16:55:21 [Debug] Compiling query expression: "
+"'"DbSet<MailQueue>()
+    .Where(sb => sb.Qrorderid != null && __userId_0.Contains(sb.Userid))"'
+2025-03-01 16:55:21 [Debug] Generated query execution expression: "
+"'"queryContext => new SingleQueryingEnumerable<MailQueue>(
+    (RelationalQueryContext)queryContext, 
+    RelationalCommandCache.SelectExpression(
+        Projection Mapping:
+            EmptyProjectionMember -> Dictionary<IProperty, int> { [Property: MailQueue.Id (int) Required PK AfterSave:Throw ValueGenerated.OnAdd, 0], [Property: MailQueue.BillDate (DateTime?), 1], [Property: MailQueue.BillFileUrlName (string) MaxLength(500), 2], [Property: MailQueue.BillFileUrlNameTemp (string) MaxLength(500), 3], [Property: MailQueue.BillNumber (string) MaxLength(50), 4], [Property: MailQueue.Billcycleid (int?), 5], [Property: MailQueue.Billenddate (DateTime?), 6], [Property: MailQueue.Billfilename (string) MaxLength(200), 7], [Property: MailQueue.BillingMonth (string) MaxLength(50), 8], [Property: MailQueue.Billplanid (string) MaxLength(50), 9], [Property: MailQueue.Billstartdate (DateTime?), 10], [Property: MailQueue.CreatedTimestamp (DateTime?) ValueGenerated.OnAdd, 11], [Property: MailQueue.DeliveryTimestamp (DateTime?), 12], [Property: MailQueue.Duedate1 (DateTime?), 13], [Property: MailQueue.Duedate2 (DateTime?), 14], [Property: MailQueue.EmailId (string) MaxLength(50), 15], [Property: MailQueue.EmailSentFrom (string) MaxLength(100), 16], [Property: MailQueue.IsInvalidEmail (bool?), 17], [Property: MailQueue.LocationCode (string) MaxLength(5), 18], [Property: MailQueue.MailDeliveryStatus (string) ValueGenerated.OnAdd MaxLength(1) Ansi, 19], [Property: MailQueue.Mobilenumber (string) MaxLength(15) Ansi, 20], [Property: MailQueue.Name (string) MaxLength(250), 21], [Property: MailQueue.Pdfbillfullpath (string) MaxLength(500), 22], [Property: MailQueue.Pdfgenerated (bool?), 23], [Property: MailQueue.Qrdata (string) MaxLength(1000), 24], [Property: MailQueue.Qrid (string) MaxLength(100), 25], [Property: MailQueue.Qrimage (string) MaxLength(2500), 26], [Property: MailQueue.Qrname (string) MaxLength(50), 27], [Property: MailQueue.Qrorderid (string) MaxLength(200), 28], [Property: MailQueue.Qrpath (string) MaxLength(200), 29], [Property: MailQueue.Remarks (string) MaxLength(500), 30], [Property: MailQueue.Status (string) MaxLength(10), 31], [Property: MailQueue.Totaloutstanding (double?), 32], [Property: MailQueue.Totaloutstandingwithlatefine (double?), 33], [Property: MailQueue.Totaloutstandingwithlatefine2 (double?), 34], [Property: MailQueue.Userid (string) MaxLength(12), 35], [Property: MailQueue.Username (string) MaxLength(50) Ansi, 36], [Property: MailQueue.Whatsappnumber (string) MaxLength(15), 37] }
+        SELECT m.ID, m.BillDate, m.BILL_FILE_URL_NAME, m.BILL_FILE_URL_NAME_TEMP, m.BillNumber, m.billcycleid, m.billenddate, m.BILLFILENAME, m.BillingMonth, m.BILLPLANID, m.Billstartdate, m.createdTimestamp, m.DeliveryTimestamp, m.DUEDATE1, m.DUEDATE2, m.EmailID, m.EmailSentFrom, m.isInvalidEmail, m.LocationCode, m.MailDeliveryStatus, m.mobilenumber, m.Name, m.PDFBILLFULLPATH, m.PDFGenerated, m.QRDATA, m.QRID, m.QRImage, m.QRNAME, m.QRorderid, m.QRPATH, m.Remarks, m.Status, m.totaloutstanding, m.TOTALOUTSTANDINGWITHLATEFINE, m.TOTALOUTSTANDINGWITHLATEFINE2, m.userid, m.username, m.whatsappnumber
+        FROM MailQueue AS m
+        WHERE (m.QRorderid != NULL) && m.userid IN (@__userId_0)), 
+    Func<QueryContext, DbDataReader, ResultContext, SingleQueryResultCoordinator, MailQueue>, 
+    SymBiosBroadbandAPI2.Models.BillNotifierModel.SymBiosBroadbandBillsNotifierContext, 
+    False, 
+    False, 
+    True
+)"'
+2025-03-01 16:55:21 [Debug] Creating DbCommand for '"ExecuteReader"'.
+2025-03-01 16:55:21 [Debug] Created DbCommand for '"ExecuteReader"' (1ms).
+2025-03-01 16:55:21 [Debug] Opening connection to database '"SymBiosBroadbandBillsNotifier"' on server '"172.20.1.3"'.
+2025-03-01 16:55:21 [Debug] Opened connection to database '"SymBiosBroadbandBillsNotifier"' on server '"172.20.1.3"'.
+2025-03-01 16:55:21 [Debug] Executing DbCommand [Parameters=[""], CommandType='Text', CommandTimeout='30']"
+""SELECT [m].[ID], [m].[BillDate], [m].[BILL_FILE_URL_NAME], [m].[BILL_FILE_URL_NAME_TEMP], [m].[BillNumber], [m].[billcycleid], [m].[billenddate], [m].[BILLFILENAME], [m].[BillingMonth], [m].[BILLPLANID], [m].[Billstartdate], [m].[createdTimestamp], [m].[DeliveryTimestamp], [m].[DUEDATE1], [m].[DUEDATE2], [m].[EmailID], [m].[EmailSentFrom], [m].[isInvalidEmail], [m].[LocationCode], [m].[MailDeliveryStatus], [m].[mobilenumber], [m].[Name], [m].[PDFBILLFULLPATH], [m].[PDFGenerated], [m].[QRDATA], [m].[QRID], [m].[QRImage], [m].[QRNAME], [m].[QRorderid], [m].[QRPATH], [m].[Remarks], [m].[Status], [m].[totaloutstanding], [m].[TOTALOUTSTANDINGWITHLATEFINE], [m].[TOTALOUTSTANDINGWITHLATEFINE2], [m].[userid], [m].[username], [m].[whatsappnumber]
+FROM [MailQueue] AS [m]
+WHERE ([m].[QRorderid] IS NOT NULL) AND ([m].[userid] = N'DMP-SCLX5212')"
+2025-03-01 16:55:22 [Information] Executed DbCommand ("6"ms) [Parameters=[""], CommandType='Text', CommandTimeout='30']"
+""SELECT [m].[ID], [m].[BillDate], [m].[BILL_FILE_URL_NAME], [m].[BILL_FILE_URL_NAME_TEMP], [m].[BillNumber], [m].[billcycleid], [m].[billenddate], [m].[BILLFILENAME], [m].[BillingMonth], [m].[BILLPLANID], [m].[Billstartdate], [m].[createdTimestamp], [m].[DeliveryTimestamp], [m].[DUEDATE1], [m].[DUEDATE2], [m].[EmailID], [m].[EmailSentFrom], [m].[isInvalidEmail], [m].[LocationCode], [m].[MailDeliveryStatus], [m].[mobilenumber], [m].[Name], [m].[PDFBILLFULLPATH], [m].[PDFGenerated], [m].[QRDATA], [m].[QRID], [m].[QRImage], [m].[QRNAME], [m].[QRorderid], [m].[QRPATH], [m].[Remarks], [m].[Status], [m].[totaloutstanding], [m].[TOTALOUTSTANDINGWITHLATEFINE], [m].[TOTALOUTSTANDINGWITHLATEFINE2], [m].[userid], [m].[username], [m].[whatsappnumber]
+FROM [MailQueue] AS [m]
+WHERE ([m].[QRorderid] IS NOT NULL) AND ([m].[userid] = N'DMP-SCLX5212')"
+2025-03-01 16:55:22 [Debug] A data reader was disposed.
+2025-03-01 16:55:22 [Debug] Closing connection to database '"SymBiosBroadbandBillsNotifier"' on server '"172.20.1.3"'.
+2025-03-01 16:55:22 [Debug] Closed connection to database '"SymBiosBroadbandBillsNotifier"' on server '"172.20.1.3"'.
+2025-03-01 16:55:22 [Debug] List of registered output formatters, in the following order: ["Microsoft.AspNetCore.Mvc.Formatters.HttpNoContentOutputFormatter", "Microsoft.AspNetCore.Mvc.Formatters.StringOutputFormatter", "Microsoft.AspNetCore.Mvc.Formatters.StreamOutputFormatter", "Microsoft.AspNetCore.Mvc.Formatters.SystemTextJsonOutputFormatter"]
+2025-03-01 16:55:22 [Debug] No information found on request to perform content negotiation.
+2025-03-01 16:55:22 [Debug] Attempting to select an output formatter without using a content type as no explicit content types were specified for the response.
+2025-03-01 16:55:22 [Debug] Attempting to select the first formatter in the output formatters list which can write the result.
+2025-03-01 16:55:22 [Debug] Selected output formatter '"Microsoft.AspNetCore.Mvc.Formatters.SystemTextJsonOutputFormatter"' and content type '"application/json"' to write the response.
+2025-03-01 16:55:22 [Information] Executing "OkObjectResult", writing value of type '"<>f__AnonymousType16`3[[SymBiosBroadbandAPI2.Config.HttpStatusCode, SymBiosBroadbandAPI2, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null],[System.String, System.Private.CoreLib, Version=6.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Collections.Generic.List`1[[SymBiosBroadbandAPI2.DTO.BillPaymentRecieptDTO, SymBiosBroadbandAPI2, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]], System.Private.CoreLib, Version=6.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]"'.
+2025-03-01 16:55:22 [Information] Executed action "SymBiosBroadbandAPI2.Controllers.PaymentController.AutoUpdateDynamicQR (SymBiosBroadbandAPI2)" in 1383.9304ms
+2025-03-01 16:55:22 [Information] Executed endpoint '"SymBiosBroadbandAPI2.Controllers.PaymentController.AutoUpdateDynamicQR (SymBiosBroadbandAPI2)"'
+2025-03-01 16:55:22 [Debug] Connection id ""0HNAOMAIAJ8JE"" completed keep alive response.
+2025-03-01 16:55:22 [Debug] '"APPLE_MULTILOCATIONSContext"' disposed.
+2025-03-01 16:55:22 [Debug] '"SymBiosBroadbandBillsNotifierContext"' disposed.
+2025-03-01 16:55:22 [Information] Request finished HTTP/1.1 POST http://localhost:8000/v1/payments/update/dynamicqr application/json 20 - 200 - application/json;+charset=utf-8 1419.8380ms
+2025-03-01 16:55:52 [Information] Request starting HTTP/1.1 POST http://localhost:8000/v1/payments/update/dynamicqr application/json 20
+2025-03-01 16:55:52 [Debug] "POST" requests are not supported
+2025-03-01 16:55:52 [Debug] The request is insecure. Skipping HSTS header.
+2025-03-01 16:55:52 [Debug] 1 candidate(s) found for the request path '"/v1/payments/update/dynamicqr"'
+2025-03-01 16:55:52 [Debug] Endpoint '"SymBiosBroadbandAPI2.Controllers.PaymentController.AutoUpdateDynamicQR (SymBiosBroadbandAPI2)"' with route pattern '"v1/payments/update/dynamicqr"' is valid for the request path '"/v1/payments/update/dynamicqr"'
+2025-03-01 16:55:52 [Debug] Request matched endpoint '"SymBiosBroadbandAPI2.Controllers.PaymentController.AutoUpdateDynamicQR (SymBiosBroadbandAPI2)"'
+2025-03-01 16:55:52 [Debug] The request has an origin header: '"http://localhost:8000"'.
+2025-03-01 16:55:52 [Information] CORS policy execution successful.
+2025-03-01 16:55:52 [Information] Executing endpoint '"SymBiosBroadbandAPI2.Controllers.PaymentController.AutoUpdateDynamicQR (SymBiosBroadbandAPI2)"'
+2025-03-01 16:55:52 [Information] Route matched with "{action = \"AutoUpdateDynamicQR\", controller = \"Payment\"}". Executing controller action with signature "System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult] AutoUpdateDynamicQR(System.String, System.String, System.Collections.Generic.List`1[System.String])" on controller "SymBiosBroadbandAPI2.Controllers.PaymentController" ("SymBiosBroadbandAPI2").
+2025-03-01 16:55:52 [Debug] Execution plan of "authorization" filters (in the following order): ["None"]
+2025-03-01 16:55:52 [Debug] Execution plan of "resource" filters (in the following order): ["None"]
+2025-03-01 16:55:52 [Debug] Execution plan of "action" filters (in the following order): ["Microsoft.AspNetCore.Mvc.Filters.ControllerActionFilter (Order: -2147483648)", "Microsoft.AspNetCore.Mvc.ModelBinding.UnsupportedContentTypeFilter (Order: -3000)", "Microsoft.AspNetCore.Mvc.Infrastructure.ModelStateInvalidFilter (Order: -2000)", "SymBiosBroadbandAPI2.Jwt_Filter.JwtFilter"]
+2025-03-01 16:55:52 [Debug] Execution plan of "exception" filters (in the following order): ["None"]
+2025-03-01 16:55:52 [Debug] Execution plan of "result" filters (in the following order): ["Microsoft.AspNetCore.Mvc.Infrastructure.ClientErrorResultFilter (Order: -2000)"]
+2025-03-01 16:55:52 [Debug] Executing controller factory for controller "SymBiosBroadbandAPI2.Controllers.PaymentController" ("SymBiosBroadbandAPI2")
+2025-03-01 16:55:52 [Debug] Executed controller factory for controller "SymBiosBroadbandAPI2.Controllers.PaymentController" ("SymBiosBroadbandAPI2")
+2025-03-01 16:55:52 [Debug] Attempting to bind parameter '"username"' of type '"System.String"' ...
+2025-03-01 16:55:52 [Debug] Attempting to bind parameter '"username"' of type '"System.String"' using the name '"username"' in request data ...
+2025-03-01 16:55:52 [Debug] Attempting to bind parameter '"username"' of type '"System.String"' using the name '"username"' in request data ...
+2025-03-01 16:55:52 [Debug] Done attempting to bind parameter '"username"' of type '"System.String"'.
+2025-03-01 16:55:52 [Debug] Done attempting to bind parameter '"username"' of type '"System.String"'.
+2025-03-01 16:55:52 [Debug] Done attempting to bind parameter '"username"' of type '"System.String"'.
+2025-03-01 16:55:52 [Debug] Attempting to validate the bound parameter '"username"' of type '"System.String"' ...
+2025-03-01 16:55:52 [Debug] Done attempting to validate the bound parameter '"username"' of type '"System.String"'.
+2025-03-01 16:55:52 [Debug] Attempting to bind parameter '"password"' of type '"System.String"' ...
+2025-03-01 16:55:52 [Debug] Attempting to bind parameter '"password"' of type '"System.String"' using the name '"password"' in request data ...
+2025-03-01 16:55:52 [Debug] Attempting to bind parameter '"password"' of type '"System.String"' using the name '"password"' in request data ...
+2025-03-01 16:55:52 [Debug] Done attempting to bind parameter '"password"' of type '"System.String"'.
+2025-03-01 16:55:52 [Debug] Done attempting to bind parameter '"password"' of type '"System.String"'.
+2025-03-01 16:55:52 [Debug] Done attempting to bind parameter '"password"' of type '"System.String"'.
+2025-03-01 16:55:52 [Debug] Attempting to validate the bound parameter '"password"' of type '"System.String"' ...
+2025-03-01 16:55:52 [Debug] Done attempting to validate the bound parameter '"password"' of type '"System.String"'.
+2025-03-01 16:55:52 [Debug] Attempting to bind parameter '"userids"' of type '"System.Collections.Generic.List`1[System.String]"' ...
+2025-03-01 16:55:52 [Debug] Attempting to bind parameter '"userids"' of type '"System.Collections.Generic.List`1[System.String]"' using the name '""' in request data ...
+2025-03-01 16:55:52 [Debug] Selected input formatter '"Microsoft.AspNetCore.Mvc.Formatters.SystemTextJsonInputFormatter"' for content type '"application/json"'.
+2025-03-01 16:55:52 [Debug] Connection id ""0HNAOMAIAJ8JE"", Request id ""0HNAOMAIAJ8JE:00000003"": started reading request body.
+2025-03-01 16:55:52 [Debug] Connection id ""0HNAOMAIAJ8JE"", Request id ""0HNAOMAIAJ8JE:00000003"": done reading request body.
+2025-03-01 16:55:52 [Debug] JSON input formatter succeeded, deserializing to type '"System.Collections.Generic.List`1[[System.String, System.Private.CoreLib, Version=6.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]"'
+2025-03-01 16:55:52 [Debug] Done attempting to bind parameter '"userids"' of type '"System.Collections.Generic.List`1[System.String]"'.
+2025-03-01 16:55:52 [Debug] Done attempting to bind parameter '"userids"' of type '"System.Collections.Generic.List`1[System.String]"'.
+2025-03-01 16:55:52 [Debug] Attempting to validate the bound parameter '"userids"' of type '"System.Collections.Generic.List`1[System.String]"' ...
+2025-03-01 16:55:52 [Debug] Done attempting to validate the bound parameter '"userids"' of type '"System.Collections.Generic.List`1[System.String]"'.
+2025-03-01 16:55:58 [Information] Entity Framework Core "6.0.26" initialized '"APPLE_MULTILOCATIONSContext"' using provider '"Microsoft.EntityFrameworkCore.SqlServer":"6.0.26"' with options: "None"
+2025-03-01 16:55:58 [Debug] Creating DbCommand for '"ExecuteReader"'.
+2025-03-01 16:55:58 [Debug] Created DbCommand for '"ExecuteReader"' (0ms).
+2025-03-01 16:55:58 [Debug] Opening connection to database '"APPLE_MULTILOCATIONS"' on server '"172.20.1.3"'.
+2025-03-01 16:55:58 [Debug] Opened connection to database '"APPLE_MULTILOCATIONS"' on server '"172.20.1.3"'.
+2025-03-01 16:55:58 [Debug] Executing DbCommand [Parameters=["@__hashedPassword_0='?' (Size = 20)"], CommandType='Text', CommandTimeout='30']"
+""SELECT TOP(1) [s].[EMPID], [s].[DESIGNATION], [s].[DOB], [s].[EMAILID], [s].[FORGOTPASSWORD], [s].[LOCATIONRIGHTS], [s].[MOBILENUM], [s].[MODBY], [s].[MODON], [s].[MODULERIGHTS], [s].[NAME], [s].[PASSWORD], [s].[PRIV], [s].[Remarks], [s].[STATUS], [s].[WHATSAPPNO]
+FROM [SYSTEMUSERMASTER] AS [s]
+WHERE ([s].[EMPID] = N'developer') AND ([s].[PASSWORD] = @__hashedPassword_0)"
+2025-03-01 16:55:58 [Information] Executed DbCommand ("4"ms) [Parameters=["@__hashedPassword_0='?' (Size = 20)"], CommandType='Text', CommandTimeout='30']"
+""SELECT TOP(1) [s].[EMPID], [s].[DESIGNATION], [s].[DOB], [s].[EMAILID], [s].[FORGOTPASSWORD], [s].[LOCATIONRIGHTS], [s].[MOBILENUM], [s].[MODBY], [s].[MODON], [s].[MODULERIGHTS], [s].[NAME], [s].[PASSWORD], [s].[PRIV], [s].[Remarks], [s].[STATUS], [s].[WHATSAPPNO]
+FROM [SYSTEMUSERMASTER] AS [s]
+WHERE ([s].[EMPID] = N'developer') AND ([s].[PASSWORD] = @__hashedPassword_0)"
+2025-03-01 16:55:58 [Debug] Context '"APPLE_MULTILOCATIONSContext"' started tracking '"Systemusermaster"' entity. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values.
+2025-03-01 16:55:58 [Debug] A data reader was disposed.
+2025-03-01 16:55:58 [Debug] Closing connection to database '"APPLE_MULTILOCATIONS"' on server '"172.20.1.3"'.
+2025-03-01 16:55:58 [Debug] Closed connection to database '"APPLE_MULTILOCATIONS"' on server '"172.20.1.3"'.
+2025-03-01 16:56:01 [Information] Entity Framework Core "6.0.26" initialized '"SymBiosBroadbandBillsNotifierContext"' using provider '"Microsoft.EntityFrameworkCore.SqlServer":"6.0.26"' with options: "None"
+2025-03-01 16:56:01 [Debug] Creating DbCommand for '"ExecuteReader"'.
+2025-03-01 16:56:01 [Debug] Created DbCommand for '"ExecuteReader"' (0ms).
+2025-03-01 16:56:01 [Debug] Opening connection to database '"SymBiosBroadbandBillsNotifier"' on server '"172.20.1.3"'.
+2025-03-01 16:56:01 [Debug] Opened connection to database '"SymBiosBroadbandBillsNotifier"' on server '"172.20.1.3"'.
+2025-03-01 16:56:01 [Debug] Executing DbCommand [Parameters=[""], CommandType='Text', CommandTimeout='30']"
+""SELECT [m].[ID], [m].[BillDate], [m].[BILL_FILE_URL_NAME], [m].[BILL_FILE_URL_NAME_TEMP], [m].[BillNumber], [m].[billcycleid], [m].[billenddate], [m].[BILLFILENAME], [m].[BillingMonth], [m].[BILLPLANID], [m].[Billstartdate], [m].[createdTimestamp], [m].[DeliveryTimestamp], [m].[DUEDATE1], [m].[DUEDATE2], [m].[EmailID], [m].[EmailSentFrom], [m].[isInvalidEmail], [m].[LocationCode], [m].[MailDeliveryStatus], [m].[mobilenumber], [m].[Name], [m].[PDFBILLFULLPATH], [m].[PDFGenerated], [m].[QRDATA], [m].[QRID], [m].[QRImage], [m].[QRNAME], [m].[QRorderid], [m].[QRPATH], [m].[Remarks], [m].[Status], [m].[totaloutstanding], [m].[TOTALOUTSTANDINGWITHLATEFINE], [m].[TOTALOUTSTANDINGWITHLATEFINE2], [m].[userid], [m].[username], [m].[whatsappnumber]
+FROM [MailQueue] AS [m]
+WHERE ([m].[QRorderid] IS NOT NULL) AND ([m].[userid] = N'DMP-SCLX5212')"
+2025-03-01 16:56:01 [Information] Executed DbCommand ("3"ms) [Parameters=[""], CommandType='Text', CommandTimeout='30']"
+""SELECT [m].[ID], [m].[BillDate], [m].[BILL_FILE_URL_NAME], [m].[BILL_FILE_URL_NAME_TEMP], [m].[BillNumber], [m].[billcycleid], [m].[billenddate], [m].[BILLFILENAME], [m].[BillingMonth], [m].[BILLPLANID], [m].[Billstartdate], [m].[createdTimestamp], [m].[DeliveryTimestamp], [m].[DUEDATE1], [m].[DUEDATE2], [m].[EmailID], [m].[EmailSentFrom], [m].[isInvalidEmail], [m].[LocationCode], [m].[MailDeliveryStatus], [m].[mobilenumber], [m].[Name], [m].[PDFBILLFULLPATH], [m].[PDFGenerated], [m].[QRDATA], [m].[QRID], [m].[QRImage], [m].[QRNAME], [m].[QRorderid], [m].[QRPATH], [m].[Remarks], [m].[Status], [m].[totaloutstanding], [m].[TOTALOUTSTANDINGWITHLATEFINE], [m].[TOTALOUTSTANDINGWITHLATEFINE2], [m].[userid], [m].[username], [m].[whatsappnumber]
+FROM [MailQueue] AS [m]
+WHERE ([m].[QRorderid] IS NOT NULL) AND ([m].[userid] = N'DMP-SCLX5212')"
+2025-03-01 16:56:01 [Debug] A data reader was disposed.
+2025-03-01 16:56:01 [Debug] Closing connection to database '"SymBiosBroadbandBillsNotifier"' on server '"172.20.1.3"'.
+2025-03-01 16:56:01 [Debug] Closed connection to database '"SymBiosBroadbandBillsNotifier"' on server '"172.20.1.3"'.
+2025-03-01 16:56:20 [Debug] List of registered output formatters, in the following order: ["Microsoft.AspNetCore.Mvc.Formatters.HttpNoContentOutputFormatter", "Microsoft.AspNetCore.Mvc.Formatters.StringOutputFormatter", "Microsoft.AspNetCore.Mvc.Formatters.StreamOutputFormatter", "Microsoft.AspNetCore.Mvc.Formatters.SystemTextJsonOutputFormatter"]
+2025-03-01 16:56:20 [Debug] No information found on request to perform content negotiation.
+2025-03-01 16:56:20 [Debug] Attempting to select an output formatter without using a content type as no explicit content types were specified for the response.
+2025-03-01 16:56:20 [Debug] Attempting to select the first formatter in the output formatters list which can write the result.
+2025-03-01 16:56:20 [Debug] Selected output formatter '"Microsoft.AspNetCore.Mvc.Formatters.SystemTextJsonOutputFormatter"' and content type '"application/json"' to write the response.
+2025-03-01 16:56:20 [Information] Executing "OkObjectResult", writing value of type '"<>f__AnonymousType16`3[[SymBiosBroadbandAPI2.Config.HttpStatusCode, SymBiosBroadbandAPI2, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null],[System.String, System.Private.CoreLib, Version=6.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Collections.Generic.List`1[[SymBiosBroadbandAPI2.DTO.BillPaymentRecieptDTO, SymBiosBroadbandAPI2, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]], System.Private.CoreLib, Version=6.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]"'.
+2025-03-01 16:56:20 [Information] Executed action "SymBiosBroadbandAPI2.Controllers.PaymentController.AutoUpdateDynamicQR (SymBiosBroadbandAPI2)" in 28226.8508ms
+2025-03-01 16:56:20 [Information] Executed endpoint '"SymBiosBroadbandAPI2.Controllers.PaymentController.AutoUpdateDynamicQR (SymBiosBroadbandAPI2)"'
+2025-03-01 16:56:20 [Debug] Connection id ""0HNAOMAIAJ8JE"" completed keep alive response.
+2025-03-01 16:56:20 [Debug] '"APPLE_MULTILOCATIONSContext"' disposed.
+2025-03-01 16:56:20 [Debug] '"SymBiosBroadbandBillsNotifierContext"' disposed.
+2025-03-01 16:56:20 [Information] Request finished HTTP/1.1 POST http://localhost:8000/v1/payments/update/dynamicqr application/json 20 - 200 - application/json;+charset=utf-8 28243.2652ms
+2025-03-01 16:57:30 [Debug] Registered model binder providers, in the following order: ["Microsoft.AspNetCore.Mvc.ModelBinding.Binders.BinderTypeModelBinderProvider", "Microsoft.AspNetCore.Mvc.ModelBinding.Binders.ServicesModelBinderProvider", "Microsoft.AspNetCore.Mvc.ModelBinding.Binders.BodyModelBinderProvider", "Microsoft.AspNetCore.Mvc.ModelBinding.Binders.HeaderModelBinderProvider", "Microsoft.AspNetCore.Mvc.ModelBinding.Binders.FloatingPointTypeModelBinderProvider", "Microsoft.AspNetCore.Mvc.ModelBinding.Binders.EnumTypeModelBinderProvider", "Microsoft.AspNetCore.Mvc.ModelBinding.Binders.DateTimeModelBinderProvider", "Microsoft.AspNetCore.Mvc.ModelBinding.Binders.SimpleTypeModelBinderProvider", "Microsoft.AspNetCore.Mvc.ModelBinding.Binders.CancellationTokenModelBinderProvider", "Microsoft.AspNetCore.Mvc.ModelBinding.Binders.ByteArrayModelBinderProvider", "Microsoft.AspNetCore.Mvc.ModelBinding.Binders.FormFileModelBinderProvider", "Microsoft.AspNetCore.Mvc.ModelBinding.Binders.FormCollectionModelBinderProvider", "Microsoft.AspNetCore.Mvc.ModelBinding.Binders.KeyValuePairModelBinderProvider", "Microsoft.AspNetCore.Mvc.ModelBinding.Binders.DictionaryModelBinderProvider", "Microsoft.AspNetCore.Mvc.ModelBinding.Binders.ArrayModelBinderProvider", "Microsoft.AspNetCore.Mvc.ModelBinding.Binders.CollectionModelBinderProvider", "Microsoft.AspNetCore.Mvc.ModelBinding.Binders.ComplexObjectModelBinderProvider"]
+2025-03-01 16:57:31 [Debug] Hosting starting
+2025-03-01 16:57:31 [Information] User profile is available. Using '"C:\Users\Symbios\AppData\Local\ASP.NET\DataProtection-Keys"' as key repository and Windows DPAPI to encrypt keys at rest.
+2025-03-01 16:57:31 [Debug] Reading data from file '"C:\Users\Symbios\AppData\Local\ASP.NET\DataProtection-Keys\key-c3e730c3-0386-4715-a6cd-3669e39caa9f.xml"'.
+2025-03-01 16:57:31 [Debug] Reading data from file '"C:\Users\Symbios\AppData\Local\ASP.NET\DataProtection-Keys\key-de31df2a-cbfe-400c-a3cd-5d390904cfcb.xml"'.
+2025-03-01 16:57:31 [Debug] Reading data from file '"C:\Users\Symbios\AppData\Local\ASP.NET\DataProtection-Keys\key-e179bf94-bb6e-4690-b010-e2ff1ca923fd.xml"'.
+2025-03-01 16:57:31 [Debug] Found key {c3e730c3-0386-4715-a6cd-3669e39caa9f}.
+2025-03-01 16:57:31 [Debug] Found key {de31df2a-cbfe-400c-a3cd-5d390904cfcb}.
+2025-03-01 16:57:31 [Debug] Found key {e179bf94-bb6e-4690-b010-e2ff1ca923fd}.
+2025-03-01 16:57:31 [Debug] Considering key {e179bf94-bb6e-4690-b010-e2ff1ca923fd} with expiration date 2025-04-24 05:39:25Z as default key.
+2025-03-01 16:57:31 [Debug] Forwarded activator type request from "Microsoft.AspNetCore.DataProtection.XmlEncryption.DpapiXmlDecryptor, Microsoft.AspNetCore.DataProtection, Version=6.0.0.0, Culture=neutral, PublicKeyToken=adb9793829ddae60" to "Microsoft.AspNetCore.DataProtection.XmlEncryption.DpapiXmlDecryptor, Microsoft.AspNetCore.DataProtection, Culture=neutral, PublicKeyToken=adb9793829ddae60"
+2025-03-01 16:57:31 [Debug] Decrypting secret element using Windows DPAPI.
+2025-03-01 16:57:31 [Debug] Forwarded activator type request from "Microsoft.AspNetCore.DataProtection.AuthenticatedEncryption.ConfigurationModel.AuthenticatedEncryptorDescriptorDeserializer, Microsoft.AspNetCore.DataProtection, Version=6.0.0.0, Culture=neutral, PublicKeyToken=adb9793829ddae60" to "Microsoft.AspNetCore.DataProtection.AuthenticatedEncryption.ConfigurationModel.AuthenticatedEncryptorDescriptorDeserializer, Microsoft.AspNetCore.DataProtection, Culture=neutral, PublicKeyToken=adb9793829ddae60"
+2025-03-01 16:57:31 [Debug] Opening CNG algorithm '"AES"' from provider 'null' with chaining mode CBC.
+2025-03-01 16:57:31 [Debug] Opening CNG algorithm '"SHA256"' from provider 'null' with HMAC.
+2025-03-01 16:57:31 [Debug] Using key {e179bf94-bb6e-4690-b010-e2ff1ca923fd} as the default key.
+2025-03-01 16:57:31 [Debug] Key ring with default key {e179bf94-bb6e-4690-b010-e2ff1ca923fd} was loaded during application startup.
+2025-03-01 16:57:31 [Information] Now listening on: "http://localhost:8000"
+2025-03-01 16:57:31 [Debug] Loaded hosting startup assembly "SymBiosBroadbandAPI2"
+2025-03-01 16:57:31 [Debug] Loaded hosting startup assembly "Microsoft.AspNetCore.Watch.BrowserRefresh"
+2025-03-01 16:57:31 [Debug] Loaded hosting startup assembly "Microsoft.WebTools.BrowserLink.Net"
+2025-03-01 16:57:31 [Information] Application started. Press Ctrl+C to shut down.
+2025-03-01 16:57:31 [Information] Hosting environment: "Production"
+2025-03-01 16:57:31 [Information] Content root path: "D:\SymBios Office Project\AppleWebAPIs\Apple_SymBiosBroadbandAPI\"
+2025-03-01 16:57:31 [Debug] Hosting started
+2025-03-01 16:57:33 [Debug] Connection id ""0HNAOMG7KSEQU"" accepted.
+2025-03-01 16:57:33 [Debug] Connection id ""0HNAOMG7KSEQV"" accepted.
+2025-03-01 16:57:33 [Debug] Connection id ""0HNAOMG7KSEQU"" started.
+2025-03-01 16:57:33 [Debug] Connection id ""0HNAOMG7KSEQV"" started.
+2025-03-01 16:57:33 [Information] Request starting HTTP/1.1 GET http://localhost:8000/swagger/index.html - -
+2025-03-01 16:57:33 [Debug] Wildcard detected, all requests with hosts will be allowed.
+2025-03-01 16:57:33 [Debug] Response markup is scheduled to include Browser Link script injection.
+2025-03-01 16:57:33 [Debug] Response markup is scheduled to include browser refresh script injection.
+2025-03-01 16:57:33 [Debug] Response markup was updated to include Browser Link script injection.
+2025-03-01 16:57:33 [Debug] Response markup was updated to include browser refresh script injection.
+2025-03-01 16:57:33 [Debug] Connection id ""0HNAOMG7KSEQU"" completed keep alive response.
+2025-03-01 16:57:33 [Information] Request finished HTTP/1.1 GET http://localhost:8000/swagger/index.html - - - 200 - text/html;charset=utf-8 443.3578ms
+2025-03-01 16:57:33 [Information] Request starting HTTP/1.1 GET http://localhost:8000/_vs/browserLink - -
+2025-03-01 16:57:33 [Information] Request starting HTTP/1.1 GET http://localhost:8000/_framework/aspnetcore-browser-refresh.js - -
+2025-03-01 16:57:33 [Debug] Connection id ""0HNAOMG7KSEQU"" completed keep alive response.
+2025-03-01 16:57:33 [Information] Request finished HTTP/1.1 GET http://localhost:8000/_framework/aspnetcore-browser-refresh.js - - - 200 13776 application/javascript;+charset=utf-8 4.4050ms
+2025-03-01 16:57:33 [Debug] Connection id ""0HNAOMG7KSEQV"" completed keep alive response.
+2025-03-01 16:57:33 [Information] Request finished HTTP/1.1 GET http://localhost:8000/_vs/browserLink - - - 200 - text/javascript;+charset=UTF-8 105.5409ms
+2025-03-01 16:57:33 [Information] Request starting HTTP/1.1 GET http://localhost:8000/swagger/v1/swagger.json - -
+2025-03-01 16:57:33 [Debug] Connection id ""0HNAOMG7KSEQV"" completed keep alive response.
+2025-03-01 16:57:33 [Information] Request finished HTTP/1.1 GET http://localhost:8000/swagger/v1/swagger.json - - - 200 - application/json;charset=utf-8 147.0703ms
+2025-03-01 16:58:14 [Information] Request starting HTTP/1.1 POST http://localhost:8000/v1/payments/update/dynamicqr application/json 20
+2025-03-01 16:58:14 [Debug] "POST" requests are not supported
+2025-03-01 16:58:14 [Debug] The request is insecure. Skipping HSTS header.
+2025-03-01 16:58:15 [Debug] 1 candidate(s) found for the request path '"/v1/payments/update/dynamicqr"'
+2025-03-01 16:58:15 [Debug] Endpoint '"SymBiosBroadbandAPI2.Controllers.PaymentController.AutoUpdateDynamicQR (SymBiosBroadbandAPI2)"' with route pattern '"v1/payments/update/dynamicqr"' is valid for the request path '"/v1/payments/update/dynamicqr"'
+2025-03-01 16:58:15 [Debug] Request matched endpoint '"SymBiosBroadbandAPI2.Controllers.PaymentController.AutoUpdateDynamicQR (SymBiosBroadbandAPI2)"'
+2025-03-01 16:58:15 [Debug] The request has an origin header: '"http://localhost:8000"'.
+2025-03-01 16:58:15 [Information] CORS policy execution successful.
+2025-03-01 16:58:15 [Information] Executing endpoint '"SymBiosBroadbandAPI2.Controllers.PaymentController.AutoUpdateDynamicQR (SymBiosBroadbandAPI2)"'
+2025-03-01 16:58:15 [Information] Route matched with "{action = \"AutoUpdateDynamicQR\", controller = \"Payment\"}". Executing controller action with signature "System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult] AutoUpdateDynamicQR(System.String, System.String, System.Collections.Generic.List`1[System.String])" on controller "SymBiosBroadbandAPI2.Controllers.PaymentController" ("SymBiosBroadbandAPI2").
+2025-03-01 16:58:15 [Debug] Execution plan of "authorization" filters (in the following order): ["None"]
+2025-03-01 16:58:15 [Debug] Execution plan of "resource" filters (in the following order): ["None"]
+2025-03-01 16:58:15 [Debug] Execution plan of "action" filters (in the following order): ["Microsoft.AspNetCore.Mvc.Filters.ControllerActionFilter (Order: -2147483648)", "Microsoft.AspNetCore.Mvc.ModelBinding.UnsupportedContentTypeFilter (Order: -3000)", "Microsoft.AspNetCore.Mvc.Infrastructure.ModelStateInvalidFilter (Order: -2000)", "SymBiosBroadbandAPI2.Jwt_Filter.JwtFilter"]
+2025-03-01 16:58:15 [Debug] Execution plan of "exception" filters (in the following order): ["None"]
+2025-03-01 16:58:15 [Debug] Execution plan of "result" filters (in the following order): ["Microsoft.AspNetCore.Mvc.Infrastructure.ClientErrorResultFilter (Order: -2000)"]
+2025-03-01 16:58:15 [Debug] Executing controller factory for controller "SymBiosBroadbandAPI2.Controllers.PaymentController" ("SymBiosBroadbandAPI2")
+2025-03-01 16:58:15 [Debug] An 'IServiceProvider' was created for internal use by Entity Framework.
+2025-03-01 16:58:15 [Debug] Executed controller factory for controller "SymBiosBroadbandAPI2.Controllers.PaymentController" ("SymBiosBroadbandAPI2")
+2025-03-01 16:58:15 [Debug] Attempting to bind parameter '"username"' of type '"System.String"' ...
+2025-03-01 16:58:15 [Debug] Attempting to bind parameter '"username"' of type '"System.String"' using the name '"username"' in request data ...
+2025-03-01 16:58:15 [Debug] Attempting to bind parameter '"username"' of type '"System.String"' using the name '"username"' in request data ...
+2025-03-01 16:58:15 [Debug] Done attempting to bind parameter '"username"' of type '"System.String"'.
+2025-03-01 16:58:15 [Debug] Done attempting to bind parameter '"username"' of type '"System.String"'.
+2025-03-01 16:58:15 [Debug] Done attempting to bind parameter '"username"' of type '"System.String"'.
+2025-03-01 16:58:15 [Debug] Attempting to validate the bound parameter '"username"' of type '"System.String"' ...
+2025-03-01 16:58:15 [Debug] Done attempting to validate the bound parameter '"username"' of type '"System.String"'.
+2025-03-01 16:58:15 [Debug] Attempting to bind parameter '"password"' of type '"System.String"' ...
+2025-03-01 16:58:15 [Debug] Attempting to bind parameter '"password"' of type '"System.String"' using the name '"password"' in request data ...
+2025-03-01 16:58:15 [Debug] Attempting to bind parameter '"password"' of type '"System.String"' using the name '"password"' in request data ...
+2025-03-01 16:58:15 [Debug] Done attempting to bind parameter '"password"' of type '"System.String"'.
+2025-03-01 16:58:15 [Debug] Done attempting to bind parameter '"password"' of type '"System.String"'.
+2025-03-01 16:58:15 [Debug] Done attempting to bind parameter '"password"' of type '"System.String"'.
+2025-03-01 16:58:15 [Debug] Attempting to validate the bound parameter '"password"' of type '"System.String"' ...
+2025-03-01 16:58:15 [Debug] Done attempting to validate the bound parameter '"password"' of type '"System.String"'.
+2025-03-01 16:58:15 [Debug] Attempting to bind parameter '"userids"' of type '"System.Collections.Generic.List`1[System.String]"' ...
+2025-03-01 16:58:15 [Debug] Attempting to bind parameter '"userids"' of type '"System.Collections.Generic.List`1[System.String]"' using the name '""' in request data ...
+2025-03-01 16:58:15 [Debug] Selected input formatter '"Microsoft.AspNetCore.Mvc.Formatters.SystemTextJsonInputFormatter"' for content type '"application/json"'.
+2025-03-01 16:58:15 [Debug] Connection id ""0HNAOMG7KSEQV"", Request id ""0HNAOMG7KSEQV:00000004"": started reading request body.
+2025-03-01 16:58:15 [Debug] Connection id ""0HNAOMG7KSEQV"", Request id ""0HNAOMG7KSEQV:00000004"": done reading request body.
+2025-03-01 16:58:15 [Debug] JSON input formatter succeeded, deserializing to type '"System.Collections.Generic.List`1[[System.String, System.Private.CoreLib, Version=6.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]"'
+2025-03-01 16:58:15 [Debug] Done attempting to bind parameter '"userids"' of type '"System.Collections.Generic.List`1[System.String]"'.
+2025-03-01 16:58:15 [Debug] Done attempting to bind parameter '"userids"' of type '"System.Collections.Generic.List`1[System.String]"'.
+2025-03-01 16:58:15 [Debug] Attempting to validate the bound parameter '"userids"' of type '"System.Collections.Generic.List`1[System.String]"' ...
+2025-03-01 16:58:15 [Debug] Done attempting to validate the bound parameter '"userids"' of type '"System.Collections.Generic.List`1[System.String]"'.
+2025-03-01 16:58:21 [Warning] The decimal property '"Logid"' is part of a key on entity type '"Syseventlog"'. If the configured precision and scale don't match the column type in the database, this will cause values to be silently truncated if they do not fit in the default precision and scale. Consider using a different property as the key, or make sure that the database column type matches the model configuration and enable decimal rounding warnings using 'SET NUMERIC_ROUNDABORT ON'.
+2025-03-01 16:58:21 [Information] Entity Framework Core "6.0.26" initialized '"APPLE_MULTILOCATIONSContext"' using provider '"Microsoft.EntityFrameworkCore.SqlServer":"6.0.26"' with options: "None"
+2025-03-01 16:58:21 [Debug] Compiling query expression: "
+"'"DbSet<Systemusermaster>()
+    .Where(s => s.Empid.Equals(\"developer\") && s.Password.Equals(__hashedPassword_0))
+    .FirstOrDefault()"'
+2025-03-01 16:58:22 [Debug] Generated query execution expression: "
+"'"queryContext => ShapedQueryCompilingExpressionVisitor.SingleOrDefaultAsync<Systemusermaster>(
+    asyncEnumerable: new SingleQueryingEnumerable<Systemusermaster>(
+        (RelationalQueryContext)queryContext, 
+        RelationalCommandCache.SelectExpression(
+            Projection Mapping:
+                EmptyProjectionMember -> Dictionary<IProperty, int> { [Property: Systemusermaster.Empid (string) Required PK AfterSave:Throw MaxLength(20), 0], [Property: Systemusermaster.Designation (string) MaxLength(100), 1], [Property: Systemusermaster.Dob (DateTime?), 2], [Property: Systemusermaster.Emailid (string) MaxLength(50), 3], [Property: Systemusermaster.Forgotpassword (bool?), 4], [Property: Systemusermaster.Locationrights (string) MaxLength(100), 5], [Property: Systemusermaster.Mobilenum (double?), 6], [Property: Systemusermaster.Modby (string) MaxLength(20), 7], [Property: Systemusermaster.Modon (DateTime?), 8], [Property: Systemusermaster.Modulerights (string) MaxLength(50), 9], [Property: Systemusermaster.Name (string) MaxLength(100), 10], [Property: Systemusermaster.Password (string) MaxLength(20), 11], [Property: Systemusermaster.Priv (decimal?), 12], [Property: Systemusermaster.Remarks (string) MaxLength(500), 13], [Property: Systemusermaster.Status (string) MaxLength(1) Ansi, 14], [Property: Systemusermaster.Whatsappno (double?), 15] }
+            SELECT TOP(1) s.EMPID, s.DESIGNATION, s.DOB, s.EMAILID, s.FORGOTPASSWORD, s.LOCATIONRIGHTS, s.MOBILENUM, s.MODBY, s.MODON, s.MODULERIGHTS, s.NAME, s.PASSWORD, s.PRIV, s.Remarks, s.STATUS, s.WHATSAPPNO
+            FROM SYSTEMUSERMASTER AS s
+            WHERE (s.EMPID == N'developer') && (s.PASSWORD == @__hashedPassword_0)), 
+        Func<QueryContext, DbDataReader, ResultContext, SingleQueryResultCoordinator, Systemusermaster>, 
+        SymBiosBroadbandAPI2.Models.MULTModel.APPLE_MULTILOCATIONS.APPLE_MULTILOCATIONSContext, 
+        False, 
+        False, 
+        True
+    ), 
+    cancellationToken: queryContext.CancellationToken)"'
+2025-03-01 16:58:22 [Debug] Creating DbCommand for '"ExecuteReader"'.
+2025-03-01 16:58:22 [Debug] Created DbCommand for '"ExecuteReader"' (52ms).
+2025-03-01 16:58:22 [Debug] Opening connection to database '"APPLE_MULTILOCATIONS"' on server '"172.20.1.3"'.
+2025-03-01 16:58:22 [Debug] Opened connection to database '"APPLE_MULTILOCATIONS"' on server '"172.20.1.3"'.
+2025-03-01 16:58:22 [Debug] Executing DbCommand [Parameters=["@__hashedPassword_0='?' (Size = 20)"], CommandType='Text', CommandTimeout='30']"
+""SELECT TOP(1) [s].[EMPID], [s].[DESIGNATION], [s].[DOB], [s].[EMAILID], [s].[FORGOTPASSWORD], [s].[LOCATIONRIGHTS], [s].[MOBILENUM], [s].[MODBY], [s].[MODON], [s].[MODULERIGHTS], [s].[NAME], [s].[PASSWORD], [s].[PRIV], [s].[Remarks], [s].[STATUS], [s].[WHATSAPPNO]
+FROM [SYSTEMUSERMASTER] AS [s]
+WHERE ([s].[EMPID] = N'developer') AND ([s].[PASSWORD] = @__hashedPassword_0)"
+2025-03-01 16:58:22 [Information] Executed DbCommand ("99"ms) [Parameters=["@__hashedPassword_0='?' (Size = 20)"], CommandType='Text', CommandTimeout='30']"
+""SELECT TOP(1) [s].[EMPID], [s].[DESIGNATION], [s].[DOB], [s].[EMAILID], [s].[FORGOTPASSWORD], [s].[LOCATIONRIGHTS], [s].[MOBILENUM], [s].[MODBY], [s].[MODON], [s].[MODULERIGHTS], [s].[NAME], [s].[PASSWORD], [s].[PRIV], [s].[Remarks], [s].[STATUS], [s].[WHATSAPPNO]
+FROM [SYSTEMUSERMASTER] AS [s]
+WHERE ([s].[EMPID] = N'developer') AND ([s].[PASSWORD] = @__hashedPassword_0)"
+2025-03-01 16:58:22 [Debug] Context '"APPLE_MULTILOCATIONSContext"' started tracking '"Systemusermaster"' entity. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values.
+2025-03-01 16:58:22 [Debug] A data reader was disposed.
+2025-03-01 16:58:22 [Debug] Closing connection to database '"APPLE_MULTILOCATIONS"' on server '"172.20.1.3"'.
+2025-03-01 16:58:22 [Debug] Closed connection to database '"APPLE_MULTILOCATIONS"' on server '"172.20.1.3"'.
+2025-03-01 16:58:26 [Information] Entity Framework Core "6.0.26" initialized '"SymBiosBroadbandBillsNotifierContext"' using provider '"Microsoft.EntityFrameworkCore.SqlServer":"6.0.26"' with options: "None"
+2025-03-01 16:58:26 [Debug] Compiling query expression: "
+"'"DbSet<MailQueueArchive>()
+    .Where(sb => sb.Qrorderid != null && __userId_0.Contains(sb.Userid))"'
+2025-03-01 16:58:26 [Debug] Generated query execution expression: "
+"'"queryContext => new SingleQueryingEnumerable<MailQueueArchive>(
+    (RelationalQueryContext)queryContext, 
+    RelationalCommandCache.SelectExpression(
+        Projection Mapping:
+            EmptyProjectionMember -> Dictionary<IProperty, int> { [Property: MailQueueArchive.BillDate (DateTime?), 0], [Property: MailQueueArchive.BillFileUrlName (string) MaxLength(500), 1], [Property: MailQueueArchive.BillFileUrlNameTemp (string) MaxLength(500), 2], [Property: MailQueueArchive.BillNumber (string) MaxLength(50), 3], [Property: MailQueueArchive.Billcycleid (int?), 4], [Property: MailQueueArchive.Billenddate (DateTime?), 5], [Property: MailQueueArchive.Billfilename (string) MaxLength(200), 6], [Property: MailQueueArchive.BillingMonth (string) MaxLength(50), 7], [Property: MailQueueArchive.Billplanid (string) MaxLength(50), 8], [Property: MailQueueArchive.Billstartdate (DateTime?), 9], [Property: MailQueueArchive.CreatedTimestamp (DateTime?), 10], [Property: MailQueueArchive.DeliveryTimestamp (DateTime?), 11], [Property: MailQueueArchive.Duedate1 (DateTime?), 12], [Property: MailQueueArchive.Duedate2 (DateTime?), 13], [Property: MailQueueArchive.EmailId (string) MaxLength(50), 14], [Property: MailQueueArchive.EmailSentFrom (string) MaxLength(100), 15], [Property: MailQueueArchive.Id (int) Required, 16], [Property: MailQueueArchive.IsInvalidEmail (bool?), 17], [Property: MailQueueArchive.LocationCode (string) MaxLength(5), 18], [Property: MailQueueArchive.MailDeliveryStatus (string) MaxLength(1) Ansi, 19], [Property: MailQueueArchive.Mobilenumber (string) MaxLength(12) Ansi, 20], [Property: MailQueueArchive.Name (string) MaxLength(250), 21], [Property: MailQueueArchive.Pdfbillfullpath (string) MaxLength(500), 22], [Property: MailQueueArchive.Pdfgenerated (bool?), 23], [Property: MailQueueArchive.Qrdata (string) MaxLength(200), 24], [Property: MailQueueArchive.Qrid (string) MaxLength(100), 25], [Property: MailQueueArchive.Qrimage (string) MaxLength(2500), 26], [Property: MailQueueArchive.Qrname (string) MaxLength(50), 27], [Property: MailQueueArchive.Qrorderid (string) MaxLength(200), 28], [Property: MailQueueArchive.Qrpath (string) MaxLength(200), 29], [Property: MailQueueArchive.Remarks (string) MaxLength(200), 30], [Property: MailQueueArchive.Status (string) MaxLength(10), 31], [Property: MailQueueArchive.Totaloutstanding (double?), 32], [Property: MailQueueArchive.Totaloutstandingwithlatefine (double?), 33], [Property: MailQueueArchive.Totaloutstandingwithlatefine2 (double?), 34], [Property: MailQueueArchive.Userid (string) MaxLength(12), 35], [Property: MailQueueArchive.Username (string) MaxLength(50) Ansi, 36], [Property: MailQueueArchive.Whatsappnumber (string) MaxLength(15), 37] }
+        SELECT m.BillDate, m.BILL_FILE_URL_NAME, m.BILL_FILE_URL_NAME_TEMP, m.BillNumber, m.billcycleid, m.billenddate, m.BILLFILENAME, m.BillingMonth, m.billplanid, m.Billstartdate, m.createdTimestamp, m.DeliveryTimestamp, m.DUEDATE1, m.DUEDATE2, m.EmailID, m.EmailSentFrom, m.ID, m.isInvalidEmail, m.LocationCode, m.MailDeliveryStatus, m.mobilenumber, m.Name, m.PDFBILLFULLPATH, m.PDFGenerated, m.QRDATA, m.QRID, m.QRImage, m.QRNAME, m.QRorderid, m.QRPATH, m.Remarks, m.Status, m.totaloutstanding, m.TOTALOUTSTANDINGWITHLATEFINE, m.TOTALOUTSTANDINGWITHLATEFINE2, m.userid, m.username, m.whatsappnumber
+        FROM MailQueueArchive AS m
+        WHERE (m.QRorderid != NULL) && m.userid IN (@__userId_0)), 
+    Func<QueryContext, DbDataReader, ResultContext, SingleQueryResultCoordinator, MailQueueArchive>, 
+    SymBiosBroadbandAPI2.Models.BillNotifierModel.SymBiosBroadbandBillsNotifierContext, 
+    False, 
+    False, 
+    True
+)"'
+2025-03-01 16:58:26 [Debug] Creating DbCommand for '"ExecuteReader"'.
+2025-03-01 16:58:26 [Debug] Created DbCommand for '"ExecuteReader"' (0ms).
+2025-03-01 16:58:26 [Debug] Opening connection to database '"SymBiosBroadbandBillsNotifier"' on server '"172.20.1.3"'.
+2025-03-01 16:58:26 [Debug] Opened connection to database '"SymBiosBroadbandBillsNotifier"' on server '"172.20.1.3"'.
+2025-03-01 16:58:26 [Debug] Executing DbCommand [Parameters=[""], CommandType='Text', CommandTimeout='30']"
+""SELECT [m].[BillDate], [m].[BILL_FILE_URL_NAME], [m].[BILL_FILE_URL_NAME_TEMP], [m].[BillNumber], [m].[billcycleid], [m].[billenddate], [m].[BILLFILENAME], [m].[BillingMonth], [m].[billplanid], [m].[Billstartdate], [m].[createdTimestamp], [m].[DeliveryTimestamp], [m].[DUEDATE1], [m].[DUEDATE2], [m].[EmailID], [m].[EmailSentFrom], [m].[ID], [m].[isInvalidEmail], [m].[LocationCode], [m].[MailDeliveryStatus], [m].[mobilenumber], [m].[Name], [m].[PDFBILLFULLPATH], [m].[PDFGenerated], [m].[QRDATA], [m].[QRID], [m].[QRImage], [m].[QRNAME], [m].[QRorderid], [m].[QRPATH], [m].[Remarks], [m].[Status], [m].[totaloutstanding], [m].[TOTALOUTSTANDINGWITHLATEFINE], [m].[TOTALOUTSTANDINGWITHLATEFINE2], [m].[userid], [m].[username], [m].[whatsappnumber]
+FROM [MailQueueArchive] AS [m]
+WHERE ([m].[QRorderid] IS NOT NULL) AND ([m].[userid] = N'DMP-SCLX5212')"
+2025-03-01 16:58:26 [Information] Executed DbCommand ("18"ms) [Parameters=[""], CommandType='Text', CommandTimeout='30']"
+""SELECT [m].[BillDate], [m].[BILL_FILE_URL_NAME], [m].[BILL_FILE_URL_NAME_TEMP], [m].[BillNumber], [m].[billcycleid], [m].[billenddate], [m].[BILLFILENAME], [m].[BillingMonth], [m].[billplanid], [m].[Billstartdate], [m].[createdTimestamp], [m].[DeliveryTimestamp], [m].[DUEDATE1], [m].[DUEDATE2], [m].[EmailID], [m].[EmailSentFrom], [m].[ID], [m].[isInvalidEmail], [m].[LocationCode], [m].[MailDeliveryStatus], [m].[mobilenumber], [m].[Name], [m].[PDFBILLFULLPATH], [m].[PDFGenerated], [m].[QRDATA], [m].[QRID], [m].[QRImage], [m].[QRNAME], [m].[QRorderid], [m].[QRPATH], [m].[Remarks], [m].[Status], [m].[totaloutstanding], [m].[TOTALOUTSTANDINGWITHLATEFINE], [m].[TOTALOUTSTANDINGWITHLATEFINE2], [m].[userid], [m].[username], [m].[whatsappnumber]
+FROM [MailQueueArchive] AS [m]
+WHERE ([m].[QRorderid] IS NOT NULL) AND ([m].[userid] = N'DMP-SCLX5212')"
+2025-03-01 16:58:26 [Debug] A data reader was disposed.
+2025-03-01 16:58:26 [Debug] Closing connection to database '"SymBiosBroadbandBillsNotifier"' on server '"172.20.1.3"'.
+2025-03-01 16:58:26 [Debug] Closed connection to database '"SymBiosBroadbandBillsNotifier"' on server '"172.20.1.3"'.
+2025-03-01 16:58:40 [Debug] Compiling query expression: "
+"'"DbSet<Onlineqrpaymentclientdetail>()
+    .Where(qr => qr.AccountNumber.Equals(__transaction_Userid_0) && __transaction_Qrorderid_1.Equals(qr.Qrorderid))
+    .FirstOrDefault()"'
+2025-03-01 16:58:40 [Debug] Generated query execution expression: "
+"'"queryContext => ShapedQueryCompilingExpressionVisitor.SingleOrDefaultAsync<Onlineqrpaymentclientdetail>(
+    asyncEnumerable: new SingleQueryingEnumerable<Onlineqrpaymentclientdetail>(
+        (RelationalQueryContext)queryContext, 
+        RelationalCommandCache.SelectExpression(
+            Projection Mapping:
+                EmptyProjectionMember -> Dictionary<IProperty, int> { [Property: Onlineqrpaymentclientdetail.Id (int) Required PK AfterSave:Throw ValueGenerated.OnAdd, 0], [Property: Onlineqrpaymentclientdetail.AccountNumber (string) Required MaxLength(50) Ansi, 1], [Property: Onlineqrpaymentclientdetail.Amount (decimal) Required, 2], [Property: Onlineqrpaymentclientdetail.EmailId (string) MaxLength(100), 3], [Property: Onlineqrpaymentclientdetail.FirstName (string) MaxLength(200), 4], [Property: Onlineqrpaymentclientdetail.HashGenerated (string) MaxLength(500), 5], [Property: Onlineqrpaymentclientdetail.LastName (string) MaxLength(50), 6], [Property: Onlineqrpaymentclientdetail.PaymentGateway (string) MaxLength(50), 7], [Property: Onlineqrpaymentclientdetail.PaymentStatus (string) MaxLength(50) Ansi, 8], [Property: Onlineqrpaymentclientdetail.Paymentdate (DateTime?), 9], [Property: Onlineqrpaymentclientdetail.Paymode (string) MaxLength(20), 10], [Property: Onlineqrpaymentclientdetail.PhoneNumber (string) MaxLength(20) Ansi, 11], [Property: Onlineqrpaymentclientdetail.Qrdata (string) MaxLength(200), 12], [Property: Onlineqrpaymentclientdetail.Qrorderid (string) MaxLength(200), 13], [Property: Onlineqrpaymentclientdetail.QrtransactionId (string) MaxLength(200) Ansi, 14], [Property: Onlineqrpaymentclientdetail.Responsecode (string) MaxLength(200), 15], [Property: Onlineqrpaymentclientdetail.Responsemsg (string) MaxLength(200), 16], [Property: Onlineqrpaymentclientdetail.SubmittedTimestamp (DateTime?) ValueGenerated.OnAdd, 17], [Property: Onlineqrpaymentclientdetail.UpdatedTimeStamp (DateTime?), 18], [Property: Onlineqrpaymentclientdetail.Username (string) MaxLength(30) Ansi, 19], [Property: Onlineqrpaymentclientdetail.Whatsappnumber (string) MaxLength(15), 20] }
+            SELECT TOP(1) o.ID, o.AccountNumber, o.amount, o.EmailID, o.FirstName, o.hashGenerated, o.LastName, o.PaymentGateway, o.PaymentStatus, o.paymentdate, o.PAYMODE, o.PhoneNumber, o.QRDATA, o.QRORDERID, o.QRTransactionID, o.RESPONSECODE, o.RESPONSEMSG, o.SubmittedTimestamp, o.UpdatedTimeStamp, o.Username, o.whatsappnumber
+            FROM ONLINEQRPAYMENTCLIENTDETAILS AS o
+            WHERE (o.AccountNumber == @__transaction_Userid_0) && (@__transaction_Qrorderid_1 == o.QRORDERID)), 
+        Func<QueryContext, DbDataReader, ResultContext, SingleQueryResultCoordinator, Onlineqrpaymentclientdetail>, 
+        SymBiosBroadbandAPI2.Models.BillNotifierModel.SymBiosBroadbandBillsNotifierContext, 
+        False, 
+        False, 
+        True
+    ), 
+    cancellationToken: queryContext.CancellationToken)"'
+2025-03-01 16:58:40 [Debug] Creating DbCommand for '"ExecuteReader"'.
+2025-03-01 16:58:40 [Debug] Created DbCommand for '"ExecuteReader"' (0ms).
+2025-03-01 16:58:40 [Debug] Opening connection to database '"SymBiosBroadbandBillsNotifier"' on server '"172.20.1.3"'.
+2025-03-01 16:58:40 [Debug] Opened connection to database '"SymBiosBroadbandBillsNotifier"' on server '"172.20.1.3"'.
+2025-03-01 16:58:40 [Debug] Executing DbCommand [Parameters=["@__transaction_Userid_0='?' (Size = 50) (DbType = AnsiString), @__transaction_Qrorderid_1='?' (Size = 200)"], CommandType='Text', CommandTimeout='30']"
+""SELECT TOP(1) [o].[ID], [o].[AccountNumber], [o].[amount], [o].[EmailID], [o].[FirstName], [o].[hashGenerated], [o].[LastName], [o].[PaymentGateway], [o].[PaymentStatus], [o].[paymentdate], [o].[PAYMODE], [o].[PhoneNumber], [o].[QRDATA], [o].[QRORDERID], [o].[QRTransactionID], [o].[RESPONSECODE], [o].[RESPONSEMSG], [o].[SubmittedTimestamp], [o].[UpdatedTimeStamp], [o].[Username], [o].[whatsappnumber]
+FROM [ONLINEQRPAYMENTCLIENTDETAILS] AS [o]
+WHERE ([o].[AccountNumber] = @__transaction_Userid_0) AND (@__transaction_Qrorderid_1 = [o].[QRORDERID])"
+2025-03-01 16:58:40 [Information] Executed DbCommand ("31"ms) [Parameters=["@__transaction_Userid_0='?' (Size = 50) (DbType = AnsiString), @__transaction_Qrorderid_1='?' (Size = 200)"], CommandType='Text', CommandTimeout='30']"
+""SELECT TOP(1) [o].[ID], [o].[AccountNumber], [o].[amount], [o].[EmailID], [o].[FirstName], [o].[hashGenerated], [o].[LastName], [o].[PaymentGateway], [o].[PaymentStatus], [o].[paymentdate], [o].[PAYMODE], [o].[PhoneNumber], [o].[QRDATA], [o].[QRORDERID], [o].[QRTransactionID], [o].[RESPONSECODE], [o].[RESPONSEMSG], [o].[SubmittedTimestamp], [o].[UpdatedTimeStamp], [o].[Username], [o].[whatsappnumber]
+FROM [ONLINEQRPAYMENTCLIENTDETAILS] AS [o]
+WHERE ([o].[AccountNumber] = @__transaction_Userid_0) AND (@__transaction_Qrorderid_1 = [o].[QRORDERID])"
+2025-03-01 16:58:40 [Debug] A data reader was disposed.
+2025-03-01 16:58:40 [Debug] Closing connection to database '"SymBiosBroadbandBillsNotifier"' on server '"172.20.1.3"'.
+2025-03-01 16:58:40 [Debug] Closed connection to database '"SymBiosBroadbandBillsNotifier"' on server '"172.20.1.3"'.
+2025-03-01 16:58:41 [Debug] '"SymBiosBroadbandBillsNotifierContext"' generated a temporary value for the property '"Id"."PaytmMobileAppLog"'. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values.
+2025-03-01 16:58:42 [Debug] Context '"SymBiosBroadbandBillsNotifierContext"' started tracking '"PaytmMobileAppLog"' entity. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values.
+2025-03-01 16:58:42 [Debug] SaveChanges starting for '"SymBiosBroadbandBillsNotifierContext"'.
+2025-03-01 16:58:42 [Debug] DetectChanges starting for '"SymBiosBroadbandBillsNotifierContext"'.
+2025-03-01 16:58:42 [Debug] DetectChanges completed for '"SymBiosBroadbandBillsNotifierContext"'.
+2025-03-01 16:58:42 [Debug] Opening connection to database '"SymBiosBroadbandBillsNotifier"' on server '"172.20.1.3"'.
+2025-03-01 16:58:42 [Debug] Opened connection to database '"SymBiosBroadbandBillsNotifier"' on server '"172.20.1.3"'.
+2025-03-01 16:58:42 [Debug] Beginning transaction with isolation level '"Unspecified"'.
+2025-03-01 16:58:42 [Debug] Began transaction with isolation level '"ReadCommitted"'.
+2025-03-01 16:58:42 [Debug] Creating DbCommand for '"ExecuteReader"'.
+2025-03-01 16:58:42 [Debug] Created DbCommand for '"ExecuteReader"' (0ms).
+2025-03-01 16:58:42 [Debug] Executing DbCommand [Parameters=["@p0='?' (Size = 500), @p1='?' (Size = 4000), @p2='?' (Size = 4000), @p3='?' (DbType = DateTime)"], CommandType='Text', CommandTimeout='30']"
+""SET NOCOUNT ON;
+INSERT INTO [PaytmMobileAppLogs] ([Identifier], [Message], [MessageTemplate], [TimeStamp])
+VALUES (@p0, @p1, @p2, @p3);
+SELECT [Id]
+FROM [PaytmMobileAppLogs]
+WHERE @@ROWCOUNT = 1 AND [Id] = scope_identity();"
+2025-03-01 16:58:42 [Information] Executed DbCommand ("7"ms) [Parameters=["@p0='?' (Size = 500), @p1='?' (Size = 4000), @p2='?' (Size = 4000), @p3='?' (DbType = DateTime)"], CommandType='Text', CommandTimeout='30']"
+""SET NOCOUNT ON;
+INSERT INTO [PaytmMobileAppLogs] ([Identifier], [Message], [MessageTemplate], [TimeStamp])
+VALUES (@p0, @p1, @p2, @p3);
+SELECT [Id]
+FROM [PaytmMobileAppLogs]
+WHERE @@ROWCOUNT = 1 AND [Id] = scope_identity();"
+2025-03-01 16:58:42 [Debug] The foreign key property '"PaytmMobileAppLog"."Id"' was detected as changed. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see property values.
+2025-03-01 16:58:42 [Debug] A data reader was disposed.
+2025-03-01 16:58:42 [Debug] Committing transaction.
+2025-03-01 16:58:42 [Debug] Committed transaction.
+2025-03-01 16:58:42 [Debug] Closing connection to database '"SymBiosBroadbandBillsNotifier"' on server '"172.20.1.3"'.
+2025-03-01 16:58:42 [Debug] Closed connection to database '"SymBiosBroadbandBillsNotifier"' on server '"172.20.1.3"'.
+2025-03-01 16:58:42 [Debug] Disposing transaction.
+2025-03-01 16:58:42 [Debug] An entity of type '"PaytmMobileAppLog"' tracked by '"SymBiosBroadbandBillsNotifierContext"' changed state from 'Added' to 'Unchanged'. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values.
+2025-03-01 16:58:42 [Debug] SaveChanges completed for '"SymBiosBroadbandBillsNotifierContext"' with 1 entities written to the database.

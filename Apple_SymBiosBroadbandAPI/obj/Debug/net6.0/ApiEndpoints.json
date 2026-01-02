@@ -1,0 +1,751 @@
+[
+  {
+    "ContainingType": "SymBiosBroadbandAPI2.Controllers.AdminController",
+    "Method": "Login",
+    "RelativePath": "v1/admin/login",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "login",
+        "Type": "SymBiosBroadbandAPI2.DTO.LoginDTO",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "SymBiosBroadbandAPI2.Controllers.AuthController",
+    "Method": "SendOtpEmail",
+    "RelativePath": "v1/Auth/email/sendOtp/{userId}",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "userId",
+        "Type": "System.String",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "SymBiosBroadbandAPI2.Controllers.AuthController",
+    "Method": "ForgotPassword",
+    "RelativePath": "v1/Auth/forgot-password",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "forgotPasswordDTO",
+        "Type": "SymBiosBroadbandAPI2.DTO.ForgotPasswordDTO",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "System.String",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "SymBiosBroadbandAPI2.Controllers.AuthController",
+    "Method": "GetActiveSubscriberLocations",
+    "RelativePath": "v1/Auth/locations",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "SymBiosBroadbandAPI2.Controllers.AuthController",
+    "Method": "Login",
+    "RelativePath": "v1/Auth/login",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "userDTO",
+        "Type": "SymBiosBroadbandAPI2.DTO.LoginDTO",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "SymBiosBroadbandAPI2.Controllers.AuthController",
+    "Method": "GetRegisterdAccountId",
+    "RelativePath": "v1/Auth/login/otp/{mobile}",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "mobile",
+        "Type": "System.String",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "System.Collections.Generic.List\u00601[[System.String, System.Private.CoreLib, Version=6.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "SymBiosBroadbandAPI2.Controllers.AuthController",
+    "Method": "ResetPassword",
+    "RelativePath": "v1/Auth/reset-password",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "resetPasswordDTO",
+        "Type": "SymBiosBroadbandAPI2.DTO.ResetPasswordDTO",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "SymBiosBroadbandAPI2.Controllers.AuthController",
+    "Method": "SendOtp",
+    "RelativePath": "v1/Auth/sendOtp/{userId}",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "userId",
+        "Type": "System.String",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "SymBiosBroadbandAPI2.Controllers.AuthController",
+    "Method": "GetRegisteredUserIDs",
+    "RelativePath": "v1/Auth/signin/accounts",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "location",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "mobile",
+        "Type": "System.String",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "SymBiosBroadbandAPI2.Controllers.AuthController",
+    "Method": "LoginWithOtp",
+    "RelativePath": "v1/Auth/signin/login",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "signInWithOtp",
+        "Type": "SymBiosBroadbandAPI2.DTO.SignInWithOtp",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "SymBiosBroadbandAPI2.Controllers.AuthController",
+    "Method": "SignInOtp",
+    "RelativePath": "v1/Auth/signin/otp",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "location",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "mobile",
+        "Type": "System.String",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "SymBiosBroadbandAPI2.Controllers.AuthController",
+    "Method": "ValidateOtp",
+    "RelativePath": "v1/Auth/validate-otp/{otp}",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "otp",
+        "Type": "System.String",
+        "IsRequired": true
+      },
+      {
+        "Name": "userid",
+        "Type": "System.String",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "SymBiosBroadbandAPI2.Controllers.AuthController",
+    "Method": "FetchLatestAppVersion",
+    "RelativePath": "v1/Auth/version",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "SymBiosBroadbandAPI2.Controllers.PushNotificationController",
+    "Method": "SaveFCMToken",
+    "RelativePath": "v1/notification/addFCMToken",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "pushNotification",
+        "Type": "SymBiosBroadbandAPI2.Models.MULTModel.APPLE_MULTILOCATIONS.PushNotificationMaster",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "SymBiosBroadbandAPI2.Controllers.PushNotificationController",
+    "Method": "SendPushNotificationToSubscribers",
+    "RelativePath": "v1/notification/all",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "request",
+        "Type": "SymBiosBroadbandAPI2.DTO.PushNotificationRequest",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "SymBiosBroadbandAPI2.Controllers.PushNotificationController",
+    "Method": "SendPushNotificationToUser",
+    "RelativePath": "v1/notification/sendNotification",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "request",
+        "Type": "SymBiosBroadbandAPI2.DTO.PushNotificationRequest",
+        "IsRequired": true
+      },
+      {
+        "Name": "userid",
+        "Type": "System.String",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "SymBiosBroadbandAPI2.Controllers.PushNotificationController",
+    "Method": "SendPushNotificationBasedOnLocation",
+    "RelativePath": "v1/notification/sendNotificationLocation",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "request",
+        "Type": "SymBiosBroadbandAPI2.DTO.PushNotificationRequest",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "SymBiosBroadbandAPI2.Controllers.PaymentController",
+    "Method": "GetSubscriberBillPaymentDetails",
+    "RelativePath": "v1/payments/billPaymentDetails",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "SymBiosBroadbandAPI2.Controllers.PaymentController",
+    "Method": "CheckPaytmTransactionStatus",
+    "RelativePath": "v1/payments/paytm/checkPaytmTxnStatus/{orderId}",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "orderId",
+        "Type": "System.String",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "SymBiosBroadbandAPI2.Controllers.PaymentController",
+    "Method": "InititateTransaction",
+    "RelativePath": "v1/payments/paytm/generatetxnid",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "paymentTransactionDTO",
+        "Type": "SymBiosBroadbandAPI2.DTO.PaymentTransactionDTO",
+        "IsRequired": true
+      },
+      {
+        "Name": "gateway",
+        "Type": "System.String",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "SymBiosBroadbandAPI2.Controllers.PaymentController",
+    "Method": "ValidatePaytmTransaction",
+    "RelativePath": "v1/payments/paytm/validateTxn",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "paytmResponse",
+        "Type": "SymBiosBroadbandAPI2.DTO.PaytmResponse",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "SymBiosBroadbandAPI2.Controllers.PaymentController",
+    "Method": "GetSubscriberLast6MonthsTransactions",
+    "RelativePath": "v1/payments/transactionsHistory",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "status",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "verify",
+        "Type": "System.Boolean",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "SymBiosBroadbandAPI2.Controllers.PaymentController",
+    "Method": "AutoUpdateDynamicQR",
+    "RelativePath": "v1/payments/update/dynamicqr",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "username",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "password",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "userids",
+        "Type": "System.Collections.Generic.List\u00601[[System.String, System.Private.CoreLib, Version=6.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "SymBiosBroadbandAPI2.Controllers.UserController",
+    "Method": "AddFeedback",
+    "RelativePath": "v1/user/add-feedback",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "mobileApp",
+        "Type": "SymBiosBroadbandAPI2.DTO.FeedbackDTO",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "SymBiosBroadbandAPI2.Controllers.UserController",
+    "Method": "GetAllActiveBanners",
+    "RelativePath": "v1/user/banners",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": [
+      {
+        "Type": "System.Collections.Generic.List\u00601[[SymBiosBroadbandAPI2.Models.MULTModel.APPLE_MULTILOCATIONS.MobileAppBanner, SymBiosBroadbandAPI2, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "SymBiosBroadbandAPI2.Controllers.UserController",
+    "Method": "FetchBillPlans",
+    "RelativePath": "v1/user/billPlans",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": [
+      {
+        "Type": "System.Collections.Generic.IEnumerable\u00601[[SymBiosBroadbandAPI2.Models.INETBILLDIMAPUR.Billplan, SymBiosBroadbandAPI2, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "SymBiosBroadbandAPI2.Controllers.UserController",
+    "Method": "GetCurrentInternetUsage",
+    "RelativePath": "v1/user/currentInternetUsage",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "SymBiosBroadbandAPI2.Controllers.UserController",
+    "Method": "GetSubscriberDynamicQR",
+    "RelativePath": "v1/user/DynamicQR",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "billNumber",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "billCycleId",
+        "Type": "System.String",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "System.String",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "SymBiosBroadbandAPI2.Controllers.UserController",
+    "Method": "GetActiveFAQ",
+    "RelativePath": "v1/user/faq",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": [
+      {
+        "Type": "System.Collections.Generic.List\u00601[[SymBiosBroadbandAPI2.Models.MULTModel.APPLE_MULTILOCATIONS.MobileAppFaq, SymBiosBroadbandAPI2, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "SymBiosBroadbandAPI2.Controllers.UserController",
+    "Method": "GetAvailableOTTs",
+    "RelativePath": "v1/user/getAvailableOTTs/{billPlanId}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "billPlanId",
+        "Type": "System.String",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "SymBiosBroadbandAPI2.DTO.AddonMasterDTO",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "SymBiosBroadbandAPI2.Controllers.UserController",
+    "Method": "FetchUserPaymentsDetails",
+    "RelativePath": "v1/user/getPaymentDetails",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "SymBiosBroadbandAPI2.Controllers.UserController",
+    "Method": "GetServiceRecord",
+    "RelativePath": "v1/user/getServicerecord/{userid}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "userid",
+        "Type": "",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "System.Collections.Generic.IEnumerable\u00601[[SymBiosBroadbandAPI2.Models.INETBILLDIMAPUR.Servicecallrecord, SymBiosBroadbandAPI2, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "SymBiosBroadbandAPI2.Controllers.UserController",
+    "Method": "GetSubscriberInternetUsage",
+    "RelativePath": "v1/user/internetUsage/{userid}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "userid",
+        "Type": "System.String",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "SymBiosBroadbandAPI2.Controllers.UserController",
+    "Method": "GetSubscriberBillsForLast11Months",
+    "RelativePath": "v1/user/MyBills",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "SymBiosBroadbandAPI2.Controllers.UserController",
+    "Method": "FetchReceiptDetailsByReceiptId",
+    "RelativePath": "v1/user/recipt-details/{receiptId}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "receiptId",
+        "Type": "System.String",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "SymBiosBroadbandAPI2.Models.INETBILLDIMAPUR.Receiptdetail",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "SymBiosBroadbandAPI2.Controllers.UserController",
+    "Method": "SendPushNotificationToSubscribers",
+    "RelativePath": "v1/user/sendPushNotification",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "request",
+        "Type": "SymBiosBroadbandAPI2.DTO.PushNotificationRequest",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "SymBiosBroadbandAPI2.Controllers.UserController",
+    "Method": "FetchIssueCategory",
+    "RelativePath": "v1/user/service-request/issue/categories",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "SymBiosBroadbandAPI2.Controllers.UserController",
+    "Method": "FecthLatest10SR",
+    "RelativePath": "v1/user/service-request/listing",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "SymBiosBroadbandAPI2.Controllers.UserController",
+    "Method": "RaiseServiceRequest",
+    "RelativePath": "v1/user/service-request/raise",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "file",
+        "Type": "Microsoft.AspNetCore.Http.IFormFile",
+        "IsRequired": false
+      },
+      {
+        "Name": "issue",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "remarks",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "filename",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "IssueId",
+        "Type": "System.Nullable\u00601[[System.Int32, System.Private.CoreLib, Version=6.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "SymBiosBroadbandAPI2.Controllers.UserController",
+    "Method": "UpdateUserBillPlans",
+    "RelativePath": "v1/user/updateBillPlan",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "userBillingInfoDTO",
+        "Type": "SymBiosBroadbandAPI2.DTO.UserBillingInfoDTO",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "System.String",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "SymBiosBroadbandAPI2.Controllers.UserController",
+    "Method": "GetUserDetail",
+    "RelativePath": "v1/user/user-details",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  }
+]

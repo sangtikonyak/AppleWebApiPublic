@@ -1,0 +1,496 @@
+2025-02-11 09:54:15 [Debug] Registered model binder providers, in the following order: ["Microsoft.AspNetCore.Mvc.ModelBinding.Binders.BinderTypeModelBinderProvider", "Microsoft.AspNetCore.Mvc.ModelBinding.Binders.ServicesModelBinderProvider", "Microsoft.AspNetCore.Mvc.ModelBinding.Binders.BodyModelBinderProvider", "Microsoft.AspNetCore.Mvc.ModelBinding.Binders.HeaderModelBinderProvider", "Microsoft.AspNetCore.Mvc.ModelBinding.Binders.FloatingPointTypeModelBinderProvider", "Microsoft.AspNetCore.Mvc.ModelBinding.Binders.EnumTypeModelBinderProvider", "Microsoft.AspNetCore.Mvc.ModelBinding.Binders.DateTimeModelBinderProvider", "Microsoft.AspNetCore.Mvc.ModelBinding.Binders.SimpleTypeModelBinderProvider", "Microsoft.AspNetCore.Mvc.ModelBinding.Binders.CancellationTokenModelBinderProvider", "Microsoft.AspNetCore.Mvc.ModelBinding.Binders.ByteArrayModelBinderProvider", "Microsoft.AspNetCore.Mvc.ModelBinding.Binders.FormFileModelBinderProvider", "Microsoft.AspNetCore.Mvc.ModelBinding.Binders.FormCollectionModelBinderProvider", "Microsoft.AspNetCore.Mvc.ModelBinding.Binders.KeyValuePairModelBinderProvider", "Microsoft.AspNetCore.Mvc.ModelBinding.Binders.DictionaryModelBinderProvider", "Microsoft.AspNetCore.Mvc.ModelBinding.Binders.ArrayModelBinderProvider", "Microsoft.AspNetCore.Mvc.ModelBinding.Binders.CollectionModelBinderProvider", "Microsoft.AspNetCore.Mvc.ModelBinding.Binders.ComplexObjectModelBinderProvider"]
+2025-02-11 09:54:15 [Debug] Hosting starting
+2025-02-11 09:54:15 [Information] User profile is available. Using '"C:\Users\Symbios\AppData\Local\ASP.NET\DataProtection-Keys"' as key repository and Windows DPAPI to encrypt keys at rest.
+2025-02-11 09:54:15 [Debug] Reading data from file '"C:\Users\Symbios\AppData\Local\ASP.NET\DataProtection-Keys\key-c3e730c3-0386-4715-a6cd-3669e39caa9f.xml"'.
+2025-02-11 09:54:15 [Debug] Reading data from file '"C:\Users\Symbios\AppData\Local\ASP.NET\DataProtection-Keys\key-de31df2a-cbfe-400c-a3cd-5d390904cfcb.xml"'.
+2025-02-11 09:54:15 [Debug] Reading data from file '"C:\Users\Symbios\AppData\Local\ASP.NET\DataProtection-Keys\key-e179bf94-bb6e-4690-b010-e2ff1ca923fd.xml"'.
+2025-02-11 09:54:15 [Debug] Found key {c3e730c3-0386-4715-a6cd-3669e39caa9f}.
+2025-02-11 09:54:15 [Debug] Found key {de31df2a-cbfe-400c-a3cd-5d390904cfcb}.
+2025-02-11 09:54:15 [Debug] Found key {e179bf94-bb6e-4690-b010-e2ff1ca923fd}.
+2025-02-11 09:54:15 [Debug] Considering key {e179bf94-bb6e-4690-b010-e2ff1ca923fd} with expiration date 2025-04-24 05:39:25Z as default key.
+2025-02-11 09:54:15 [Debug] Forwarded activator type request from "Microsoft.AspNetCore.DataProtection.XmlEncryption.DpapiXmlDecryptor, Microsoft.AspNetCore.DataProtection, Version=6.0.0.0, Culture=neutral, PublicKeyToken=adb9793829ddae60" to "Microsoft.AspNetCore.DataProtection.XmlEncryption.DpapiXmlDecryptor, Microsoft.AspNetCore.DataProtection, Culture=neutral, PublicKeyToken=adb9793829ddae60"
+2025-02-11 09:54:15 [Debug] Decrypting secret element using Windows DPAPI.
+2025-02-11 09:54:15 [Debug] Forwarded activator type request from "Microsoft.AspNetCore.DataProtection.AuthenticatedEncryption.ConfigurationModel.AuthenticatedEncryptorDescriptorDeserializer, Microsoft.AspNetCore.DataProtection, Version=6.0.0.0, Culture=neutral, PublicKeyToken=adb9793829ddae60" to "Microsoft.AspNetCore.DataProtection.AuthenticatedEncryption.ConfigurationModel.AuthenticatedEncryptorDescriptorDeserializer, Microsoft.AspNetCore.DataProtection, Culture=neutral, PublicKeyToken=adb9793829ddae60"
+2025-02-11 09:54:15 [Debug] Opening CNG algorithm '"AES"' from provider 'null' with chaining mode CBC.
+2025-02-11 09:54:15 [Debug] Opening CNG algorithm '"SHA256"' from provider 'null' with HMAC.
+2025-02-11 09:54:16 [Debug] Using key {e179bf94-bb6e-4690-b010-e2ff1ca923fd} as the default key.
+2025-02-11 09:54:16 [Debug] Key ring with default key {e179bf94-bb6e-4690-b010-e2ff1ca923fd} was loaded during application startup.
+2025-02-11 09:54:16 [Information] Now listening on: "http://localhost:8000"
+2025-02-11 09:54:16 [Debug] Loaded hosting startup assembly "SymBiosBroadbandAPI2"
+2025-02-11 09:54:16 [Debug] Loaded hosting startup assembly "Microsoft.AspNetCore.Watch.BrowserRefresh"
+2025-02-11 09:54:16 [Debug] Loaded hosting startup assembly "Microsoft.WebTools.BrowserLink.Net"
+2025-02-11 09:54:16 [Information] Application started. Press Ctrl+C to shut down.
+2025-02-11 09:54:16 [Information] Hosting environment: "Production"
+2025-02-11 09:54:16 [Information] Content root path: "D:\SymBios Office Project\AppleWebAPIs\Apple_SymBiosBroadbandAPI\"
+2025-02-11 09:54:16 [Debug] Hosting started
+2025-02-11 09:55:55 [Debug] Connection id ""0HNAAAGMJFEEB"" received FIN.
+2025-02-11 09:55:55 [Debug] Connection id ""0HNAAAGMJFEEB"" accepted.
+2025-02-11 09:55:55 [Debug] Connection id ""0HNAAAGMJFEEB"" started.
+2025-02-11 09:55:55 [Debug] Connection id ""0HNAAAGMJFEEC"" accepted.
+2025-02-11 09:55:55 [Debug] Connection id ""0HNAAAGMJFEEC"" started.
+2025-02-11 09:55:55 [Debug] Connection id ""0HNAAAGMJFEEB"" sending FIN because: ""The Socket transport's send loop completed gracefully.""
+2025-02-11 09:55:55 [Debug] Connection id ""0HNAAAGMJFEEB"" disconnecting.
+2025-02-11 09:55:55 [Debug] Connection id ""0HNAAAGMJFEEB"" stopped.
+2025-02-11 09:55:55 [Information] Request starting HTTP/1.1 POST http://localhost:8000/v1/user/service-request/raise multipart/form-data;+boundary=--------------------------023546921995630488964112 785201
+2025-02-11 09:55:55 [Debug] Wildcard detected, all requests with hosts will be allowed.
+2025-02-11 09:55:55 [Debug] "POST" requests are not supported
+2025-02-11 09:55:55 [Debug] The request is insecure. Skipping HSTS header.
+2025-02-11 09:55:55 [Debug] 1 candidate(s) found for the request path '"/v1/user/service-request/raise"'
+2025-02-11 09:55:55 [Debug] Endpoint '"SymBiosBroadbandAPI2.Controllers.UserController.RaiseServiceRequest (SymBiosBroadbandAPI2)"' with route pattern '"v1/user/service-request/raise"' is valid for the request path '"/v1/user/service-request/raise"'
+2025-02-11 09:55:55 [Debug] Request matched endpoint '"SymBiosBroadbandAPI2.Controllers.UserController.RaiseServiceRequest (SymBiosBroadbandAPI2)"'
+2025-02-11 09:55:55 [Information] Executing endpoint '"SymBiosBroadbandAPI2.Controllers.UserController.RaiseServiceRequest (SymBiosBroadbandAPI2)"'
+2025-02-11 09:55:55 [Information] Route matched with "{action = \"RaiseServiceRequest\", controller = \"User\"}". Executing controller action with signature "System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult] RaiseServiceRequest(SymBiosBroadbandAPI2.DTO.RaiseServiceRequestDTO)" on controller "SymBiosBroadbandAPI2.Controllers.UserController" ("SymBiosBroadbandAPI2").
+2025-02-11 09:55:55 [Debug] Execution plan of "authorization" filters (in the following order): ["None"]
+2025-02-11 09:55:55 [Debug] Execution plan of "resource" filters (in the following order): ["None"]
+2025-02-11 09:55:55 [Debug] Execution plan of "action" filters (in the following order): ["Microsoft.AspNetCore.Mvc.ModelBinding.UnsupportedContentTypeFilter (Order: -3000)", "Microsoft.AspNetCore.Mvc.Infrastructure.ModelStateInvalidFilter (Order: -2000)", "SymBiosBroadbandAPI2.Jwt_Filter.JwtFilter"]
+2025-02-11 09:55:55 [Debug] Execution plan of "exception" filters (in the following order): ["None"]
+2025-02-11 09:55:55 [Debug] Execution plan of "result" filters (in the following order): ["Microsoft.AspNetCore.Mvc.Infrastructure.ClientErrorResultFilter (Order: -2000)"]
+2025-02-11 09:55:55 [Debug] Executing controller factory for controller "SymBiosBroadbandAPI2.Controllers.UserController" ("SymBiosBroadbandAPI2")
+2025-02-11 09:55:57 [Debug] An additional 'IServiceProvider' was created for internal use by Entity Framework. An existing service provider was not used due to the following configuration changes: "configuration changed for 'Core:ConfigureWarnings', configuration added for 'SqlServer'".
+2025-02-11 09:55:57 [Debug] Executed controller factory for controller "SymBiosBroadbandAPI2.Controllers.UserController" ("SymBiosBroadbandAPI2")
+2025-02-11 09:55:57 [Debug] Connection id ""0HNAAAGMJFEEC"", Request id ""0HNAAAGMJFEEC:00000002"": started reading request body.
+2025-02-11 09:55:57 [Debug] Connection id ""0HNAAAGMJFEEC"", Request id ""0HNAAAGMJFEEC:00000002"": done reading request body.
+2025-02-11 09:55:57 [Debug] Attempting to bind parameter '"raiseServiceRequest"' of type '"SymBiosBroadbandAPI2.DTO.RaiseServiceRequestDTO"' ...
+2025-02-11 09:55:57 [Debug] Attempting to bind parameter '"raiseServiceRequest"' of type '"SymBiosBroadbandAPI2.DTO.RaiseServiceRequestDTO"' using the name '""' in request data ...
+2025-02-11 09:55:57 [Debug] Attempting to bind property '"SymBiosBroadbandAPI2.DTO.RaiseServiceRequestDTO"."file"' of type '"Microsoft.AspNetCore.Http.IFormFile"' using the name '"file"' in request data ...
+2025-02-11 09:55:57 [Debug] Done attempting to bind property '"SymBiosBroadbandAPI2.DTO.RaiseServiceRequestDTO"."file"' of type '"Microsoft.AspNetCore.Http.IFormFile"'.
+2025-02-11 09:55:57 [Debug] Attempting to bind property '"SymBiosBroadbandAPI2.DTO.RaiseServiceRequestDTO"."issue"' of type '"System.String"' using the name '"issue"' in request data ...
+2025-02-11 09:55:57 [Debug] Done attempting to bind property '"SymBiosBroadbandAPI2.DTO.RaiseServiceRequestDTO"."issue"' of type '"System.String"'.
+2025-02-11 09:55:57 [Debug] Attempting to bind property '"SymBiosBroadbandAPI2.DTO.RaiseServiceRequestDTO"."remarks"' of type '"System.String"' using the name '"remarks"' in request data ...
+2025-02-11 09:55:57 [Debug] Done attempting to bind property '"SymBiosBroadbandAPI2.DTO.RaiseServiceRequestDTO"."remarks"' of type '"System.String"'.
+2025-02-11 09:55:57 [Debug] Attempting to bind property '"SymBiosBroadbandAPI2.DTO.RaiseServiceRequestDTO"."filename"' of type '"System.String"' using the name '"filename"' in request data ...
+2025-02-11 09:55:57 [Debug] Could not find a value in the request with name '"filename"' for binding property '"SymBiosBroadbandAPI2.DTO.RaiseServiceRequestDTO"."filename"' of type '"System.String"'.
+2025-02-11 09:55:57 [Debug] Done attempting to bind property '"SymBiosBroadbandAPI2.DTO.RaiseServiceRequestDTO"."filename"' of type '"System.String"'.
+2025-02-11 09:55:57 [Debug] Attempting to bind property '"SymBiosBroadbandAPI2.DTO.RaiseServiceRequestDTO"."IssueId"' of type '"System.Nullable`1[System.Int32]"' using the name '"IssueId"' in request data ...
+2025-02-11 09:55:57 [Debug] Done attempting to bind property '"SymBiosBroadbandAPI2.DTO.RaiseServiceRequestDTO"."IssueId"' of type '"System.Nullable`1[System.Int32]"'.
+2025-02-11 09:55:57 [Debug] Done attempting to bind parameter '"raiseServiceRequest"' of type '"SymBiosBroadbandAPI2.DTO.RaiseServiceRequestDTO"'.
+2025-02-11 09:55:57 [Debug] Done attempting to bind parameter '"raiseServiceRequest"' of type '"SymBiosBroadbandAPI2.DTO.RaiseServiceRequestDTO"'.
+2025-02-11 09:55:57 [Debug] Attempting to validate the bound parameter '"raiseServiceRequest"' of type '"SymBiosBroadbandAPI2.DTO.RaiseServiceRequestDTO"' ...
+2025-02-11 09:55:57 [Debug] Done attempting to validate the bound parameter '"raiseServiceRequest"' of type '"SymBiosBroadbandAPI2.DTO.RaiseServiceRequestDTO"'.
+2025-02-11 09:56:00 [Debug] List of registered output formatters, in the following order: ["Microsoft.AspNetCore.Mvc.Formatters.HttpNoContentOutputFormatter", "Microsoft.AspNetCore.Mvc.Formatters.StringOutputFormatter", "Microsoft.AspNetCore.Mvc.Formatters.StreamOutputFormatter", "Microsoft.AspNetCore.Mvc.Formatters.SystemTextJsonOutputFormatter"]
+2025-02-11 09:56:00 [Debug] No information found on request to perform content negotiation.
+2025-02-11 09:56:00 [Debug] Attempting to select an output formatter without using a content type as no explicit content types were specified for the response.
+2025-02-11 09:56:00 [Debug] Attempting to select the first formatter in the output formatters list which can write the result.
+2025-02-11 09:56:00 [Debug] Selected output formatter '"Microsoft.AspNetCore.Mvc.Formatters.SystemTextJsonOutputFormatter"' and content type '"application/json"' to write the response.
+2025-02-11 09:56:00 [Information] Executing "ObjectResult", writing value of type '"<>f__AnonymousType16`2[[SymBiosBroadbandAPI2.Config.HttpStatusCode, SymBiosBroadbandAPI2, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null],[System.String, System.Private.CoreLib, Version=6.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]"'.
+2025-02-11 09:56:00 [Information] Executed action "SymBiosBroadbandAPI2.Controllers.UserController.RaiseServiceRequest (SymBiosBroadbandAPI2)" in 4686.0137ms
+2025-02-11 09:56:00 [Information] Executed endpoint '"SymBiosBroadbandAPI2.Controllers.UserController.RaiseServiceRequest (SymBiosBroadbandAPI2)"'
+2025-02-11 09:56:00 [Debug] Connection id ""0HNAAAGMJFEEC"" completed keep alive response.
+2025-02-11 09:56:00 [Information] Request finished HTTP/1.1 POST http://localhost:8000/v1/user/service-request/raise multipart/form-data;+boundary=--------------------------023546921995630488964112 785201 - 500 - application/json;+charset=utf-8 5162.1055ms
+2025-02-11 09:56:20 [Information] Request starting HTTP/1.1 POST http://localhost:8000/v1/user/service-request/raise multipart/form-data;+boundary=--------------------------228765487778594165191127 785201
+2025-02-11 09:56:20 [Debug] "POST" requests are not supported
+2025-02-11 09:56:20 [Debug] The request is insecure. Skipping HSTS header.
+2025-02-11 09:56:20 [Debug] 1 candidate(s) found for the request path '"/v1/user/service-request/raise"'
+2025-02-11 09:56:20 [Debug] Endpoint '"SymBiosBroadbandAPI2.Controllers.UserController.RaiseServiceRequest (SymBiosBroadbandAPI2)"' with route pattern '"v1/user/service-request/raise"' is valid for the request path '"/v1/user/service-request/raise"'
+2025-02-11 09:56:20 [Debug] Request matched endpoint '"SymBiosBroadbandAPI2.Controllers.UserController.RaiseServiceRequest (SymBiosBroadbandAPI2)"'
+2025-02-11 09:56:20 [Information] Executing endpoint '"SymBiosBroadbandAPI2.Controllers.UserController.RaiseServiceRequest (SymBiosBroadbandAPI2)"'
+2025-02-11 09:56:20 [Information] Route matched with "{action = \"RaiseServiceRequest\", controller = \"User\"}". Executing controller action with signature "System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult] RaiseServiceRequest(SymBiosBroadbandAPI2.DTO.RaiseServiceRequestDTO)" on controller "SymBiosBroadbandAPI2.Controllers.UserController" ("SymBiosBroadbandAPI2").
+2025-02-11 09:56:20 [Debug] Execution plan of "authorization" filters (in the following order): ["None"]
+2025-02-11 09:56:20 [Debug] Execution plan of "resource" filters (in the following order): ["None"]
+2025-02-11 09:56:20 [Debug] Execution plan of "action" filters (in the following order): ["Microsoft.AspNetCore.Mvc.ModelBinding.UnsupportedContentTypeFilter (Order: -3000)", "Microsoft.AspNetCore.Mvc.Infrastructure.ModelStateInvalidFilter (Order: -2000)", "SymBiosBroadbandAPI2.Jwt_Filter.JwtFilter"]
+2025-02-11 09:56:20 [Debug] Execution plan of "exception" filters (in the following order): ["None"]
+2025-02-11 09:56:20 [Debug] Execution plan of "result" filters (in the following order): ["Microsoft.AspNetCore.Mvc.Infrastructure.ClientErrorResultFilter (Order: -2000)"]
+2025-02-11 09:56:20 [Debug] Executing controller factory for controller "SymBiosBroadbandAPI2.Controllers.UserController" ("SymBiosBroadbandAPI2")
+2025-02-11 09:56:20 [Debug] Executed controller factory for controller "SymBiosBroadbandAPI2.Controllers.UserController" ("SymBiosBroadbandAPI2")
+2025-02-11 09:56:20 [Debug] Connection id ""0HNAAAGMJFEEC"", Request id ""0HNAAAGMJFEEC:00000003"": started reading request body.
+2025-02-11 09:56:20 [Debug] Connection id ""0HNAAAGMJFEEC"", Request id ""0HNAAAGMJFEEC:00000003"": done reading request body.
+2025-02-11 09:56:20 [Debug] Attempting to bind parameter '"raiseServiceRequest"' of type '"SymBiosBroadbandAPI2.DTO.RaiseServiceRequestDTO"' ...
+2025-02-11 09:56:20 [Debug] Attempting to bind parameter '"raiseServiceRequest"' of type '"SymBiosBroadbandAPI2.DTO.RaiseServiceRequestDTO"' using the name '""' in request data ...
+2025-02-11 09:56:20 [Debug] Attempting to bind property '"SymBiosBroadbandAPI2.DTO.RaiseServiceRequestDTO"."file"' of type '"Microsoft.AspNetCore.Http.IFormFile"' using the name '"file"' in request data ...
+2025-02-11 09:56:20 [Debug] Done attempting to bind property '"SymBiosBroadbandAPI2.DTO.RaiseServiceRequestDTO"."file"' of type '"Microsoft.AspNetCore.Http.IFormFile"'.
+2025-02-11 09:56:20 [Debug] Attempting to bind property '"SymBiosBroadbandAPI2.DTO.RaiseServiceRequestDTO"."issue"' of type '"System.String"' using the name '"issue"' in request data ...
+2025-02-11 09:56:20 [Debug] Done attempting to bind property '"SymBiosBroadbandAPI2.DTO.RaiseServiceRequestDTO"."issue"' of type '"System.String"'.
+2025-02-11 09:56:20 [Debug] Attempting to bind property '"SymBiosBroadbandAPI2.DTO.RaiseServiceRequestDTO"."remarks"' of type '"System.String"' using the name '"remarks"' in request data ...
+2025-02-11 09:56:20 [Debug] Done attempting to bind property '"SymBiosBroadbandAPI2.DTO.RaiseServiceRequestDTO"."remarks"' of type '"System.String"'.
+2025-02-11 09:56:20 [Debug] Attempting to bind property '"SymBiosBroadbandAPI2.DTO.RaiseServiceRequestDTO"."filename"' of type '"System.String"' using the name '"filename"' in request data ...
+2025-02-11 09:56:20 [Debug] Could not find a value in the request with name '"filename"' for binding property '"SymBiosBroadbandAPI2.DTO.RaiseServiceRequestDTO"."filename"' of type '"System.String"'.
+2025-02-11 09:56:20 [Debug] Done attempting to bind property '"SymBiosBroadbandAPI2.DTO.RaiseServiceRequestDTO"."filename"' of type '"System.String"'.
+2025-02-11 09:56:20 [Debug] Attempting to bind property '"SymBiosBroadbandAPI2.DTO.RaiseServiceRequestDTO"."IssueId"' of type '"System.Nullable`1[System.Int32]"' using the name '"IssueId"' in request data ...
+2025-02-11 09:56:20 [Debug] Done attempting to bind property '"SymBiosBroadbandAPI2.DTO.RaiseServiceRequestDTO"."IssueId"' of type '"System.Nullable`1[System.Int32]"'.
+2025-02-11 09:56:20 [Debug] Done attempting to bind parameter '"raiseServiceRequest"' of type '"SymBiosBroadbandAPI2.DTO.RaiseServiceRequestDTO"'.
+2025-02-11 09:56:20 [Debug] Done attempting to bind parameter '"raiseServiceRequest"' of type '"SymBiosBroadbandAPI2.DTO.RaiseServiceRequestDTO"'.
+2025-02-11 09:56:20 [Debug] Attempting to validate the bound parameter '"raiseServiceRequest"' of type '"SymBiosBroadbandAPI2.DTO.RaiseServiceRequestDTO"' ...
+2025-02-11 09:56:20 [Debug] Done attempting to validate the bound parameter '"raiseServiceRequest"' of type '"SymBiosBroadbandAPI2.DTO.RaiseServiceRequestDTO"'.
+2025-02-11 09:56:21 [Debug] List of registered output formatters, in the following order: ["Microsoft.AspNetCore.Mvc.Formatters.HttpNoContentOutputFormatter", "Microsoft.AspNetCore.Mvc.Formatters.StringOutputFormatter", "Microsoft.AspNetCore.Mvc.Formatters.StreamOutputFormatter", "Microsoft.AspNetCore.Mvc.Formatters.SystemTextJsonOutputFormatter"]
+2025-02-11 09:56:21 [Debug] No information found on request to perform content negotiation.
+2025-02-11 09:56:21 [Debug] Attempting to select an output formatter without using a content type as no explicit content types were specified for the response.
+2025-02-11 09:56:21 [Debug] Attempting to select the first formatter in the output formatters list which can write the result.
+2025-02-11 09:56:21 [Debug] Selected output formatter '"Microsoft.AspNetCore.Mvc.Formatters.SystemTextJsonOutputFormatter"' and content type '"application/json"' to write the response.
+2025-02-11 09:56:21 [Information] Executing "ObjectResult", writing value of type '"<>f__AnonymousType16`2[[SymBiosBroadbandAPI2.Config.HttpStatusCode, SymBiosBroadbandAPI2, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null],[System.String, System.Private.CoreLib, Version=6.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]"'.
+2025-02-11 09:56:21 [Information] Executed action "SymBiosBroadbandAPI2.Controllers.UserController.RaiseServiceRequest (SymBiosBroadbandAPI2)" in 123.7461ms
+2025-02-11 09:56:21 [Information] Executed endpoint '"SymBiosBroadbandAPI2.Controllers.UserController.RaiseServiceRequest (SymBiosBroadbandAPI2)"'
+2025-02-11 09:56:21 [Debug] Connection id ""0HNAAAGMJFEEC"" completed keep alive response.
+2025-02-11 09:56:21 [Information] Request finished HTTP/1.1 POST http://localhost:8000/v1/user/service-request/raise multipart/form-data;+boundary=--------------------------228765487778594165191127 785201 - 500 - application/json;+charset=utf-8 139.6343ms
+2025-02-11 09:56:28 [Debug] Connection id ""0HNAAAGMJFEED"" accepted.
+2025-02-11 09:56:28 [Debug] Connection id ""0HNAAAGMJFEED"" started.
+2025-02-11 09:56:28 [Information] Request starting HTTP/1.1 GET http://localhost:8000/swagger/index.html - -
+2025-02-11 09:56:29 [Debug] Response markup is scheduled to include Browser Link script injection.
+2025-02-11 09:56:29 [Debug] Response markup is scheduled to include browser refresh script injection.
+2025-02-11 09:56:29 [Debug] Response markup was updated to include Browser Link script injection.
+2025-02-11 09:56:29 [Debug] Response markup was updated to include browser refresh script injection.
+2025-02-11 09:56:29 [Debug] Connection id ""0HNAAAGMJFEED"" completed keep alive response.
+2025-02-11 09:56:29 [Information] Request finished HTTP/1.1 GET http://localhost:8000/swagger/index.html - - - 200 - text/html;charset=utf-8 750.9024ms
+2025-02-11 09:56:29 [Debug] Connection id ""0HNAAAGMJFEEE"" accepted.
+2025-02-11 09:56:29 [Debug] Connection id ""0HNAAAGMJFEEE"" started.
+2025-02-11 09:56:29 [Information] Request starting HTTP/1.1 GET http://localhost:8000/_vs/browserLink - -
+2025-02-11 09:56:29 [Information] Request starting HTTP/1.1 GET http://localhost:8000/_framework/aspnetcore-browser-refresh.js - -
+2025-02-11 09:56:29 [Debug] Connection id ""0HNAAAGMJFEED"" completed keep alive response.
+2025-02-11 09:56:29 [Information] Request finished HTTP/1.1 GET http://localhost:8000/_framework/aspnetcore-browser-refresh.js - - - 200 13776 application/javascript;+charset=utf-8 8.7571ms
+2025-02-11 09:56:29 [Debug] Connection id ""0HNAAAGMJFEEE"" completed keep alive response.
+2025-02-11 09:56:29 [Information] Request finished HTTP/1.1 GET http://localhost:8000/_vs/browserLink - - - 200 - text/javascript;+charset=UTF-8 192.8602ms
+2025-02-11 09:56:29 [Information] Request starting HTTP/1.1 GET http://localhost:8000/swagger/v1/swagger.json - -
+2025-02-11 09:56:30 [Debug] Connection id ""0HNAAAGMJFEEE"" completed keep alive response.
+2025-02-11 09:56:30 [Information] Request finished HTTP/1.1 GET http://localhost:8000/swagger/v1/swagger.json - - - 200 - application/json;charset=utf-8 364.7791ms
+2025-02-11 09:56:45 [Information] Request starting HTTP/1.1 POST http://localhost:8000/v1/Auth/login application/json 62
+2025-02-11 09:56:45 [Debug] "POST" requests are not supported
+2025-02-11 09:56:45 [Debug] The request is insecure. Skipping HSTS header.
+2025-02-11 09:56:45 [Debug] 1 candidate(s) found for the request path '"/v1/Auth/login"'
+2025-02-11 09:56:45 [Debug] Endpoint '"SymBiosBroadbandAPI2.Controllers.AuthController.Login (SymBiosBroadbandAPI2)"' with route pattern '"v1/Auth/login"' is valid for the request path '"/v1/Auth/login"'
+2025-02-11 09:56:45 [Debug] Request matched endpoint '"SymBiosBroadbandAPI2.Controllers.AuthController.Login (SymBiosBroadbandAPI2)"'
+2025-02-11 09:56:45 [Debug] The request has an origin header: '"http://localhost:8000"'.
+2025-02-11 09:56:45 [Information] CORS policy execution successful.
+2025-02-11 09:56:45 [Information] Executing endpoint '"SymBiosBroadbandAPI2.Controllers.AuthController.Login (SymBiosBroadbandAPI2)"'
+2025-02-11 09:56:45 [Information] Route matched with "{action = \"Login\", controller = \"Auth\"}". Executing controller action with signature "System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult] Login(SymBiosBroadbandAPI2.DTO.LoginDTO)" on controller "SymBiosBroadbandAPI2.Controllers.AuthController" ("SymBiosBroadbandAPI2").
+2025-02-11 09:56:45 [Debug] Execution plan of "authorization" filters (in the following order): ["None"]
+2025-02-11 09:56:45 [Debug] Execution plan of "resource" filters (in the following order): ["None"]
+2025-02-11 09:56:45 [Debug] Execution plan of "action" filters (in the following order): ["Microsoft.AspNetCore.Mvc.ModelBinding.UnsupportedContentTypeFilter (Order: -3000)", "Microsoft.AspNetCore.Mvc.Infrastructure.ModelStateInvalidFilter (Order: -2000)"]
+2025-02-11 09:56:45 [Debug] Execution plan of "exception" filters (in the following order): ["None"]
+2025-02-11 09:56:45 [Debug] Execution plan of "result" filters (in the following order): ["Microsoft.AspNetCore.Mvc.Infrastructure.ClientErrorResultFilter (Order: -2000)"]
+2025-02-11 09:56:45 [Debug] Executing controller factory for controller "SymBiosBroadbandAPI2.Controllers.AuthController" ("SymBiosBroadbandAPI2")
+2025-02-11 09:56:45 [Debug] Executed controller factory for controller "SymBiosBroadbandAPI2.Controllers.AuthController" ("SymBiosBroadbandAPI2")
+2025-02-11 09:56:45 [Debug] Attempting to bind parameter '"userDTO"' of type '"SymBiosBroadbandAPI2.DTO.LoginDTO"' ...
+2025-02-11 09:56:45 [Debug] Attempting to bind parameter '"userDTO"' of type '"SymBiosBroadbandAPI2.DTO.LoginDTO"' using the name '""' in request data ...
+2025-02-11 09:56:45 [Debug] Selected input formatter '"Microsoft.AspNetCore.Mvc.Formatters.SystemTextJsonInputFormatter"' for content type '"application/json"'.
+2025-02-11 09:56:45 [Debug] Connection id ""0HNAAAGMJFEEE"", Request id ""0HNAAAGMJFEEE:00000004"": started reading request body.
+2025-02-11 09:56:45 [Debug] Connection id ""0HNAAAGMJFEEE"", Request id ""0HNAAAGMJFEEE:00000004"": done reading request body.
+2025-02-11 09:56:45 [Debug] JSON input formatter succeeded, deserializing to type '"SymBiosBroadbandAPI2.DTO.LoginDTO"'
+2025-02-11 09:56:45 [Debug] Done attempting to bind parameter '"userDTO"' of type '"SymBiosBroadbandAPI2.DTO.LoginDTO"'.
+2025-02-11 09:56:45 [Debug] Done attempting to bind parameter '"userDTO"' of type '"SymBiosBroadbandAPI2.DTO.LoginDTO"'.
+2025-02-11 09:56:45 [Debug] Attempting to validate the bound parameter '"userDTO"' of type '"SymBiosBroadbandAPI2.DTO.LoginDTO"' ...
+2025-02-11 09:56:45 [Debug] Done attempting to validate the bound parameter '"userDTO"' of type '"SymBiosBroadbandAPI2.DTO.LoginDTO"'.
+2025-02-11 09:56:48 [Warning] The decimal property '"Logid"' is part of a key on entity type '"Syseventlog"'. If the configured precision and scale don't match the column type in the database, this will cause values to be silently truncated if they do not fit in the default precision and scale. Consider using a different property as the key, or make sure that the database column type matches the model configuration and enable decimal rounding warnings using 'SET NUMERIC_ROUNDABORT ON'.
+2025-02-11 09:56:48 [Information] Entity Framework Core "6.0.26" initialized '"ApplicationDBContext"' using provider '"Microsoft.EntityFrameworkCore.SqlServer":"6.0.26"' with options: "None"
+2025-02-11 09:56:49 [Debug] Compiling query expression: "
+"'"DbSet<Usermaster>()
+    .FirstOrDefault(um => um.Userid.Equals(__userDTO_Userid_0) && um.Status != \"P\")"'
+2025-02-11 09:56:50 [Debug] Generated query execution expression: "
+"'"queryContext => ShapedQueryCompilingExpressionVisitor.SingleOrDefaultAsync<Usermaster>(
+    asyncEnumerable: new SingleQueryingEnumerable<Usermaster>(
+        (RelationalQueryContext)queryContext, 
+        RelationalCommandCache.SelectExpression(
+            Projection Mapping:
+                EmptyProjectionMember -> Dictionary<IProperty, int> { [Property: Usermaster.Userid (string) Required PK AfterSave:Throw MaxLength(12), 0], [Property: Usermaster.Username (string) Required PK AfterSave:Throw MaxLength(25), 1], [Property: Usermaster.Aadharnumber (string) MaxLength(12), 2], [Property: Usermaster.Addproofname (string) MaxLength(200), 3], [Property: Usermaster.AddproofnameBack (string) MaxLength(200), 4], [Property: Usermaster.Addressprooftype (string) MaxLength(200), 5], [Property: Usermaster.Altmobilenumber (string) MaxLength(20), 6], [Property: Usermaster.Branchid (string) MaxLength(8), 7], [Property: Usermaster.Cafannexurename (string) MaxLength(200), 8], [Property: Usermaster.Cafdocumentname (string) MaxLength(200), 9], [Property: Usermaster.Cafnumber (string) Required ValueGenerated.OnAdd MaxLength(50), 10], [Property: Usermaster.Connectiondate (DateTime?), 11], [Property: Usermaster.Connectiondetails (string) MaxLength(500), 12], [Property: Usermaster.Connectiontype (string) MaxLength(50), 13], [Property: Usermaster.Coradr (string) MaxLength(250), 14], [Property: Usermaster.Customerid (decimal) Required ValueGenerated.OnAdd, 15], [Property: Usermaster.DeviceOpticalPower (int?), 16], [Property: Usermaster.DeviceSerialNumber (string) MaxLength(50), 17], [Property: Usermaster.Emailid (string) MaxLength(100), 18], [Property: Usermaster.Forgotpassword (bool?), 19], [Property: Usermaster.Idproofname (string) MaxLength(200), 20], [Property: Usermaster.IdproofnameBack (string) MaxLength(200), 21], [Property: Usermaster.Idprooftype (string) MaxLength(200), 22], [Property: Usermaster.Insadr (string) MaxLength(250), 23], [Property: Usermaster.Installationconnectiontype (string) MaxLength(11) Ansi, 24], [Property: Usermaster.Landlinenumber (string) MaxLength(20), 25], [Property: Usermaster.Lapid (int) Required, 26], [Property: Usermaster.Locationid (short) Required ValueGenerated.OnAdd, 27], [Property: Usermaster.Macaddress (string) MaxLength(50), 28], [Property: Usermaster.Mobilenumber (string) MaxLength(20), 29], [Property: Usermaster.Modby (string) MaxLength(20), 30], [Property: Usermaster.Modon (DateTime?) ValueGenerated.OnAdd, 31], [Property: Usermaster.Name (string) MaxLength(250), 32], [Property: Usermaster.Networkallocationstatus (string) MaxLength(1) Ansi, 33], [Property: Usermaster.OnudeviceSerialNumber (string) MaxLength(50), 34], [Property: Usermaster.Onumacaddress (string) MaxLength(50), 35], [Property: Usermaster.OptAndroidBox (string) MaxLength(1), 36], [Property: Usermaster.Password (string) MaxLength(20), 37], [Property: Usermaster.PasswordCreated (bool?), 38], [Property: Usermaster.Photofilename (string) MaxLength(200), 39], [Property: Usermaster.Popid (string) MaxLength(8), 40], [Property: Usermaster.Previousisp (string) MaxLength(100), 41], [Property: Usermaster.Registrationdate (DateTime?), 42], [Property: Usermaster.Registrationid (string) MaxLength(8), 43], [Property: Usermaster.Remarks (string) MaxLength(250), 44], [Property: Usermaster.Signature (string) MaxLength(200), 45], [Property: Usermaster.Signaturefilename (string) MaxLength(200), 46], [Property: Usermaster.Status (string) MaxLength(1) Ansi, 47], [Property: Usermaster.Usergstin (string) MaxLength(50), 48], [Property: Usermaster.Usertype (string) MaxLength(1) Ansi, 49], [Property: Usermaster.Whatsappno (string) MaxLength(10), 50] }
+            SELECT TOP(1) u.USERID, u.USERNAME, u.AADHARNUMBER, u.ADDPROOFNAME, u.ADDPROOFNAME_BACK, u.ADDRESSPROOFTYPE, u.ALTMOBILENUMBER, u.BRANCHID, u.CAFANNEXURENAME, u.CAFDOCUMENTNAME, u.CAFNUMBER, u.CONNECTIONDATE, u.CONNECTIONDETAILS, u.CONNECTIONTYPE, u.CORADR, u.CUSTOMERID, u.DeviceOpticalPower, u.DeviceSerialNumber, u.EMAILID, u.forgotpassword, u.IDPROOFNAME, u.IDPROOFNAME_BACK, u.IDPROOFTYPE, u.INSADR, u.INSTALLATIONCONNECTIONTYPE, u.LANDLINENUMBER, u.LAPID, u.LOCATIONID, u.MACAddress, u.MOBILENUMBER, u.MODBY, u.MODON, u.NAME, u.NETWORKALLOCATIONSTATUS, u.ONUDeviceSerialNumber, u.ONUMACAddress, u.OptAndroidBox, u.PASSWORD, u.PasswordCreated, u.PHOTOFILENAME, u.POPID, u.PREVIOUSISP, u.REGISTRATIONDATE, u.registrationid, u.REMARKS, u.SIGNATURE, u.SIGNATUREFILENAME, u.STATUS, u.USERGSTIN, u.USERTYPE, u.WHATSAPPNO
+            FROM USERMASTER AS u
+            WHERE (u.USERID == @__userDTO_Userid_0) && (u.STATUS != 'P')), 
+        Func<QueryContext, DbDataReader, ResultContext, SingleQueryResultCoordinator, Usermaster>, 
+        SymBiosBroadbandAPI2.DBContextConfig.ApplicationDBContext, 
+        False, 
+        False, 
+        True
+    ), 
+    cancellationToken: queryContext.CancellationToken)"'
+2025-02-11 09:56:51 [Debug] Creating DbCommand for '"ExecuteReader"'.
+2025-02-11 09:56:51 [Debug] Created DbCommand for '"ExecuteReader"' (155ms).
+2025-02-11 09:56:51 [Debug] Opening connection to database '"INETBILLDIMAPUR"' on server '"172.20.1.3"'.
+2025-02-11 09:56:52 [Debug] Opened connection to database '"INETBILLDIMAPUR"' on server '"172.20.1.3"'.
+2025-02-11 09:56:52 [Debug] Executing DbCommand [Parameters=["@__userDTO_Userid_0='?' (Size = 12)"], CommandType='Text', CommandTimeout='30']"
+""SELECT TOP(1) [u].[USERID], [u].[USERNAME], [u].[AADHARNUMBER], [u].[ADDPROOFNAME], [u].[ADDPROOFNAME_BACK], [u].[ADDRESSPROOFTYPE], [u].[ALTMOBILENUMBER], [u].[BRANCHID], [u].[CAFANNEXURENAME], [u].[CAFDOCUMENTNAME], [u].[CAFNUMBER], [u].[CONNECTIONDATE], [u].[CONNECTIONDETAILS], [u].[CONNECTIONTYPE], [u].[CORADR], [u].[CUSTOMERID], [u].[DeviceOpticalPower], [u].[DeviceSerialNumber], [u].[EMAILID], [u].[forgotpassword], [u].[IDPROOFNAME], [u].[IDPROOFNAME_BACK], [u].[IDPROOFTYPE], [u].[INSADR], [u].[INSTALLATIONCONNECTIONTYPE], [u].[LANDLINENUMBER], [u].[LAPID], [u].[LOCATIONID], [u].[MACAddress], [u].[MOBILENUMBER], [u].[MODBY], [u].[MODON], [u].[NAME], [u].[NETWORKALLOCATIONSTATUS], [u].[ONUDeviceSerialNumber], [u].[ONUMACAddress], [u].[OptAndroidBox], [u].[PASSWORD], [u].[PasswordCreated], [u].[PHOTOFILENAME], [u].[POPID], [u].[PREVIOUSISP], [u].[REGISTRATIONDATE], [u].[registrationid], [u].[REMARKS], [u].[SIGNATURE], [u].[SIGNATUREFILENAME], [u].[STATUS], [u].[USERGSTIN], [u].[USERTYPE], [u].[WHATSAPPNO]
+FROM [USERMASTER] AS [u]
+WHERE ([u].[USERID] = @__userDTO_Userid_0) AND (([u].[STATUS] <> 'P') OR ([u].[STATUS] IS NULL))"
+2025-02-11 09:56:53 [Information] Executed DbCommand ("271"ms) [Parameters=["@__userDTO_Userid_0='?' (Size = 12)"], CommandType='Text', CommandTimeout='30']"
+""SELECT TOP(1) [u].[USERID], [u].[USERNAME], [u].[AADHARNUMBER], [u].[ADDPROOFNAME], [u].[ADDPROOFNAME_BACK], [u].[ADDRESSPROOFTYPE], [u].[ALTMOBILENUMBER], [u].[BRANCHID], [u].[CAFANNEXURENAME], [u].[CAFDOCUMENTNAME], [u].[CAFNUMBER], [u].[CONNECTIONDATE], [u].[CONNECTIONDETAILS], [u].[CONNECTIONTYPE], [u].[CORADR], [u].[CUSTOMERID], [u].[DeviceOpticalPower], [u].[DeviceSerialNumber], [u].[EMAILID], [u].[forgotpassword], [u].[IDPROOFNAME], [u].[IDPROOFNAME_BACK], [u].[IDPROOFTYPE], [u].[INSADR], [u].[INSTALLATIONCONNECTIONTYPE], [u].[LANDLINENUMBER], [u].[LAPID], [u].[LOCATIONID], [u].[MACAddress], [u].[MOBILENUMBER], [u].[MODBY], [u].[MODON], [u].[NAME], [u].[NETWORKALLOCATIONSTATUS], [u].[ONUDeviceSerialNumber], [u].[ONUMACAddress], [u].[OptAndroidBox], [u].[PASSWORD], [u].[PasswordCreated], [u].[PHOTOFILENAME], [u].[POPID], [u].[PREVIOUSISP], [u].[REGISTRATIONDATE], [u].[registrationid], [u].[REMARKS], [u].[SIGNATURE], [u].[SIGNATUREFILENAME], [u].[STATUS], [u].[USERGSTIN], [u].[USERTYPE], [u].[WHATSAPPNO]
+FROM [USERMASTER] AS [u]
+WHERE ([u].[USERID] = @__userDTO_Userid_0) AND (([u].[STATUS] <> 'P') OR ([u].[STATUS] IS NULL))"
+2025-02-11 09:56:53 [Debug] Context '"ApplicationDBContext"' started tracking '"Usermaster"' entity. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values.
+2025-02-11 09:56:53 [Debug] A data reader was disposed.
+2025-02-11 09:56:53 [Debug] Closing connection to database '"INETBILLDIMAPUR"' on server '"172.20.1.3"'.
+2025-02-11 09:56:53 [Debug] Closed connection to database '"INETBILLDIMAPUR"' on server '"172.20.1.3"'.
+2025-02-11 09:56:53 [Debug] List of registered output formatters, in the following order: ["Microsoft.AspNetCore.Mvc.Formatters.HttpNoContentOutputFormatter", "Microsoft.AspNetCore.Mvc.Formatters.StringOutputFormatter", "Microsoft.AspNetCore.Mvc.Formatters.StreamOutputFormatter", "Microsoft.AspNetCore.Mvc.Formatters.SystemTextJsonOutputFormatter"]
+2025-02-11 09:56:53 [Debug] No information found on request to perform content negotiation.
+2025-02-11 09:56:53 [Debug] Attempting to select an output formatter without using a content type as no explicit content types were specified for the response.
+2025-02-11 09:56:53 [Debug] Attempting to select the first formatter in the output formatters list which can write the result.
+2025-02-11 09:56:53 [Debug] Selected output formatter '"Microsoft.AspNetCore.Mvc.Formatters.SystemTextJsonOutputFormatter"' and content type '"application/json"' to write the response.
+2025-02-11 09:56:53 [Information] Executing "OkObjectResult", writing value of type '"<>f__AnonymousType7`3[[System.Int32, System.Private.CoreLib, Version=6.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=6.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[<>f__AnonymousType3`1[[System.String, System.Private.CoreLib, Version=6.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]], SymBiosBroadbandAPI2, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]"'.
+2025-02-11 09:56:53 [Information] Executed action "SymBiosBroadbandAPI2.Controllers.AuthController.Login (SymBiosBroadbandAPI2)" in 8448.9401ms
+2025-02-11 09:56:53 [Information] Executed endpoint '"SymBiosBroadbandAPI2.Controllers.AuthController.Login (SymBiosBroadbandAPI2)"'
+2025-02-11 09:56:53 [Debug] Connection id ""0HNAAAGMJFEEE"" completed keep alive response.
+2025-02-11 09:56:53 [Debug] '"ApplicationDBContext"' disposed.
+2025-02-11 09:56:53 [Information] Request finished HTTP/1.1 POST http://localhost:8000/v1/Auth/login application/json 62 - 200 - application/json;+charset=utf-8 8476.2496ms
+2025-02-11 09:57:14 [Information] Request starting HTTP/1.1 POST http://localhost:8000/v1/user/service-request/raise multipart/form-data;+boundary=--------------------------732274535217160740059629 785201
+2025-02-11 09:57:14 [Debug] "POST" requests are not supported
+2025-02-11 09:57:14 [Debug] The request is insecure. Skipping HSTS header.
+2025-02-11 09:57:14 [Debug] 1 candidate(s) found for the request path '"/v1/user/service-request/raise"'
+2025-02-11 09:57:14 [Debug] Endpoint '"SymBiosBroadbandAPI2.Controllers.UserController.RaiseServiceRequest (SymBiosBroadbandAPI2)"' with route pattern '"v1/user/service-request/raise"' is valid for the request path '"/v1/user/service-request/raise"'
+2025-02-11 09:57:14 [Debug] Request matched endpoint '"SymBiosBroadbandAPI2.Controllers.UserController.RaiseServiceRequest (SymBiosBroadbandAPI2)"'
+2025-02-11 09:57:14 [Information] Executing endpoint '"SymBiosBroadbandAPI2.Controllers.UserController.RaiseServiceRequest (SymBiosBroadbandAPI2)"'
+2025-02-11 09:57:14 [Information] Route matched with "{action = \"RaiseServiceRequest\", controller = \"User\"}". Executing controller action with signature "System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult] RaiseServiceRequest(SymBiosBroadbandAPI2.DTO.RaiseServiceRequestDTO)" on controller "SymBiosBroadbandAPI2.Controllers.UserController" ("SymBiosBroadbandAPI2").
+2025-02-11 09:57:14 [Debug] Execution plan of "authorization" filters (in the following order): ["None"]
+2025-02-11 09:57:14 [Debug] Execution plan of "resource" filters (in the following order): ["None"]
+2025-02-11 09:57:14 [Debug] Execution plan of "action" filters (in the following order): ["Microsoft.AspNetCore.Mvc.ModelBinding.UnsupportedContentTypeFilter (Order: -3000)", "Microsoft.AspNetCore.Mvc.Infrastructure.ModelStateInvalidFilter (Order: -2000)", "SymBiosBroadbandAPI2.Jwt_Filter.JwtFilter"]
+2025-02-11 09:57:14 [Debug] Execution plan of "exception" filters (in the following order): ["None"]
+2025-02-11 09:57:14 [Debug] Execution plan of "result" filters (in the following order): ["Microsoft.AspNetCore.Mvc.Infrastructure.ClientErrorResultFilter (Order: -2000)"]
+2025-02-11 09:57:14 [Debug] Executing controller factory for controller "SymBiosBroadbandAPI2.Controllers.UserController" ("SymBiosBroadbandAPI2")
+2025-02-11 09:57:14 [Debug] Executed controller factory for controller "SymBiosBroadbandAPI2.Controllers.UserController" ("SymBiosBroadbandAPI2")
+2025-02-11 09:57:14 [Debug] Connection id ""0HNAAAGMJFEEC"", Request id ""0HNAAAGMJFEEC:00000004"": started reading request body.
+2025-02-11 09:57:14 [Debug] Connection id ""0HNAAAGMJFEEC"", Request id ""0HNAAAGMJFEEC:00000004"": done reading request body.
+2025-02-11 09:57:14 [Debug] Attempting to bind parameter '"raiseServiceRequest"' of type '"SymBiosBroadbandAPI2.DTO.RaiseServiceRequestDTO"' ...
+2025-02-11 09:57:14 [Debug] Attempting to bind parameter '"raiseServiceRequest"' of type '"SymBiosBroadbandAPI2.DTO.RaiseServiceRequestDTO"' using the name '""' in request data ...
+2025-02-11 09:57:14 [Debug] Attempting to bind property '"SymBiosBroadbandAPI2.DTO.RaiseServiceRequestDTO"."file"' of type '"Microsoft.AspNetCore.Http.IFormFile"' using the name '"file"' in request data ...
+2025-02-11 09:57:14 [Debug] Done attempting to bind property '"SymBiosBroadbandAPI2.DTO.RaiseServiceRequestDTO"."file"' of type '"Microsoft.AspNetCore.Http.IFormFile"'.
+2025-02-11 09:57:14 [Debug] Attempting to bind property '"SymBiosBroadbandAPI2.DTO.RaiseServiceRequestDTO"."issue"' of type '"System.String"' using the name '"issue"' in request data ...
+2025-02-11 09:57:14 [Debug] Done attempting to bind property '"SymBiosBroadbandAPI2.DTO.RaiseServiceRequestDTO"."issue"' of type '"System.String"'.
+2025-02-11 09:57:14 [Debug] Attempting to bind property '"SymBiosBroadbandAPI2.DTO.RaiseServiceRequestDTO"."remarks"' of type '"System.String"' using the name '"remarks"' in request data ...
+2025-02-11 09:57:14 [Debug] Done attempting to bind property '"SymBiosBroadbandAPI2.DTO.RaiseServiceRequestDTO"."remarks"' of type '"System.String"'.
+2025-02-11 09:57:14 [Debug] Attempting to bind property '"SymBiosBroadbandAPI2.DTO.RaiseServiceRequestDTO"."filename"' of type '"System.String"' using the name '"filename"' in request data ...
+2025-02-11 09:57:14 [Debug] Could not find a value in the request with name '"filename"' for binding property '"SymBiosBroadbandAPI2.DTO.RaiseServiceRequestDTO"."filename"' of type '"System.String"'.
+2025-02-11 09:57:14 [Debug] Done attempting to bind property '"SymBiosBroadbandAPI2.DTO.RaiseServiceRequestDTO"."filename"' of type '"System.String"'.
+2025-02-11 09:57:14 [Debug] Attempting to bind property '"SymBiosBroadbandAPI2.DTO.RaiseServiceRequestDTO"."IssueId"' of type '"System.Nullable`1[System.Int32]"' using the name '"IssueId"' in request data ...
+2025-02-11 09:57:14 [Debug] Done attempting to bind property '"SymBiosBroadbandAPI2.DTO.RaiseServiceRequestDTO"."IssueId"' of type '"System.Nullable`1[System.Int32]"'.
+2025-02-11 09:57:14 [Debug] Done attempting to bind parameter '"raiseServiceRequest"' of type '"SymBiosBroadbandAPI2.DTO.RaiseServiceRequestDTO"'.
+2025-02-11 09:57:14 [Debug] Done attempting to bind parameter '"raiseServiceRequest"' of type '"SymBiosBroadbandAPI2.DTO.RaiseServiceRequestDTO"'.
+2025-02-11 09:57:14 [Debug] Attempting to validate the bound parameter '"raiseServiceRequest"' of type '"SymBiosBroadbandAPI2.DTO.RaiseServiceRequestDTO"' ...
+2025-02-11 09:57:14 [Debug] Done attempting to validate the bound parameter '"raiseServiceRequest"' of type '"SymBiosBroadbandAPI2.DTO.RaiseServiceRequestDTO"'.
+2025-02-11 09:57:14 [Debug] List of registered output formatters, in the following order: ["Microsoft.AspNetCore.Mvc.Formatters.HttpNoContentOutputFormatter", "Microsoft.AspNetCore.Mvc.Formatters.StringOutputFormatter", "Microsoft.AspNetCore.Mvc.Formatters.StreamOutputFormatter", "Microsoft.AspNetCore.Mvc.Formatters.SystemTextJsonOutputFormatter"]
+2025-02-11 09:57:14 [Debug] No information found on request to perform content negotiation.
+2025-02-11 09:57:14 [Debug] Attempting to select an output formatter without using a content type as no explicit content types were specified for the response.
+2025-02-11 09:57:14 [Debug] Attempting to select the first formatter in the output formatters list which can write the result.
+2025-02-11 09:57:14 [Debug] Selected output formatter '"Microsoft.AspNetCore.Mvc.Formatters.SystemTextJsonOutputFormatter"' and content type '"application/json"' to write the response.
+2025-02-11 09:57:14 [Information] Executing "ObjectResult", writing value of type '"<>f__AnonymousType16`2[[SymBiosBroadbandAPI2.Config.HttpStatusCode, SymBiosBroadbandAPI2, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null],[System.String, System.Private.CoreLib, Version=6.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]"'.
+2025-02-11 09:57:14 [Information] Executed action "SymBiosBroadbandAPI2.Controllers.UserController.RaiseServiceRequest (SymBiosBroadbandAPI2)" in 136.9977ms
+2025-02-11 09:57:14 [Information] Executed endpoint '"SymBiosBroadbandAPI2.Controllers.UserController.RaiseServiceRequest (SymBiosBroadbandAPI2)"'
+2025-02-11 09:57:14 [Debug] Connection id ""0HNAAAGMJFEEC"" completed keep alive response.
+2025-02-11 09:57:14 [Information] Request finished HTTP/1.1 POST http://localhost:8000/v1/user/service-request/raise multipart/form-data;+boundary=--------------------------732274535217160740059629 785201 - 500 - application/json;+charset=utf-8 158.8684ms
+2025-02-11 09:57:46 [Debug] Registered model binder providers, in the following order: ["Microsoft.AspNetCore.Mvc.ModelBinding.Binders.BinderTypeModelBinderProvider", "Microsoft.AspNetCore.Mvc.ModelBinding.Binders.ServicesModelBinderProvider", "Microsoft.AspNetCore.Mvc.ModelBinding.Binders.BodyModelBinderProvider", "Microsoft.AspNetCore.Mvc.ModelBinding.Binders.HeaderModelBinderProvider", "Microsoft.AspNetCore.Mvc.ModelBinding.Binders.FloatingPointTypeModelBinderProvider", "Microsoft.AspNetCore.Mvc.ModelBinding.Binders.EnumTypeModelBinderProvider", "Microsoft.AspNetCore.Mvc.ModelBinding.Binders.DateTimeModelBinderProvider", "Microsoft.AspNetCore.Mvc.ModelBinding.Binders.SimpleTypeModelBinderProvider", "Microsoft.AspNetCore.Mvc.ModelBinding.Binders.CancellationTokenModelBinderProvider", "Microsoft.AspNetCore.Mvc.ModelBinding.Binders.ByteArrayModelBinderProvider", "Microsoft.AspNetCore.Mvc.ModelBinding.Binders.FormFileModelBinderProvider", "Microsoft.AspNetCore.Mvc.ModelBinding.Binders.FormCollectionModelBinderProvider", "Microsoft.AspNetCore.Mvc.ModelBinding.Binders.KeyValuePairModelBinderProvider", "Microsoft.AspNetCore.Mvc.ModelBinding.Binders.DictionaryModelBinderProvider", "Microsoft.AspNetCore.Mvc.ModelBinding.Binders.ArrayModelBinderProvider", "Microsoft.AspNetCore.Mvc.ModelBinding.Binders.CollectionModelBinderProvider", "Microsoft.AspNetCore.Mvc.ModelBinding.Binders.ComplexObjectModelBinderProvider"]
+2025-02-11 09:57:46 [Debug] Hosting starting
+2025-02-11 09:57:46 [Information] User profile is available. Using '"C:\Users\Symbios\AppData\Local\ASP.NET\DataProtection-Keys"' as key repository and Windows DPAPI to encrypt keys at rest.
+2025-02-11 09:57:46 [Debug] Reading data from file '"C:\Users\Symbios\AppData\Local\ASP.NET\DataProtection-Keys\key-c3e730c3-0386-4715-a6cd-3669e39caa9f.xml"'.
+2025-02-11 09:57:46 [Debug] Reading data from file '"C:\Users\Symbios\AppData\Local\ASP.NET\DataProtection-Keys\key-de31df2a-cbfe-400c-a3cd-5d390904cfcb.xml"'.
+2025-02-11 09:57:46 [Debug] Reading data from file '"C:\Users\Symbios\AppData\Local\ASP.NET\DataProtection-Keys\key-e179bf94-bb6e-4690-b010-e2ff1ca923fd.xml"'.
+2025-02-11 09:57:46 [Debug] Found key {c3e730c3-0386-4715-a6cd-3669e39caa9f}.
+2025-02-11 09:57:46 [Debug] Found key {de31df2a-cbfe-400c-a3cd-5d390904cfcb}.
+2025-02-11 09:57:46 [Debug] Found key {e179bf94-bb6e-4690-b010-e2ff1ca923fd}.
+2025-02-11 09:57:46 [Debug] Considering key {e179bf94-bb6e-4690-b010-e2ff1ca923fd} with expiration date 2025-04-24 05:39:25Z as default key.
+2025-02-11 09:57:46 [Debug] Forwarded activator type request from "Microsoft.AspNetCore.DataProtection.XmlEncryption.DpapiXmlDecryptor, Microsoft.AspNetCore.DataProtection, Version=6.0.0.0, Culture=neutral, PublicKeyToken=adb9793829ddae60" to "Microsoft.AspNetCore.DataProtection.XmlEncryption.DpapiXmlDecryptor, Microsoft.AspNetCore.DataProtection, Culture=neutral, PublicKeyToken=adb9793829ddae60"
+2025-02-11 09:57:46 [Debug] Decrypting secret element using Windows DPAPI.
+2025-02-11 09:57:46 [Debug] Forwarded activator type request from "Microsoft.AspNetCore.DataProtection.AuthenticatedEncryption.ConfigurationModel.AuthenticatedEncryptorDescriptorDeserializer, Microsoft.AspNetCore.DataProtection, Version=6.0.0.0, Culture=neutral, PublicKeyToken=adb9793829ddae60" to "Microsoft.AspNetCore.DataProtection.AuthenticatedEncryption.ConfigurationModel.AuthenticatedEncryptorDescriptorDeserializer, Microsoft.AspNetCore.DataProtection, Culture=neutral, PublicKeyToken=adb9793829ddae60"
+2025-02-11 09:57:46 [Debug] Opening CNG algorithm '"AES"' from provider 'null' with chaining mode CBC.
+2025-02-11 09:57:46 [Debug] Opening CNG algorithm '"SHA256"' from provider 'null' with HMAC.
+2025-02-11 09:57:46 [Debug] Using key {e179bf94-bb6e-4690-b010-e2ff1ca923fd} as the default key.
+2025-02-11 09:57:46 [Debug] Key ring with default key {e179bf94-bb6e-4690-b010-e2ff1ca923fd} was loaded during application startup.
+2025-02-11 09:57:47 [Information] Now listening on: "http://localhost:8000"
+2025-02-11 09:57:47 [Debug] Loaded hosting startup assembly "SymBiosBroadbandAPI2"
+2025-02-11 09:57:47 [Debug] Loaded hosting startup assembly "Microsoft.AspNetCore.Watch.BrowserRefresh"
+2025-02-11 09:57:47 [Debug] Loaded hosting startup assembly "Microsoft.WebTools.BrowserLink.Net"
+2025-02-11 09:57:47 [Information] Application started. Press Ctrl+C to shut down.
+2025-02-11 09:57:47 [Information] Hosting environment: "Development"
+2025-02-11 09:57:47 [Information] Content root path: "D:\SymBios Office Project\AppleWebAPIs\Apple_SymBiosBroadbandAPI\"
+2025-02-11 09:57:47 [Debug] Hosting started
+2025-02-11 09:58:01 [Debug] Connection id ""0HNAAAHS7EBLG"" received FIN.
+2025-02-11 09:58:01 [Debug] Connection id ""0HNAAAHS7EBLG"" accepted.
+2025-02-11 09:58:01 [Debug] Connection id ""0HNAAAHS7EBLG"" started.
+2025-02-11 09:58:01 [Debug] Connection id ""0HNAAAHS7EBLH"" accepted.
+2025-02-11 09:58:01 [Debug] Connection id ""0HNAAAHS7EBLH"" started.
+2025-02-11 09:58:01 [Debug] Connection id ""0HNAAAHS7EBLG"" sending FIN because: ""The Socket transport's send loop completed gracefully.""
+2025-02-11 09:58:01 [Debug] Connection id ""0HNAAAHS7EBLG"" disconnecting.
+2025-02-11 09:58:01 [Debug] Connection id ""0HNAAAHS7EBLG"" stopped.
+2025-02-11 09:58:01 [Information] Request starting HTTP/1.1 POST http://localhost:8000/v1/user/service-request/raise multipart/form-data;+boundary=--------------------------328251242923793503831237 785201
+2025-02-11 09:58:01 [Debug] Wildcard detected, all requests with hosts will be allowed.
+2025-02-11 09:58:01 [Debug] "POST" requests are not supported
+2025-02-11 09:58:01 [Debug] "POST" requests are not supported
+2025-02-11 09:58:01 [Debug] 1 candidate(s) found for the request path '"/v1/user/service-request/raise"'
+2025-02-11 09:58:01 [Debug] Endpoint '"SymBiosBroadbandAPI2.Controllers.UserController.RaiseServiceRequest (SymBiosBroadbandAPI2)"' with route pattern '"v1/user/service-request/raise"' is valid for the request path '"/v1/user/service-request/raise"'
+2025-02-11 09:58:01 [Debug] Request matched endpoint '"SymBiosBroadbandAPI2.Controllers.UserController.RaiseServiceRequest (SymBiosBroadbandAPI2)"'
+2025-02-11 09:58:01 [Information] Executing endpoint '"SymBiosBroadbandAPI2.Controllers.UserController.RaiseServiceRequest (SymBiosBroadbandAPI2)"'
+2025-02-11 09:58:02 [Information] Route matched with "{action = \"RaiseServiceRequest\", controller = \"User\"}". Executing controller action with signature "System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult] RaiseServiceRequest(SymBiosBroadbandAPI2.DTO.RaiseServiceRequestDTO)" on controller "SymBiosBroadbandAPI2.Controllers.UserController" ("SymBiosBroadbandAPI2").
+2025-02-11 09:58:02 [Debug] Execution plan of "authorization" filters (in the following order): ["None"]
+2025-02-11 09:58:02 [Debug] Execution plan of "resource" filters (in the following order): ["None"]
+2025-02-11 09:58:02 [Debug] Execution plan of "action" filters (in the following order): ["Microsoft.AspNetCore.Mvc.ModelBinding.UnsupportedContentTypeFilter (Order: -3000)", "Microsoft.AspNetCore.Mvc.Infrastructure.ModelStateInvalidFilter (Order: -2000)", "SymBiosBroadbandAPI2.Jwt_Filter.JwtFilter"]
+2025-02-11 09:58:02 [Debug] Execution plan of "exception" filters (in the following order): ["None"]
+2025-02-11 09:58:02 [Debug] Execution plan of "result" filters (in the following order): ["Microsoft.AspNetCore.Mvc.Infrastructure.ClientErrorResultFilter (Order: -2000)"]
+2025-02-11 09:58:02 [Debug] Executing controller factory for controller "SymBiosBroadbandAPI2.Controllers.UserController" ("SymBiosBroadbandAPI2")
+2025-02-11 09:58:02 [Debug] An additional 'IServiceProvider' was created for internal use by Entity Framework. An existing service provider was not used due to the following configuration changes: "configuration changed for 'Core:ConfigureWarnings', configuration added for 'SqlServer'".
+2025-02-11 09:58:02 [Debug] Executed controller factory for controller "SymBiosBroadbandAPI2.Controllers.UserController" ("SymBiosBroadbandAPI2")
+2025-02-11 09:58:02 [Debug] Connection id ""0HNAAAHS7EBLH"", Request id ""0HNAAAHS7EBLH:00000002"": started reading request body.
+2025-02-11 09:58:02 [Debug] Connection id ""0HNAAAHS7EBLH"", Request id ""0HNAAAHS7EBLH:00000002"": done reading request body.
+2025-02-11 09:58:02 [Debug] Attempting to bind parameter '"raiseServiceRequest"' of type '"SymBiosBroadbandAPI2.DTO.RaiseServiceRequestDTO"' ...
+2025-02-11 09:58:02 [Debug] Attempting to bind parameter '"raiseServiceRequest"' of type '"SymBiosBroadbandAPI2.DTO.RaiseServiceRequestDTO"' using the name '""' in request data ...
+2025-02-11 09:58:02 [Debug] Attempting to bind property '"SymBiosBroadbandAPI2.DTO.RaiseServiceRequestDTO"."file"' of type '"Microsoft.AspNetCore.Http.IFormFile"' using the name '"file"' in request data ...
+2025-02-11 09:58:02 [Debug] Done attempting to bind property '"SymBiosBroadbandAPI2.DTO.RaiseServiceRequestDTO"."file"' of type '"Microsoft.AspNetCore.Http.IFormFile"'.
+2025-02-11 09:58:02 [Debug] Attempting to bind property '"SymBiosBroadbandAPI2.DTO.RaiseServiceRequestDTO"."issue"' of type '"System.String"' using the name '"issue"' in request data ...
+2025-02-11 09:58:02 [Debug] Done attempting to bind property '"SymBiosBroadbandAPI2.DTO.RaiseServiceRequestDTO"."issue"' of type '"System.String"'.
+2025-02-11 09:58:02 [Debug] Attempting to bind property '"SymBiosBroadbandAPI2.DTO.RaiseServiceRequestDTO"."remarks"' of type '"System.String"' using the name '"remarks"' in request data ...
+2025-02-11 09:58:02 [Debug] Done attempting to bind property '"SymBiosBroadbandAPI2.DTO.RaiseServiceRequestDTO"."remarks"' of type '"System.String"'.
+2025-02-11 09:58:02 [Debug] Attempting to bind property '"SymBiosBroadbandAPI2.DTO.RaiseServiceRequestDTO"."filename"' of type '"System.String"' using the name '"filename"' in request data ...
+2025-02-11 09:58:02 [Debug] Could not find a value in the request with name '"filename"' for binding property '"SymBiosBroadbandAPI2.DTO.RaiseServiceRequestDTO"."filename"' of type '"System.String"'.
+2025-02-11 09:58:02 [Debug] Done attempting to bind property '"SymBiosBroadbandAPI2.DTO.RaiseServiceRequestDTO"."filename"' of type '"System.String"'.
+2025-02-11 09:58:02 [Debug] Attempting to bind property '"SymBiosBroadbandAPI2.DTO.RaiseServiceRequestDTO"."IssueId"' of type '"System.Nullable`1[System.Int32]"' using the name '"IssueId"' in request data ...
+2025-02-11 09:58:02 [Debug] Done attempting to bind property '"SymBiosBroadbandAPI2.DTO.RaiseServiceRequestDTO"."IssueId"' of type '"System.Nullable`1[System.Int32]"'.
+2025-02-11 09:58:02 [Debug] Done attempting to bind parameter '"raiseServiceRequest"' of type '"SymBiosBroadbandAPI2.DTO.RaiseServiceRequestDTO"'.
+2025-02-11 09:58:02 [Debug] Done attempting to bind parameter '"raiseServiceRequest"' of type '"SymBiosBroadbandAPI2.DTO.RaiseServiceRequestDTO"'.
+2025-02-11 09:58:02 [Debug] Attempting to validate the bound parameter '"raiseServiceRequest"' of type '"SymBiosBroadbandAPI2.DTO.RaiseServiceRequestDTO"' ...
+2025-02-11 09:58:02 [Debug] Done attempting to validate the bound parameter '"raiseServiceRequest"' of type '"SymBiosBroadbandAPI2.DTO.RaiseServiceRequestDTO"'.
+2025-02-11 09:58:03 [Information] SR UPLOADS : filepath D:\SymBios Office Project\AppleWebAPIs\Apple_SymBiosBroadbandAPI\SR uploads\DMP-SCLX6854_11Feb164.pdf
+2025-02-11 09:58:17 [Warning] The decimal property '"Logid"' is part of a key on entity type '"Syseventlog"'. If the configured precision and scale don't match the column type in the database, this will cause values to be silently truncated if they do not fit in the default precision and scale. Consider using a different property as the key, or make sure that the database column type matches the model configuration and enable decimal rounding warnings using 'SET NUMERIC_ROUNDABORT ON'.
+2025-02-11 09:58:18 [Information] Entity Framework Core "6.0.26" initialized '"ApplicationDBContext"' using provider '"Microsoft.EntityFrameworkCore.SqlServer":"6.0.26"' with options: "None"
+2025-02-11 09:58:18 [Debug] Compiling query expression: "
+"'"DbSet<Servicecallrecord>()
+    .Where(sc => sc.Issueid.StartsWith(\"SRV\"))
+    .Select(sc => Convert.ToInt32(sc.Issueid.Substring(
+        startIndex: 3, 
+        length: 5)))
+    .Max()"'
+2025-02-11 09:58:19 [Debug] Generated query execution expression: "
+"'"queryContext => new SingleQueryingEnumerable<int>(
+    (RelationalQueryContext)queryContext, 
+    RelationalCommandCache.SelectExpression(
+        Projection Mapping:
+            EmptyProjectionMember -> 0
+        SELECT MAX(CONVERT(int, SUBSTRING(s.ISSUEID, 3 + 1, 5)))
+        FROM SERVICECALLRECORD AS s
+        WHERE (s.ISSUEID != NULL) && ((N'SRV' != NULL) && (s.ISSUEID LIKE N'SRV%'))), 
+    Func<QueryContext, DbDataReader, ResultContext, SingleQueryResultCoordinator, int>, 
+    SymBiosBroadbandAPI2.DBContextConfig.ApplicationDBContext, 
+    False, 
+    False, 
+    True
+)
+    .Single()"'
+2025-02-11 09:58:19 [Debug] Creating DbCommand for '"ExecuteReader"'.
+2025-02-11 09:58:19 [Debug] Created DbCommand for '"ExecuteReader"' (135ms).
+2025-02-11 09:58:19 [Debug] Opening connection to database '"INETBILLDIMAPUR"' on server '"172.20.1.3"'.
+2025-02-11 09:58:20 [Debug] Opened connection to database '"INETBILLDIMAPUR"' on server '"172.20.1.3"'.
+2025-02-11 09:58:20 [Debug] Executing DbCommand [Parameters=[""], CommandType='Text', CommandTimeout='30']"
+""SELECT MAX(CONVERT(int, SUBSTRING([s].[ISSUEID], 3 + 1, 5)))
+FROM [SERVICECALLRECORD] AS [s]
+WHERE [s].[ISSUEID] LIKE N'SRV%'"
+2025-02-11 09:58:20 [Information] Executed DbCommand ("145"ms) [Parameters=[""], CommandType='Text', CommandTimeout='30']"
+""SELECT MAX(CONVERT(int, SUBSTRING([s].[ISSUEID], 3 + 1, 5)))
+FROM [SERVICECALLRECORD] AS [s]
+WHERE [s].[ISSUEID] LIKE N'SRV%'"
+2025-02-11 09:58:20 [Debug] A data reader was disposed.
+2025-02-11 09:58:20 [Debug] Closing connection to database '"INETBILLDIMAPUR"' on server '"172.20.1.3"'.
+2025-02-11 09:58:20 [Debug] Closed connection to database '"INETBILLDIMAPUR"' on server '"172.20.1.3"'.
+2025-02-11 09:58:20 [Debug] Creating DbCommand for '"ExecuteNonQuery"'.
+2025-02-11 09:58:20 [Debug] Created DbCommand for '"ExecuteNonQuery"' (0ms).
+2025-02-11 09:58:20 [Debug] Opening connection to database '"INETBILLDIMAPUR"' on server '"172.20.1.3"'.
+2025-02-11 09:58:20 [Debug] Opened connection to database '"INETBILLDIMAPUR"' on server '"172.20.1.3"'.
+2025-02-11 09:58:20 [Debug] Executing DbCommand [Parameters=["@ISSUEID='?' (Size = 8), @USERID='?' (Size = 12), @ISSUEREPORTEDDATETIME='?' (DbType = DateTime), @ISSUE='?' (Size = 10), @SYSTEMUSERID='?' (Size = 12), @STATUS='?' (Size = 2), @SOURCE='?' (Size = 6), @IMAGEFILENAME='?' (Size = 25), @REMARKS='?' (Size = 22)"], CommandType='Text', CommandTimeout='30']"
+""INSERT INTO SERVICECALLRECORD (ISSUEID,USERID,ISSUEREPORTEDDATETIME,ISSUE,SYSTEMUSERID,STATUS,SOURCE,IMAGEFILENAME,REMARKS) VALUES (@ISSUEID,@USERID,@ISSUEREPORTEDDATETIME,@ISSUE,@SYSTEMUSERID,@STATUS,@SOURCE,@IMAGEFILENAME,@REMARKS)"
+2025-02-11 09:58:20 [Information] Executed DbCommand ("203"ms) [Parameters=["@ISSUEID='?' (Size = 8), @USERID='?' (Size = 12), @ISSUEREPORTEDDATETIME='?' (DbType = DateTime), @ISSUE='?' (Size = 10), @SYSTEMUSERID='?' (Size = 12), @STATUS='?' (Size = 2), @SOURCE='?' (Size = 6), @IMAGEFILENAME='?' (Size = 25), @REMARKS='?' (Size = 22)"], CommandType='Text', CommandTimeout='30']"
+""INSERT INTO SERVICECALLRECORD (ISSUEID,USERID,ISSUEREPORTEDDATETIME,ISSUE,SYSTEMUSERID,STATUS,SOURCE,IMAGEFILENAME,REMARKS) VALUES (@ISSUEID,@USERID,@ISSUEREPORTEDDATETIME,@ISSUE,@SYSTEMUSERID,@STATUS,@SOURCE,@IMAGEFILENAME,@REMARKS)"
+2025-02-11 09:58:20 [Debug] Closing connection to database '"INETBILLDIMAPUR"' on server '"172.20.1.3"'.
+2025-02-11 09:58:20 [Debug] Closed connection to database '"INETBILLDIMAPUR"' on server '"172.20.1.3"'.
+2025-02-11 09:58:20 [Information] Entity Framework Core "6.0.26" initialized '"ApplicationDBContext"' using provider '"Microsoft.EntityFrameworkCore.SqlServer":"6.0.26"' with options: "None"
+2025-02-11 09:58:20 [Debug] List of registered output formatters, in the following order: ["Microsoft.AspNetCore.Mvc.Formatters.HttpNoContentOutputFormatter", "Microsoft.AspNetCore.Mvc.Formatters.StringOutputFormatter", "Microsoft.AspNetCore.Mvc.Formatters.StreamOutputFormatter", "Microsoft.AspNetCore.Mvc.Formatters.SystemTextJsonOutputFormatter"]
+2025-02-11 09:58:20 [Debug] No information found on request to perform content negotiation.
+2025-02-11 09:58:20 [Debug] Attempting to select an output formatter without using a content type as no explicit content types were specified for the response.
+2025-02-11 09:58:20 [Debug] Attempting to select the first formatter in the output formatters list which can write the result.
+2025-02-11 09:58:20 [Debug] Selected output formatter '"Microsoft.AspNetCore.Mvc.Formatters.SystemTextJsonOutputFormatter"' and content type '"application/json"' to write the response.
+2025-02-11 09:58:20 [Information] Executing "OkObjectResult", writing value of type '"<>f__AnonymousType13`2[[SymBiosBroadbandAPI2.Config.HttpStatusCode, SymBiosBroadbandAPI2, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null],[System.String, System.Private.CoreLib, Version=6.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]"'.
+2025-02-11 09:58:20 [Debug] Compiling query expression: "
+"'"DbSet<Usermaster>()
+    .Where(m => m.Userid.Equals(__8__locals1_userid_0))
+    .Select(sm => new { 
+        EmailId = sm.Emailid, 
+        Whatsappnumber = sm.Whatsappno, 
+        MobileNumber = sm.Mobilenumber
+     })
+    .FirstOrDefault()"'
+2025-02-11 09:58:21 [Debug] Generated query execution expression: "
+"'"queryContext => ShapedQueryCompilingExpressionVisitor.SingleOrDefaultAsync<<>f__AnonymousType32<string, string, string>>(
+    asyncEnumerable: new SingleQueryingEnumerable<<>f__AnonymousType32<string, string, string>>(
+        (RelationalQueryContext)queryContext, 
+        RelationalCommandCache.SelectExpression(
+            Projection Mapping:
+                EmailId -> 0
+                Whatsappnumber -> 1
+                MobileNumber -> 2
+            SELECT TOP(1) u.EMAILID AS EmailId, u.WHATSAPPNO AS Whatsappnumber, u.MOBILENUMBER AS MobileNumber
+            FROM USERMASTER AS u
+            WHERE u.USERID == @__8__locals1_userid_0), 
+        Func<QueryContext, DbDataReader, ResultContext, SingleQueryResultCoordinator, <>f__AnonymousType32<string, string, string>>, 
+        SymBiosBroadbandAPI2.DBContextConfig.ApplicationDBContext, 
+        False, 
+        False, 
+        True
+    ), 
+    cancellationToken: queryContext.CancellationToken)"'
+2025-02-11 09:58:21 [Debug] Creating DbCommand for '"ExecuteReader"'.
+2025-02-11 09:58:21 [Debug] Created DbCommand for '"ExecuteReader"' (1ms).
+2025-02-11 09:58:21 [Debug] Opening connection to database '"INETBILLDIMAPUR"' on server '"172.20.1.3"'.
+2025-02-11 09:58:21 [Debug] Opened connection to database '"INETBILLDIMAPUR"' on server '"172.20.1.3"'.
+2025-02-11 09:58:21 [Debug] Executing DbCommand [Parameters=["@__8__locals1_userid_0='?' (Size = 12)"], CommandType='Text', CommandTimeout='30']"
+""SELECT TOP(1) [u].[EMAILID] AS [EmailId], [u].[WHATSAPPNO] AS [Whatsappnumber], [u].[MOBILENUMBER] AS [MobileNumber]
+FROM [USERMASTER] AS [u]
+WHERE [u].[USERID] = @__8__locals1_userid_0"
+2025-02-11 09:58:21 [Information] Executed DbCommand ("54"ms) [Parameters=["@__8__locals1_userid_0='?' (Size = 12)"], CommandType='Text', CommandTimeout='30']"
+""SELECT TOP(1) [u].[EMAILID] AS [EmailId], [u].[WHATSAPPNO] AS [Whatsappnumber], [u].[MOBILENUMBER] AS [MobileNumber]
+FROM [USERMASTER] AS [u]
+WHERE [u].[USERID] = @__8__locals1_userid_0"
+2025-02-11 09:58:21 [Debug] A data reader was disposed.
+2025-02-11 09:58:21 [Debug] Closing connection to database '"INETBILLDIMAPUR"' on server '"172.20.1.3"'.
+2025-02-11 09:58:21 [Debug] Closed connection to database '"INETBILLDIMAPUR"' on server '"172.20.1.3"'.
+2025-02-11 09:58:21 [Information] Executed action "SymBiosBroadbandAPI2.Controllers.UserController.RaiseServiceRequest (SymBiosBroadbandAPI2)" in 19305.3242ms
+2025-02-11 09:58:21 [Information] Executed endpoint '"SymBiosBroadbandAPI2.Controllers.UserController.RaiseServiceRequest (SymBiosBroadbandAPI2)"'
+2025-02-11 09:58:21 [Information] url sms : 
+2025-02-11 09:58:21 [Debug] Connection id ""0HNAAAHS7EBLH"" completed keep alive response.
+2025-02-11 09:58:21 [Debug] '"ApplicationDBContext"' disposed.
+2025-02-11 09:58:21 [Information] Request finished HTTP/1.1 POST http://localhost:8000/v1/user/service-request/raise multipart/form-data;+boundary=--------------------------328251242923793503831237 785201 - 200 - application/json;+charset=utf-8 19784.8155ms
+2025-02-11 09:58:22 [Warning] The decimal property '"Logid"' is part of a key on entity type '"Syseventlog"'. If the configured precision and scale don't match the column type in the database, this will cause values to be silently truncated if they do not fit in the default precision and scale. Consider using a different property as the key, or make sure that the database column type matches the model configuration and enable decimal rounding warnings using 'SET NUMERIC_ROUNDABORT ON'.
+2025-02-11 09:58:22 [Information] Entity Framework Core "6.0.26" initialized '"APPLE_MULTILOCATIONSContext"' using provider '"Microsoft.EntityFrameworkCore.SqlServer":"6.0.26"' with options: "None"
+2025-02-11 09:58:22 [Debug] Compiling query expression: "
+"'"DbSet<Mailnotification>()
+    .Where(m => m.Event.Equals(\"SR_PRE_RAISE\"))
+    .Select(sm => new { 
+        EmailId = sm.Ccemails, 
+        Whatsappnumber = sm.Whatsappnumbers, 
+        MobileNumber = sm.Mobilenumbers
+     })
+    .FirstOrDefault()"'
+2025-02-11 09:58:22 [Debug] Generated query execution expression: "
+"'"queryContext => ShapedQueryCompilingExpressionVisitor.SingleOrDefaultAsync<<>f__AnonymousType32<string, string, string>>(
+    asyncEnumerable: new SingleQueryingEnumerable<<>f__AnonymousType32<string, string, string>>(
+        (RelationalQueryContext)queryContext, 
+        RelationalCommandCache.SelectExpression(
+            Projection Mapping:
+                EmailId -> 0
+                Whatsappnumber -> 1
+                MobileNumber -> 2
+            SELECT TOP(1) m.CCEMAILS AS EmailId, m.WHATSAPPNUMBERS AS Whatsappnumber, m.MOBILENUMBERS AS MobileNumber
+            FROM MAILNOTIFICATIONS AS m
+            WHERE m.EVENT == N'SR_PRE_RAISE'), 
+        Func<QueryContext, DbDataReader, ResultContext, SingleQueryResultCoordinator, <>f__AnonymousType32<string, string, string>>, 
+        SymBiosBroadbandAPI2.Models.MULTModel.APPLE_MULTILOCATIONS.APPLE_MULTILOCATIONSContext, 
+        False, 
+        False, 
+        True
+    ), 
+    cancellationToken: queryContext.CancellationToken)"'
+2025-02-11 09:58:22 [Debug] Creating DbCommand for '"ExecuteReader"'.
+2025-02-11 09:58:22 [Debug] Created DbCommand for '"ExecuteReader"' (0ms).
+2025-02-11 09:58:22 [Debug] Opening connection to database '"APPLE_MULTILOCATIONS"' on server '"172.20.1.3"'.
+2025-02-11 09:58:22 [Debug] Opened connection to database '"APPLE_MULTILOCATIONS"' on server '"172.20.1.3"'.
+2025-02-11 09:58:22 [Debug] Executing DbCommand [Parameters=[""], CommandType='Text', CommandTimeout='30']"
+""SELECT TOP(1) [m].[CCEMAILS] AS [EmailId], [m].[WHATSAPPNUMBERS] AS [Whatsappnumber], [m].[MOBILENUMBERS] AS [MobileNumber]
+FROM [MAILNOTIFICATIONS] AS [m]
+WHERE [m].[EVENT] = N'SR_PRE_RAISE'"
+2025-02-11 09:58:22 [Information] Executed DbCommand ("3"ms) [Parameters=[""], CommandType='Text', CommandTimeout='30']"
+""SELECT TOP(1) [m].[CCEMAILS] AS [EmailId], [m].[WHATSAPPNUMBERS] AS [Whatsappnumber], [m].[MOBILENUMBERS] AS [MobileNumber]
+FROM [MAILNOTIFICATIONS] AS [m]
+WHERE [m].[EVENT] = N'SR_PRE_RAISE'"
+2025-02-11 09:58:22 [Debug] A data reader was disposed.
+2025-02-11 09:58:22 [Debug] Closing connection to database '"APPLE_MULTILOCATIONS"' on server '"172.20.1.3"'.
+2025-02-11 09:58:22 [Debug] Closed connection to database '"APPLE_MULTILOCATIONS"' on server '"172.20.1.3"'.
+2025-02-11 09:58:22 [Information] requestWhatsappBody {"template_name":"preraise_sr","broadcast_name":"preraise_sr","parameters":[{"name":"userid","value":"DMP-SCLX6854"},{"name":"issueid","value":"SRV77874"},{"name":"name","value":"S Sangti Konyak"}]}
+2025-02-11 09:58:22 [Information] whatsapp url https://live-mt-server.wati.io/5715/api/v1/sendTemplateMessage?whatsappNumber=917627942943
+2025-02-11 09:58:22 [Information] SMS Response : 
+2025-02-11 09:58:22 [Information] Mobile no : 7627942943
+2025-02-11 09:58:22 [Information] SMS SUCCESS : 
+2025-02-11 09:58:22 [Information] requestWhatsappBody {"template_name":"preraise_sr","broadcast_name":"preraise_sr","parameters":[{"name":"userid","value":"DMP-SCLX6854"},{"name":"issueid","value":"SRV77874"},{"name":"name","value":"S Sangti Konyak"}]}
+2025-02-11 09:58:22 [Information] whatsapp url https://live-mt-server.wati.io/5715/api/v1/sendTemplateMessage?whatsappNumber=919077504560
+2025-02-11 09:58:23 [Information] whatsapp res{"Request":{"AlwaysMultipartFormData":false,"MultipartFormQuoteParameters":false,"MultipartFormQuoteBoundary":true,"FormBoundary":null,"Parameters":[{"Name":"Authorization","Value":"Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJqdGkiOiIwYmFmZWY3Ny1lM2Y5LTQxODEtYTVhMi05ZmVjMDk5NmRlYjciLCJ1bmlxdWVfbmFtZSI6IndlYm1hc3RlckBzeW1iaW9zLmluIiwibmFtZWlkIjoid2VibWFzdGVyQHN5bWJpb3MuaW4iLCJlbWFpbCI6IndlYm1hc3RlckBzeW1iaW9zLmluIiwiYXV0aF90aW1lIjoiMTAvMjgvMjAyNCAwNjowMToxMyIsInRlbmFudF9pZCI6IjU3MTUiLCJkYl9uYW1lIjoibXQtcHJvZC1UZW5hbnRzIiwiaHR0cDovL3NjaGVtYXMubWljcm9zb2Z0LmNvbS93cy8yMDA4LzA2L2lkZW50aXR5L2NsYWltcy9yb2xlIjoiQURNSU5JU1RSQVRPUiIsImV4cCI6MjUzNDAyMzAwODAwLCJpc3MiOiJDbGFyZV9BSSIsImF1ZCI6IkNsYXJlX0FJIn0.xZKGJiSTRVTv_PltctEXlYcbNcZbdDO_kBJQ3v6wJG0","Type":2,"Encode":false,"ContentType":{"Value":"text/plain","AsMediaTypeHeaderValue":{"CharSet":null,"Parameters":[],"MediaType":"text/plain"}},{"DataFormat":3,"ContentEncoding":null,"Name":"","Value":"{\"template_name\":\"preraise_sr\",\"broadcast_name\":\"preraise_sr\",\"parameters\":[{\"name\":\"userid\",\"value\":\"DMP-SCLX6854\"},{\"name\":\"issueid\",\"value\":\"SRV77874\"},{\"name\":\"name\",\"value\":\"S Sangti Konyak\"}]}","Type":3,"Encode":false,"ContentType":{"Value":"application/json","AsMediaTypeHeaderValue":{"CharSet":null,"Parameters":[],"MediaType":"application/json"}}],"CookieContainer":{"Capacity":300,"Count":0,"MaxCookieSize":4096,"PerDomainCapacity":20},"Authenticator":null,"Files":[],"Method":1,"Timeout":0,"Resource":"","RequestFormat":0,"RootElement":null,"OnBeforeDeserialization":null,"OnBeforeRequest":null,"OnAfterRequest":null,"Attempts":1,"CompletionOption":0,"CachePolicy":null,"ResponseWriter":null,"AdvancedResponseWriter":null},"ContentType":"application/json","ContentLength":null,"ContentEncoding":[],"Content":"{\"result\":true,\"phone_number\":\"919077504560\",\"template_name\":\"preraise_sr\",\"parameteres\":[{\"name\":\"userid\",\"value\":\"DMP-SCLX6854\"},{\"name\":\"issueid\",\"value\":\"SRV77874\"},{\"name\":\"name\",\"value\":\"S Sangti Konyak\"}],\"contact\":{\"id\":\"676e6b76b227bd0a5080723f\",\"tenantId\":\"5715\",\"wAid\":\"919077504560\",\"firstName\":\"S Sangti Konyak\",\"fullName\":\"S Sangti Konyak\",\"phone\":\"919077504560\",\"source\":\"Wati\",\"contactStatus\":\"VALID\",\"photo\":null,\"created\":\"Dec-27-2024\",\"customParams\":[{\"name\":\"name\",\"value\":\"S Sangti Konyak\"},{\"name\":\"phone\",\"value\":\"919077504560\"},{\"name\":\"userid\",\"value\":\"DMP-SCLX6854\"},{\"name\":\"issueid\",\"value\":\"SRV77341\"}],\"optedIn\":false,\"isDeleted\":false,\"lastUpdated\":\"2024-12-27T08:55:18.57Z\",\"allowBroadcast\":true,\"allowSMS\":true,\"teamIds\":[\"616d568542145e55e8a35002\",\"617fea98c444ec683dff5ce4\",\"617fea9fc444ec683dff5cee\",\"62667701f26ee8a4d59e80a0\",\"663e04436b0153805b0a5b66\"],\"isInFlow\":false,\"isInTestFlow\":false,\"lastFlowId\":null,\"currentFlowNodeId\":null,\"selectedHubspotId\":null,\"channelId\":null,\"displayId\":null,\"contactLinkId\":null,\"waChannelPhone\":null,\"igPhoneSource\":0,\"mgPhoneSource\":0,\"tagName\":null,\"messengerPageName\":\"\"},\"model\":{\"ids\":[\"676e6b76b227bd0a5080723f\"]},\"validWhatsAppNumber\":true}","StatusCode":200,"IsSuccessStatusCode":true,"IsSuccessful":true,"StatusDescription":"OK","RawBytes":"eyJyZXN1bHQiOnRydWUsInBob25lX251bWJlciI6IjkxOTA3NzUwNDU2MCIsInRlbXBsYXRlX25hbWUiOiJwcmVyYWlzZV9zciIsInBhcmFtZXRlcmVzIjpbeyJuYW1lIjoidXNlcmlkIiwidmFsdWUiOiJETVAtU0NMWDY4NTQifSx7Im5hbWUiOiJpc3N1ZWlkIiwidmFsdWUiOiJTUlY3Nzg3NCJ9LHsibmFtZSI6Im5hbWUiLCJ2YWx1ZSI6IlMgU2FuZ3RpIEtvbnlhayJ9XSwiY29udGFjdCI6eyJpZCI6IjY3NmU2Yjc2YjIyN2JkMGE1MDgwNzIzZiIsInRlbmFudElkIjoiNTcxNSIsIndBaWQiOiI5MTkwNzc1MDQ1NjAiLCJmaXJzdE5hbWUiOiJTIFNhbmd0aSBLb255YWsiLCJmdWxsTmFtZSI6IlMgU2FuZ3RpIEtvbnlhayIsInBob25lIjoiOTE5MDc3NTA0NTYwIiwic291cmNlIjoiV2F0aSIsImNvbnRhY3RTdGF0dXMiOiJWQUxJRCIsInBob3RvIjpudWxsLCJjcmVhdGVkIjoiRGVjLTI3LTIwMjQiLCJjdXN0b21QYXJhbXMiOlt7Im5hbWUiOiJuYW1lIiwidmFsdWUiOiJTIFNhbmd0aSBLb255YWsifSx7Im5hbWUiOiJwaG9uZSIsInZhbHVlIjoiOTE5MDc3NTA0NTYwIn0seyJuYW1lIjoidXNlcmlkIiwidmFsdWUiOiJETVAtU0NMWDY4NTQifSx7Im5hbWUiOiJpc3N1ZWlkIiwidmFsdWUiOiJTUlY3NzM0MSJ9XSwib3B0ZWRJbiI6ZmFsc2UsImlzRGVsZXRlZCI6ZmFsc2UsImxhc3RVcGRhdGVkIjoiMjAyNC0xMi0yN1QwODo1NToxOC41N1oiLCJhbGxvd0Jyb2FkY2FzdCI6dHJ1ZSwiYWxsb3dTTVMiOnRydWUsInRlYW1JZHMiOlsiNjE2ZDU2ODU0MjE0NWU1NWU4YTM1MDAyIiwiNjE3ZmVhOThjNDQ0ZWM2ODNkZmY1Y2U0IiwiNjE3ZmVhOWZjNDQ0ZWM2ODNkZmY1Y2VlIiwiNjI2Njc3MDFmMjZlZThhNGQ1OWU4MGEwIiwiNjYzZTA0NDM2YjAxNTM4MDViMGE1YjY2Il0sImlzSW5GbG93IjpmYWxzZSwiaXNJblRlc3RGbG93IjpmYWxzZSwibGFzdEZsb3dJZCI6bnVsbCwiY3VycmVudEZsb3dOb2RlSWQiOm51bGwsInNlbGVjdGVkSHVic3BvdElkIjpudWxsLCJjaGFubmVsSWQiOm51bGwsImRpc3BsYXlJZCI6bnVsbCwiY29udGFjdExpbmtJZCI6bnVsbCwid2FDaGFubmVsUGhvbmUiOm51bGwsImlnUGhvbmVTb3VyY2UiOjAsIm1nUGhvbmVTb3VyY2UiOjAsInRhZ05hbWUiOm51bGwsIm1lc3NlbmdlclBhZ2VOYW1lIjoiIn0sIm1vZGVsIjp7ImlkcyI6WyI2NzZlNmI3NmIyMjdiZDBhNTA4MDcyM2YiXX0sInZhbGlkV2hhdHNBcHBOdW1iZXIiOnRydWV9","ResponseUri":"https://live-mt-server.wati.io/5715/api/v1/sendTemplateMessage?whatsappNumber=919077504560","Server":"cloudflare","Cookies":[],"Headers":[{"Name":"Date","Value":"Tue, 11 Feb 2025 04:28:23 GMT","Type":2,"Encode":false,"ContentType":{"Value":"text/plain","AsMediaTypeHeaderValue":{"CharSet":null,"Parameters":[],"MediaType":"text/plain"}},{"Name":"Transfer-Encoding","Value":"chunked","Type":2,"Encode":false,"ContentType":{"Value":"text/plain","AsMediaTypeHeaderValue":{"CharSet":null,"Parameters":[],"MediaType":"text/plain"}},{"Name":"Connection","Value":"keep-alive","Type":2,"Encode":false,"ContentType":{"Value":"text/plain","AsMediaTypeHeaderValue":{"CharSet":null,"Parameters":[],"MediaType":"text/plain"}},{"Name":"Vary","Value":"Accept-Encoding","Type":2,"Encode":false,"ContentType":{"Value":"text/plain","AsMediaTypeHeaderValue":{"CharSet":null,"Parameters":[],"MediaType":"text/plain"}},{"Name":"cf-cache-status","Value":"DYNAMIC","Type":2,"Encode":false,"ContentType":{"Value":"text/plain","AsMediaTypeHeaderValue":{"CharSet":null,"Parameters":[],"MediaType":"text/plain"}},{"Name":"Server","Value":"cloudflare","Type":2,"Encode":false,"ContentType":{"Value":"text/plain","AsMediaTypeHeaderValue":{"CharSet":null,"Parameters":[],"MediaType":"text/plain"}},{"Name":"CF-RAY","Value":"910197868cb647c4-BOM","Type":2,"Encode":false,"ContentType":{"Value":"text/plain","AsMediaTypeHeaderValue":{"CharSet":null,"Parameters":[],"MediaType":"text/plain"}}],"ContentHeaders":[{"Name":"Content-Type","Value":"application/json; charset=utf-8","Type":2,"Encode":false,"ContentType":{"Value":"text/plain","AsMediaTypeHeaderValue":{"CharSet":null,"Parameters":[],"MediaType":"text/plain"}}],"ResponseStatus":1,"ErrorMessage":null,"ErrorException":null,"Version":"1.1","RootElement":null}
+2025-02-11 09:58:23 [Information] whatsapp res{"Request":{"AlwaysMultipartFormData":false,"MultipartFormQuoteParameters":false,"MultipartFormQuoteBoundary":true,"FormBoundary":null,"Parameters":[{"Name":"Authorization","Value":"Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJqdGkiOiIwYmFmZWY3Ny1lM2Y5LTQxODEtYTVhMi05ZmVjMDk5NmRlYjciLCJ1bmlxdWVfbmFtZSI6IndlYm1hc3RlckBzeW1iaW9zLmluIiwibmFtZWlkIjoid2VibWFzdGVyQHN5bWJpb3MuaW4iLCJlbWFpbCI6IndlYm1hc3RlckBzeW1iaW9zLmluIiwiYXV0aF90aW1lIjoiMTAvMjgvMjAyNCAwNjowMToxMyIsInRlbmFudF9pZCI6IjU3MTUiLCJkYl9uYW1lIjoibXQtcHJvZC1UZW5hbnRzIiwiaHR0cDovL3NjaGVtYXMubWljcm9zb2Z0LmNvbS93cy8yMDA4LzA2L2lkZW50aXR5L2NsYWltcy9yb2xlIjoiQURNSU5JU1RSQVRPUiIsImV4cCI6MjUzNDAyMzAwODAwLCJpc3MiOiJDbGFyZV9BSSIsImF1ZCI6IkNsYXJlX0FJIn0.xZKGJiSTRVTv_PltctEXlYcbNcZbdDO_kBJQ3v6wJG0","Type":2,"Encode":false,"ContentType":{"Value":"text/plain","AsMediaTypeHeaderValue":{"CharSet":null,"Parameters":[],"MediaType":"text/plain"}},{"DataFormat":3,"ContentEncoding":null,"Name":"","Value":"{\"template_name\":\"preraise_sr\",\"broadcast_name\":\"preraise_sr\",\"parameters\":[{\"name\":\"userid\",\"value\":\"DMP-SCLX6854\"},{\"name\":\"issueid\",\"value\":\"SRV77874\"},{\"name\":\"name\",\"value\":\"S Sangti Konyak\"}]}","Type":3,"Encode":false,"ContentType":{"Value":"application/json","AsMediaTypeHeaderValue":{"CharSet":null,"Parameters":[],"MediaType":"application/json"}}],"CookieContainer":{"Capacity":300,"Count":0,"MaxCookieSize":4096,"PerDomainCapacity":20},"Authenticator":null,"Files":[],"Method":1,"Timeout":0,"Resource":"","RequestFormat":0,"RootElement":null,"OnBeforeDeserialization":null,"OnBeforeRequest":null,"OnAfterRequest":null,"Attempts":1,"CompletionOption":0,"CachePolicy":null,"ResponseWriter":null,"AdvancedResponseWriter":null},"ContentType":"application/json","ContentLength":null,"ContentEncoding":[],"Content":"{\"result\":true,\"phone_number\":\"917627942943\",\"template_name\":\"preraise_sr\",\"parameteres\":[{\"name\":\"userid\",\"value\":\"DMP-SCLX6854\"},{\"name\":\"issueid\",\"value\":\"SRV77874\"},{\"name\":\"name\",\"value\":\"S Sangti Konyak\"}],\"contact\":{\"id\":\"6594ed18eb51d6789a476eaf\",\"tenantId\":\"5715\",\"wAid\":\"917627942943\",\"firstName\":\"advent_christmas24\",\"fullName\":\"advent_christmas24\",\"phone\":\"917627942943\",\"source\":null,\"contactStatus\":\"VALID\",\"photo\":null,\"created\":\"Jan-03-2024\",\"customParams\":[{\"name\":\"name\",\"value\":\"advent_christmas24\"},{\"name\":\"phone\",\"value\":\"917627942943\"},{\"name\":\"allowbroadcast\",\"value\":\"TRUE\"},{\"name\":\"allowsms\",\"value\":\"TRUE\"},{\"name\":\"ticket_id\",\"value\":\"test\"},{\"name\":\"month_year\",\"value\":\"january 2024\"},{\"name\":\"userid\",\"value\":\"LKB-SCLX1109\"},{\"name\":\"due_date\",\"value\":\"20th jan\"},{\"name\":\"late_pay_message\",\"value\":\"uninterrupted service disconnection\"},{\"name\":\"qr_link\",\"value\":\"https://myaccount.symbiosbroadband.net/portal/QR/January_2024/QRLKB-SCLX1109_LKB10138320240103023148.jpeg\"},{\"name\":\"amount\",\"value\":\"2000\"},{\"name\":\"support_name\",\"value\":\"Network Team\"},{\"name\":\"calling_number\",\"value\":\"9862257437\"},{\"name\":\"installation_address\",\"value\":\"Test\"},{\"name\":\"issue_category\",\"value\":\"Device damage\"},{\"name\":\"remarks\",\"value\":\"test2\"},{\"name\":\"sr_raised_datetime\",\"value\":\"Tue, 09 Apr. 4:06 PM\"},{\"name\":\"user\",\"value\":\"LL100\"},{\"name\":\"ticketno\",\"value\":\"LLSR10008\"},{\"name\":\"datetime\",\"value\":\"2024-04-23 2:12:00 AM\"},{\"name\":\"mobile\",\"value\":\"9862257437\"},{\"name\":\"address\",\"value\":\"Test\"},{\"name\":\"down_reason\",\"value\":\".\"},{\"name\":\"estore_estimated_time\",\"value\":\"Estimated Restore Time: 6 PM 10 May\"},{\"name\":\"username\",\"value\":\"inofc1007\"},{\"name\":\"freeplanmessage\",\"value\":\"Your 1 month (30 days) free period starts from 20 August 2024 and ends on 18 September 2024.\"},{\"name\":\"emailid\",\"value\":\"rjrahool007@gmail.com\"},{\"name\":\"qrlink\",\"value\":\"https://cdn.symbios.in/DYNAMICQRS/September_2024/QRDMP-SCLX3749_301-68657620240905102524.jpeg\"},{\"name\":\"nonpayment\",\"value\":\"test\"},{\"name\":\"contact_us\",\"value\":\"18001209737\"},{\"name\":\"string\",\"value\":\"string\"},{\"name\":\"oldbillplan\",\"value\":\"Essential\"},{\"name\":\"newbillplan\",\"value\":\"Premium\"},{\"name\":\"date\",\"value\":\"28 October 2024 15:58\"},{\"name\":\"issueid\",\"value\":\"SRV772061\"},{\"name\":\"date_time\",\"value\":\"January 2nd, 2025, at 6:00 AM\"}],\"optedIn\":false,\"isDeleted\":false,\"lastUpdated\":\"2024-12-30T06:05:18.678Z\",\"allowBroadcast\":true,\"allowSMS\":true,\"teamIds\":[\"616d568542145e55e8a35002\",\"617fea98c444ec683dff5ce4\",\"617fea9fc444ec683dff5cee\",\"62667701f26ee8a4d59e80a0\",\"663e04436b0153805b0a5b66\"],\"isInFlow\":false,\"isInTestFlow\":false,\"lastFlowId\":null,\"currentFlowNodeId\":null,\"selectedHubspotId\":null,\"channelId\":null,\"displayId\":null,\"contactLinkId\":null,\"waChannelPhone\":null,\"igPhoneSource\":0,\"mgPhoneSource\":0,\"tagName\":null,\"messengerPageName\":\"\"},\"model\":{\"ids\":[\"6594ed18eb51d6789a476eaf\"]},\"validWhatsAppNumber\":true}","StatusCode":200,"IsSuccessStatusCode":true,"IsSuccessful":true,"StatusDescription":"OK","RawBytes":"eyJyZXN1bHQiOnRydWUsInBob25lX251bWJlciI6IjkxNzYyNzk0Mjk0MyIsInRlbXBsYXRlX25hbWUiOiJwcmVyYWlzZV9zciIsInBhcmFtZXRlcmVzIjpbeyJuYW1lIjoidXNlcmlkIiwidmFsdWUiOiJETVAtU0NMWDY4NTQifSx7Im5hbWUiOiJpc3N1ZWlkIiwidmFsdWUiOiJTUlY3Nzg3NCJ9LHsibmFtZSI6Im5hbWUiLCJ2YWx1ZSI6IlMgU2FuZ3RpIEtvbnlhayJ9XSwiY29udGFjdCI6eyJpZCI6IjY1OTRlZDE4ZWI1MWQ2Nzg5YTQ3NmVhZiIsInRlbmFudElkIjoiNTcxNSIsIndBaWQiOiI5MTc2Mjc5NDI5NDMiLCJmaXJzdE5hbWUiOiJhZHZlbnRfY2hyaXN0bWFzMjQiLCJmdWxsTmFtZSI6ImFkdmVudF9jaHJpc3RtYXMyNCIsInBob25lIjoiOTE3NjI3OTQyOTQzIiwic291cmNlIjpudWxsLCJjb250YWN0U3RhdHVzIjoiVkFMSUQiLCJwaG90byI6bnVsbCwiY3JlYXRlZCI6Ikphbi0wMy0yMDI0IiwiY3VzdG9tUGFyYW1zIjpbeyJuYW1lIjoibmFtZSIsInZhbHVlIjoiYWR2ZW50X2NocmlzdG1hczI0In0seyJuYW1lIjoicGhvbmUiLCJ2YWx1ZSI6IjkxNzYyNzk0Mjk0MyJ9LHsibmFtZSI6ImFsbG93YnJvYWRjYXN0IiwidmFsdWUiOiJUUlVFIn0seyJuYW1lIjoiYWxsb3dzbXMiLCJ2YWx1ZSI6IlRSVUUifSx7Im5hbWUiOiJ0aWNrZXRfaWQiLCJ2YWx1ZSI6InRlc3QifSx7Im5hbWUiOiJtb250aF95ZWFyIiwidmFsdWUiOiJqYW51YXJ5IDIwMjQifSx7Im5hbWUiOiJ1c2VyaWQiLCJ2YWx1ZSI6IkxLQi1TQ0xYMTEwOSJ9LHsibmFtZSI6ImR1ZV9kYXRlIiwidmFsdWUiOiIyMHRoIGphbiJ9LHsibmFtZSI6ImxhdGVfcGF5X21lc3NhZ2UiLCJ2YWx1ZSI6InVuaW50ZXJydXB0ZWQgc2VydmljZSBkaXNjb25uZWN0aW9uIn0seyJuYW1lIjoicXJfbGluayIsInZhbHVlIjoiaHR0cHM6Ly9teWFjY291bnQuc3ltYmlvc2Jyb2FkYmFuZC5uZXQvcG9ydGFsL1FSL0phbnVhcnlfMjAyNC9RUkxLQi1TQ0xYMTEwOV9MS0IxMDEzODMyMDI0MDEwMzAyMzE0OC5qcGVnIn0seyJuYW1lIjoiYW1vdW50IiwidmFsdWUiOiIyMDAwIn0seyJuYW1lIjoic3VwcG9ydF9uYW1lIiwidmFsdWUiOiJOZXR3b3JrIFRlYW0ifSx7Im5hbWUiOiJjYWxsaW5nX251bWJlciIsInZhbHVlIjoiOTg2MjI1NzQzNyJ9LHsibmFtZSI6Imluc3RhbGxhdGlvbl9hZGRyZXNzIiwidmFsdWUiOiJUZXN0In0seyJuYW1lIjoiaXNzdWVfY2F0ZWdvcnkiLCJ2YWx1ZSI6IkRldmljZSBkYW1hZ2UifSx7Im5hbWUiOiJyZW1hcmtzIiwidmFsdWUiOiJ0ZXN0MiJ9LHsibmFtZSI6InNyX3JhaXNlZF9kYXRldGltZSIsInZhbHVlIjoiVHVlLCAwOSBBcHIuIDQ6MDYgUE0ifSx7Im5hbWUiOiJ1c2VyIiwidmFsdWUiOiJMTDEwMCJ9LHsibmFtZSI6InRpY2tldG5vIiwidmFsdWUiOiJMTFNSMTAwMDgifSx7Im5hbWUiOiJkYXRldGltZSIsInZhbHVlIjoiMjAyNC0wNC0yMyAyOjEyOjAwIEFNIn0seyJuYW1lIjoibW9iaWxlIiwidmFsdWUiOiI5ODYyMjU3NDM3In0seyJuYW1lIjoiYWRkcmVzcyIsInZhbHVlIjoiVGVzdCJ9LHsibmFtZSI6ImRvd25fcmVhc29uIiwidmFsdWUiOiIuIn0seyJuYW1lIjoiZXN0b3JlX2VzdGltYXRlZF90aW1lIiwidmFsdWUiOiJFc3RpbWF0ZWQgUmVzdG9yZSBUaW1lOiA2IFBNIDEwIE1heSJ9LHsibmFtZSI6InVzZXJuYW1lIiwidmFsdWUiOiJpbm9mYzEwMDcifSx7Im5hbWUiOiJmcmVlcGxhbm1lc3NhZ2UiLCJ2YWx1ZSI6IllvdXIgMSBtb250aCAoMzAgZGF5cykgZnJlZSBwZXJpb2Qgc3RhcnRzIGZyb20gMjAgQXVndXN0IDIwMjQgYW5kIGVuZHMgb24gMTggU2VwdGVtYmVyIDIwMjQuIn0seyJuYW1lIjoiZW1haWxpZCIsInZhbHVlIjoicmpyYWhvb2wwMDdAZ21haWwuY29tIn0seyJuYW1lIjoicXJsaW5rIiwidmFsdWUiOiJodHRwczovL2Nkbi5zeW1iaW9zLmluL0RZTkFNSUNRUlMvU2VwdGVtYmVyXzIwMjQvUVJETVAtU0NMWDM3NDlfMzAxLTY4NjU3NjIwMjQwOTA1MTAyNTI0LmpwZWcifSx7Im5hbWUiOiJub25wYXltZW50IiwidmFsdWUiOiJ0ZXN0In0seyJuYW1lIjoiY29udGFjdF91cyIsInZhbHVlIjoiMTgwMDEyMDk3MzcifSx7Im5hbWUiOiJzdHJpbmciLCJ2YWx1ZSI6InN0cmluZyJ9LHsibmFtZSI6Im9sZGJpbGxwbGFuIiwidmFsdWUiOiJFc3NlbnRpYWwifSx7Im5hbWUiOiJuZXdiaWxscGxhbiIsInZhbHVlIjoiUHJlbWl1bSJ9LHsibmFtZSI6ImRhdGUiLCJ2YWx1ZSI6IjI4IE9jdG9iZXIgMjAyNCAxNTo1OCJ9LHsibmFtZSI6Imlzc3VlaWQiLCJ2YWx1ZSI6IlNSVjc3MjA2MSJ9LHsibmFtZSI6ImRhdGVfdGltZSIsInZhbHVlIjoiSmFudWFyeSAybmQsIDIwMjUsIGF0IDY6MDAgQU0ifV0sIm9wdGVkSW4iOmZhbHNlLCJpc0RlbGV0ZWQiOmZhbHNlLCJsYXN0VXBkYXRlZCI6IjIwMjQtMTItMzBUMDY6MDU6MTguNjc4WiIsImFsbG93QnJvYWRjYXN0Ijp0cnVlLCJhbGxvd1NNUyI6dHJ1ZSwidGVhbUlkcyI6WyI2MTZkNTY4NTQyMTQ1ZTU1ZThhMzUwMDIiLCI2MTdmZWE5OGM0NDRlYzY4M2RmZjVjZTQiLCI2MTdmZWE5ZmM0NDRlYzY4M2RmZjVjZWUiLCI2MjY2NzcwMWYyNmVlOGE0ZDU5ZTgwYTAiLCI2NjNlMDQ0MzZiMDE1MzgwNWIwYTViNjYiXSwiaXNJbkZsb3ciOmZhbHNlLCJpc0luVGVzdEZsb3ciOmZhbHNlLCJsYXN0Rmxvd0lkIjpudWxsLCJjdXJyZW50Rmxvd05vZGVJZCI6bnVsbCwic2VsZWN0ZWRIdWJzcG90SWQiOm51bGwsImNoYW5uZWxJZCI6bnVsbCwiZGlzcGxheUlkIjpudWxsLCJjb250YWN0TGlua0lkIjpudWxsLCJ3YUNoYW5uZWxQaG9uZSI6bnVsbCwiaWdQaG9uZVNvdXJjZSI6MCwibWdQaG9uZVNvdXJjZSI6MCwidGFnTmFtZSI6bnVsbCwibWVzc2VuZ2VyUGFnZU5hbWUiOiIifSwibW9kZWwiOnsiaWRzIjpbIjY1OTRlZDE4ZWI1MWQ2Nzg5YTQ3NmVhZiJdfSwidmFsaWRXaGF0c0FwcE51bWJlciI6dHJ1ZX0=","ResponseUri":"https://live-mt-server.wati.io/5715/api/v1/sendTemplateMessage?whatsappNumber=917627942943","Server":"cloudflare","Cookies":[],"Headers":[{"Name":"Date","Value":"Tue, 11 Feb 2025 04:28:23 GMT","Type":2,"Encode":false,"ContentType":{"Value":"text/plain","AsMediaTypeHeaderValue":{"CharSet":null,"Parameters":[],"MediaType":"text/plain"}},{"Name":"Transfer-Encoding","Value":"chunked","Type":2,"Encode":false,"ContentType":{"Value":"text/plain","AsMediaTypeHeaderValue":{"CharSet":null,"Parameters":[],"MediaType":"text/plain"}},{"Name":"Connection","Value":"keep-alive","Type":2,"Encode":false,"ContentType":{"Value":"text/plain","AsMediaTypeHeaderValue":{"CharSet":null,"Parameters":[],"MediaType":"text/plain"}},{"Name":"Vary","Value":"Accept-Encoding","Type":2,"Encode":false,"ContentType":{"Value":"text/plain","AsMediaTypeHeaderValue":{"CharSet":null,"Parameters":[],"MediaType":"text/plain"}},{"Name":"cf-cache-status","Value":"DYNAMIC","Type":2,"Encode":false,"ContentType":{"Value":"text/plain","AsMediaTypeHeaderValue":{"CharSet":null,"Parameters":[],"MediaType":"text/plain"}},{"Name":"Server","Value":"cloudflare","Type":2,"Encode":false,"ContentType":{"Value":"text/plain","AsMediaTypeHeaderValue":{"CharSet":null,"Parameters":[],"MediaType":"text/plain"}},{"Name":"CF-RAY","Value":"910197868de73ac8-BOM","Type":2,"Encode":false,"ContentType":{"Value":"text/plain","AsMediaTypeHeaderValue":{"CharSet":null,"Parameters":[],"MediaType":"text/plain"}}],"ContentHeaders":[{"Name":"Content-Type","Value":"application/json; charset=utf-8","Type":2,"Encode":false,"ContentType":{"Value":"text/plain","AsMediaTypeHeaderValue":{"CharSet":null,"Parameters":[],"MediaType":"text/plain"}}],"ResponseStatus":1,"ErrorMessage":null,"ErrorException":null,"Version":"1.1","RootElement":null}
+2025-02-11 09:58:26 [Information] Notifications Sent Successfully
+2025-02-11 09:58:26 [Debug] '"ApplicationDBContext"' disposed.
+2025-02-11 09:58:26 [Debug] '"APPLE_MULTILOCATIONSContext"' disposed.

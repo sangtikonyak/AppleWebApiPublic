@@ -1,0 +1,64 @@
+2025-10-23 17:28:20 [Debug] Registered model binder providers, in the following order: ["Microsoft.AspNetCore.Mvc.ModelBinding.Binders.BinderTypeModelBinderProvider", "Microsoft.AspNetCore.Mvc.ModelBinding.Binders.ServicesModelBinderProvider", "Microsoft.AspNetCore.Mvc.ModelBinding.Binders.BodyModelBinderProvider", "Microsoft.AspNetCore.Mvc.ModelBinding.Binders.HeaderModelBinderProvider", "Microsoft.AspNetCore.Mvc.ModelBinding.Binders.FloatingPointTypeModelBinderProvider", "Microsoft.AspNetCore.Mvc.ModelBinding.Binders.EnumTypeModelBinderProvider", "Microsoft.AspNetCore.Mvc.ModelBinding.Binders.DateTimeModelBinderProvider", "Microsoft.AspNetCore.Mvc.ModelBinding.Binders.SimpleTypeModelBinderProvider", "Microsoft.AspNetCore.Mvc.ModelBinding.Binders.CancellationTokenModelBinderProvider", "Microsoft.AspNetCore.Mvc.ModelBinding.Binders.ByteArrayModelBinderProvider", "Microsoft.AspNetCore.Mvc.ModelBinding.Binders.FormFileModelBinderProvider", "Microsoft.AspNetCore.Mvc.ModelBinding.Binders.FormCollectionModelBinderProvider", "Microsoft.AspNetCore.Mvc.ModelBinding.Binders.KeyValuePairModelBinderProvider", "Microsoft.AspNetCore.Mvc.ModelBinding.Binders.DictionaryModelBinderProvider", "Microsoft.AspNetCore.Mvc.ModelBinding.Binders.ArrayModelBinderProvider", "Microsoft.AspNetCore.Mvc.ModelBinding.Binders.CollectionModelBinderProvider", "Microsoft.AspNetCore.Mvc.ModelBinding.Binders.ComplexObjectModelBinderProvider"]
+2025-10-23 17:28:20 [Debug] Hosting starting
+2025-10-23 17:28:20 [Information] User profile is available. Using '"C:\Users\Symbios\AppData\Local\ASP.NET\DataProtection-Keys"' as key repository and Windows DPAPI to encrypt keys at rest.
+2025-10-23 17:28:20 [Debug] Reading data from file '"C:\Users\Symbios\AppData\Local\ASP.NET\DataProtection-Keys\key-64bc0f6e-5db9-4477-9449-7e5024137dc1.xml"'.
+2025-10-23 17:28:20 [Debug] Reading data from file '"C:\Users\Symbios\AppData\Local\ASP.NET\DataProtection-Keys\key-c3e730c3-0386-4715-a6cd-3669e39caa9f.xml"'.
+2025-10-23 17:28:20 [Debug] Reading data from file '"C:\Users\Symbios\AppData\Local\ASP.NET\DataProtection-Keys\key-c8080aec-540a-4794-8f5e-a6e4aee82e79.xml"'.
+2025-10-23 17:28:20 [Debug] Reading data from file '"C:\Users\Symbios\AppData\Local\ASP.NET\DataProtection-Keys\key-de31df2a-cbfe-400c-a3cd-5d390904cfcb.xml"'.
+2025-10-23 17:28:20 [Debug] Reading data from file '"C:\Users\Symbios\AppData\Local\ASP.NET\DataProtection-Keys\key-e179bf94-bb6e-4690-b010-e2ff1ca923fd.xml"'.
+2025-10-23 17:28:20 [Debug] Found key {64bc0f6e-5db9-4477-9449-7e5024137dc1}.
+2025-10-23 17:28:20 [Debug] Found key {c3e730c3-0386-4715-a6cd-3669e39caa9f}.
+2025-10-23 17:28:20 [Debug] Found key {c8080aec-540a-4794-8f5e-a6e4aee82e79}.
+2025-10-23 17:28:20 [Debug] Found key {de31df2a-cbfe-400c-a3cd-5d390904cfcb}.
+2025-10-23 17:28:20 [Debug] Found key {e179bf94-bb6e-4690-b010-e2ff1ca923fd}.
+2025-10-23 17:28:20 [Debug] Considering key {c8080aec-540a-4794-8f5e-a6e4aee82e79} with expiration date 2026-01-21 07:56:21Z as default key.
+2025-10-23 17:28:20 [Debug] Forwarded activator type request from "Microsoft.AspNetCore.DataProtection.XmlEncryption.DpapiXmlDecryptor, Microsoft.AspNetCore.DataProtection, Version=6.0.0.0, Culture=neutral, PublicKeyToken=adb9793829ddae60" to "Microsoft.AspNetCore.DataProtection.XmlEncryption.DpapiXmlDecryptor, Microsoft.AspNetCore.DataProtection, Culture=neutral, PublicKeyToken=adb9793829ddae60"
+2025-10-23 17:28:20 [Debug] Decrypting secret element using Windows DPAPI.
+2025-10-23 17:28:20 [Debug] Forwarded activator type request from "Microsoft.AspNetCore.DataProtection.AuthenticatedEncryption.ConfigurationModel.AuthenticatedEncryptorDescriptorDeserializer, Microsoft.AspNetCore.DataProtection, Version=6.0.0.0, Culture=neutral, PublicKeyToken=adb9793829ddae60" to "Microsoft.AspNetCore.DataProtection.AuthenticatedEncryption.ConfigurationModel.AuthenticatedEncryptorDescriptorDeserializer, Microsoft.AspNetCore.DataProtection, Culture=neutral, PublicKeyToken=adb9793829ddae60"
+2025-10-23 17:28:20 [Debug] Opening CNG algorithm '"AES"' from provider 'null' with chaining mode CBC.
+2025-10-23 17:28:20 [Debug] Opening CNG algorithm '"SHA256"' from provider 'null' with HMAC.
+2025-10-23 17:28:20 [Debug] Using key {c8080aec-540a-4794-8f5e-a6e4aee82e79} as the default key.
+2025-10-23 17:28:20 [Debug] Key ring with default key {c8080aec-540a-4794-8f5e-a6e4aee82e79} was loaded during application startup.
+2025-10-23 17:28:20 [Debug] Middleware loaded
+2025-10-23 17:28:20 [Debug] Middleware loaded. Script "/_framework/aspnetcore-browser-refresh.js" ("16525" B).
+2025-10-23 17:28:20 [Debug] Middleware loaded. Script "/_framework/blazor-hotreload.js" ("799" B).
+2025-10-23 17:28:20 [Debug] Middleware loaded: DOTNET_MODIFIABLE_ASSEMBLIES="debug", __ASPNETCORE_BROWSER_TOOLS="true"
+2025-10-23 17:28:21 [Information] Now listening on: "http://localhost:8000"
+2025-10-23 17:28:21 [Debug] Loaded hosting startup assembly "SymBiosBroadbandAPI2"
+2025-10-23 17:28:21 [Debug] Loaded hosting startup assembly "Microsoft.WebTools.ApiEndpointDiscovery"
+2025-10-23 17:28:21 [Debug] Loaded hosting startup assembly "Microsoft.AspNetCore.Watch.BrowserRefresh"
+2025-10-23 17:28:21 [Debug] Loaded hosting startup assembly "Microsoft.WebTools.BrowserLink.Net"
+2025-10-23 17:28:21 [Information] Application started. Press Ctrl+C to shut down.
+2025-10-23 17:28:21 [Information] Hosting environment: "Development"
+2025-10-23 17:28:21 [Information] Content root path: "D:\SymBios Office Project\AppleWebAPIs\Apple_SymBiosBroadbandAPI\"
+2025-10-23 17:28:21 [Debug] Hosting started
+2025-10-23 17:32:05 [Debug] Connection id ""0HNGI5FTSBEIA"" accepted.
+2025-10-23 17:32:05 [Debug] Connection id ""0HNGI5FTSBEIB"" accepted.
+2025-10-23 17:32:05 [Debug] Connection id ""0HNGI5FTSBEIA"" started.
+2025-10-23 17:32:05 [Debug] Connection id ""0HNGI5FTSBEIB"" started.
+2025-10-23 17:32:05 [Information] Request starting HTTP/1.1 GET http://localhost:8000/swagger/index.html - -
+2025-10-23 17:32:05 [Debug] Wildcard detected, all requests with hosts will be allowed.
+2025-10-23 17:32:05 [Debug] Response markup is scheduled to include Browser Link script injection.
+2025-10-23 17:32:05 [Debug] Response markup is scheduled to include browser refresh script injection.
+2025-10-23 17:32:05 [Debug] Response markup was updated to include Browser Link script injection.
+2025-10-23 17:32:05 [Debug] Response markup was updated to include browser refresh script injection.
+2025-10-23 17:32:05 [Debug] Connection id ""0HNGI5FTSBEIA"" completed keep alive response.
+2025-10-23 17:32:05 [Information] Request starting HTTP/1.1 GET http://localhost:8000/_vs/browserLink - -
+2025-10-23 17:32:05 [Information] Request finished HTTP/1.1 GET http://localhost:8000/swagger/index.html - - - 200 - text/html;charset=utf-8 369.7194ms
+2025-10-23 17:32:05 [Information] Request starting HTTP/1.1 GET http://localhost:8000/_framework/aspnetcore-browser-refresh.js - -
+2025-10-23 17:32:05 [Debug] Script injected: "/_framework/aspnetcore-browser-refresh.js"
+2025-10-23 17:32:05 [Debug] Connection id ""0HNGI5FTSBEIA"" completed keep alive response.
+2025-10-23 17:32:05 [Information] Request finished HTTP/1.1 GET http://localhost:8000/_framework/aspnetcore-browser-refresh.js - - - 200 16525 application/javascript;+charset=utf-8 3.8768ms
+2025-10-23 17:32:05 [Debug] Connection id ""0HNGI5FTSBEIB"" completed keep alive response.
+2025-10-23 17:32:05 [Information] Request finished HTTP/1.1 GET http://localhost:8000/_vs/browserLink - - - 200 - text/javascript;+charset=UTF-8 111.8657ms
+2025-10-23 17:32:05 [Information] Request starting HTTP/1.1 GET http://localhost:8000/swagger/v1/swagger.json - -
+2025-10-23 17:32:05 [Debug] Connection id ""0HNGI5FTSBEIB"" completed keep alive response.
+2025-10-23 17:32:05 [Information] Request finished HTTP/1.1 GET http://localhost:8000/swagger/v1/swagger.json - - - 200 - application/json;charset=utf-8 22.7830ms
+2025-10-23 17:37:06 [Debug] Connection id ""0HNGI5FTSBEIA"" received FIN.
+2025-10-23 17:37:06 [Debug] Connection id ""0HNGI5FTSBEIB"" received FIN.
+2025-10-23 17:37:06 [Debug] Connection id ""0HNGI5FTSBEIB"" sending FIN because: ""The Socket transport's send loop completed gracefully.""
+2025-10-23 17:37:06 [Debug] Connection id ""0HNGI5FTSBEIA"" disconnecting.
+2025-10-23 17:37:06 [Debug] Connection id ""0HNGI5FTSBEIB"" disconnecting.
+2025-10-23 17:37:06 [Debug] Connection id ""0HNGI5FTSBEIA"" sending FIN because: ""The Socket transport's send loop completed gracefully.""
+2025-10-23 17:37:06 [Debug] Connection id ""0HNGI5FTSBEIB"" stopped.
+2025-10-23 17:37:06 [Debug] Connection id ""0HNGI5FTSBEIA"" stopped.

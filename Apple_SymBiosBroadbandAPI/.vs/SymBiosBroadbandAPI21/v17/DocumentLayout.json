@@ -1,0 +1,295 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\SymBios Office Project\\AppleWebAPIs\\Apple_SymBiosBroadbandAPI\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{52887FD6-DAF7-4208-B8E5-DFE6768EA1A0}|SymBiosBroadbandAPI2.csproj|d:\\symbios office project\\applewebapis\\apple_symbiosbroadbandapi\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{52887FD6-DAF7-4208-B8E5-DFE6768EA1A0}|SymBiosBroadbandAPI2.csproj|solutionrelative:controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{52887FD6-DAF7-4208-B8E5-DFE6768EA1A0}|SymBiosBroadbandAPI2.csproj|d:\\symbios office project\\applewebapis\\apple_symbiosbroadbandapi\\repository\\paymentservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{52887FD6-DAF7-4208-B8E5-DFE6768EA1A0}|SymBiosBroadbandAPI2.csproj|solutionrelative:repository\\paymentservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{52887FD6-DAF7-4208-B8E5-DFE6768EA1A0}|SymBiosBroadbandAPI2.csproj|d:\\symbios office project\\applewebapis\\apple_symbiosbroadbandapi\\repository\\adminservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{52887FD6-DAF7-4208-B8E5-DFE6768EA1A0}|SymBiosBroadbandAPI2.csproj|solutionrelative:repository\\adminservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{52887FD6-DAF7-4208-B8E5-DFE6768EA1A0}|SymBiosBroadbandAPI2.csproj|d:\\symbios office project\\applewebapis\\apple_symbiosbroadbandapi\\controllers\\usercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{52887FD6-DAF7-4208-B8E5-DFE6768EA1A0}|SymBiosBroadbandAPI2.csproj|solutionrelative:controllers\\usercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{52887FD6-DAF7-4208-B8E5-DFE6768EA1A0}|SymBiosBroadbandAPI2.csproj|d:\\symbios office project\\applewebapis\\apple_symbiosbroadbandapi\\repository\\iuserserviceimpl.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{52887FD6-DAF7-4208-B8E5-DFE6768EA1A0}|SymBiosBroadbandAPI2.csproj|solutionrelative:repository\\iuserserviceimpl.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{52887FD6-DAF7-4208-B8E5-DFE6768EA1A0}|SymBiosBroadbandAPI2.csproj|d:\\symbios office project\\applewebapis\\apple_symbiosbroadbandapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{52887FD6-DAF7-4208-B8E5-DFE6768EA1A0}|SymBiosBroadbandAPI2.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{52887FD6-DAF7-4208-B8E5-DFE6768EA1A0}|SymBiosBroadbandAPI2.csproj|d:\\symbios office project\\applewebapis\\apple_symbiosbroadbandapi\\controllers\\pushnotificationcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{52887FD6-DAF7-4208-B8E5-DFE6768EA1A0}|SymBiosBroadbandAPI2.csproj|solutionrelative:controllers\\pushnotificationcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{52887FD6-DAF7-4208-B8E5-DFE6768EA1A0}|SymBiosBroadbandAPI2.csproj|d:\\symbios office project\\applewebapis\\apple_symbiosbroadbandapi\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{52887FD6-DAF7-4208-B8E5-DFE6768EA1A0}|SymBiosBroadbandAPI2.csproj|solutionrelative:properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{52887FD6-DAF7-4208-B8E5-DFE6768EA1A0}|SymBiosBroadbandAPI2.csproj|d:\\symbios office project\\applewebapis\\apple_symbiosbroadbandapi\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{52887FD6-DAF7-4208-B8E5-DFE6768EA1A0}|SymBiosBroadbandAPI2.csproj|solutionrelative:appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{52887FD6-DAF7-4208-B8E5-DFE6768EA1A0}|SymBiosBroadbandAPI2.csproj|d:\\symbios office project\\applewebapis\\apple_symbiosbroadbandapi\\repository\\iuserservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{52887FD6-DAF7-4208-B8E5-DFE6768EA1A0}|SymBiosBroadbandAPI2.csproj|solutionrelative:repository\\iuserservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{52887FD6-DAF7-4208-B8E5-DFE6768EA1A0}|SymBiosBroadbandAPI2.csproj|d:\\symbios office project\\applewebapis\\apple_symbiosbroadbandapi\\config\\errorhandlermiddleware.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{52887FD6-DAF7-4208-B8E5-DFE6768EA1A0}|SymBiosBroadbandAPI2.csproj|solutionrelative:config\\errorhandlermiddleware.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{52887FD6-DAF7-4208-B8E5-DFE6768EA1A0}|SymBiosBroadbandAPI2.csproj|d:\\symbios office project\\applewebapis\\apple_symbiosbroadbandapi\\utility\\billpayment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{52887FD6-DAF7-4208-B8E5-DFE6768EA1A0}|SymBiosBroadbandAPI2.csproj|solutionrelative:utility\\billpayment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{52887FD6-DAF7-4208-B8E5-DFE6768EA1A0}|SymBiosBroadbandAPI2.csproj|d:\\symbios office project\\applewebapis\\apple_symbiosbroadbandapi\\controllers\\admincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{52887FD6-DAF7-4208-B8E5-DFE6768EA1A0}|SymBiosBroadbandAPI2.csproj|solutionrelative:controllers\\admincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{52887FD6-DAF7-4208-B8E5-DFE6768EA1A0}|SymBiosBroadbandAPI2.csproj|d:\\symbios office project\\applewebapis\\apple_symbiosbroadbandapi\\utility\\24onlineservices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{52887FD6-DAF7-4208-B8E5-DFE6768EA1A0}|SymBiosBroadbandAPI2.csproj|solutionrelative:utility\\24onlineservices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{52887FD6-DAF7-4208-B8E5-DFE6768EA1A0}|SymBiosBroadbandAPI2.csproj|d:\\symbios office project\\applewebapis\\apple_symbiosbroadbandapi\\config\\unitofwork.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{52887FD6-DAF7-4208-B8E5-DFE6768EA1A0}|SymBiosBroadbandAPI2.csproj|solutionrelative:config\\unitofwork.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{52887FD6-DAF7-4208-B8E5-DFE6768EA1A0}|SymBiosBroadbandAPI2.csproj|d:\\symbios office project\\applewebapis\\apple_symbiosbroadbandapi\\utility\\messagingutility.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{52887FD6-DAF7-4208-B8E5-DFE6768EA1A0}|SymBiosBroadbandAPI2.csproj|solutionrelative:utility\\messagingutility.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{52887FD6-DAF7-4208-B8E5-DFE6768EA1A0}|SymBiosBroadbandAPI2.csproj|d:\\symbios office project\\applewebapis\\apple_symbiosbroadbandapi\\controllers\\paymentcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{52887FD6-DAF7-4208-B8E5-DFE6768EA1A0}|SymBiosBroadbandAPI2.csproj|solutionrelative:controllers\\paymentcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 100,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "PushNotificationController.cs",
+              "DocumentMoniker": "D:\\SymBios Office Project\\AppleWebAPIs\\Apple_SymBiosBroadbandAPI\\Controllers\\PushNotificationController.cs",
+              "RelativeDocumentMoniker": "Controllers\\PushNotificationController.cs",
+              "ToolTip": "D:\\SymBios Office Project\\AppleWebAPIs\\Apple_SymBiosBroadbandAPI\\Controllers\\PushNotificationController.cs",
+              "RelativeToolTip": "Controllers\\PushNotificationController.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABcAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-23T07:58:30.799Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "AuthController.cs",
+              "DocumentMoniker": "D:\\SymBios Office Project\\AppleWebAPIs\\Apple_SymBiosBroadbandAPI\\Controllers\\AuthController.cs",
+              "RelativeDocumentMoniker": "Controllers\\AuthController.cs",
+              "ToolTip": "D:\\SymBios Office Project\\AppleWebAPIs\\Apple_SymBiosBroadbandAPI\\Controllers\\AuthController.cs",
+              "RelativeToolTip": "Controllers\\AuthController.cs",
+              "ViewState": "AgIAAJEAAAAAAAAAAAAkwHIAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-10T10:53:48.862Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "PaymentService.cs",
+              "DocumentMoniker": "D:\\SymBios Office Project\\AppleWebAPIs\\Apple_SymBiosBroadbandAPI\\Repository\\PaymentService.cs",
+              "RelativeDocumentMoniker": "Repository\\PaymentService.cs",
+              "ToolTip": "D:\\SymBios Office Project\\AppleWebAPIs\\Apple_SymBiosBroadbandAPI\\Repository\\PaymentService.cs",
+              "RelativeToolTip": "Repository\\PaymentService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAFoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-10T10:42:59.025Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "AdminService.cs",
+              "DocumentMoniker": "D:\\SymBios Office Project\\AppleWebAPIs\\Apple_SymBiosBroadbandAPI\\Repository\\AdminService.cs",
+              "RelativeDocumentMoniker": "Repository\\AdminService.cs",
+              "ToolTip": "D:\\SymBios Office Project\\AppleWebAPIs\\Apple_SymBiosBroadbandAPI\\Repository\\AdminService.cs",
+              "RelativeToolTip": "Repository\\AdminService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACUAAABAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-10T10:42:50.598Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\SymBios Office Project\\AppleWebAPIs\\Apple_SymBiosBroadbandAPI\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "D:\\SymBios Office Project\\AppleWebAPIs\\Apple_SymBiosBroadbandAPI\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAI0AAAAAAAAAAAAAAKAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-12T09:15:41.987Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "IUserServiceImpl.cs",
+              "DocumentMoniker": "D:\\SymBios Office Project\\AppleWebAPIs\\Apple_SymBiosBroadbandAPI\\Repository\\IUserServiceImpl.cs",
+              "RelativeDocumentMoniker": "Repository\\IUserServiceImpl.cs",
+              "ToolTip": "D:\\SymBios Office Project\\AppleWebAPIs\\Apple_SymBiosBroadbandAPI\\Repository\\IUserServiceImpl.cs",
+              "RelativeToolTip": "Repository\\IUserServiceImpl.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-12T11:17:26.21Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "UserController.cs",
+              "DocumentMoniker": "D:\\SymBios Office Project\\AppleWebAPIs\\Apple_SymBiosBroadbandAPI\\Controllers\\UserController.cs",
+              "RelativeDocumentMoniker": "Controllers\\UserController.cs",
+              "ToolTip": "D:\\SymBios Office Project\\AppleWebAPIs\\Apple_SymBiosBroadbandAPI\\Controllers\\UserController.cs",
+              "RelativeToolTip": "Controllers\\UserController.cs",
+              "ViewState": "AgIAAHAAAAAAAAAAAAAkwC8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-12T09:12:30.86Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "D:\\SymBios Office Project\\AppleWebAPIs\\Apple_SymBiosBroadbandAPI\\appsettings.json",
+              "RelativeDocumentMoniker": "appsettings.json",
+              "ToolTip": "D:\\SymBios Office Project\\AppleWebAPIs\\Apple_SymBiosBroadbandAPI\\appsettings.json",
+              "RelativeToolTip": "appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-06-24T09:28:51.218Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "PaymentController.cs",
+              "DocumentMoniker": "D:\\SymBios Office Project\\AppleWebAPIs\\Apple_SymBiosBroadbandAPI\\Controllers\\PaymentController.cs",
+              "RelativeDocumentMoniker": "Controllers\\PaymentController.cs",
+              "ToolTip": "D:\\SymBios Office Project\\AppleWebAPIs\\Apple_SymBiosBroadbandAPI\\Controllers\\PaymentController.cs",
+              "RelativeToolTip": "Controllers\\PaymentController.cs",
+              "ViewState": "AQIAAHoAAAAAAAAAAAAgwJcAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-10T10:54:42.499Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "BillPayment.cs",
+              "DocumentMoniker": "D:\\SymBios Office Project\\AppleWebAPIs\\Apple_SymBiosBroadbandAPI\\Utility\\BillPayment.cs",
+              "RelativeDocumentMoniker": "Utility\\BillPayment.cs",
+              "ToolTip": "D:\\SymBios Office Project\\AppleWebAPIs\\Apple_SymBiosBroadbandAPI\\Utility\\BillPayment.cs",
+              "RelativeToolTip": "Utility\\BillPayment.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-19T08:34:51.533Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "D:\\SymBios Office Project\\AppleWebAPIs\\Apple_SymBiosBroadbandAPI\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "Properties\\launchSettings.json",
+              "ToolTip": "D:\\SymBios Office Project\\AppleWebAPIs\\Apple_SymBiosBroadbandAPI\\Properties\\launchSettings.json",
+              "RelativeToolTip": "Properties\\launchSettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB0AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-06-24T11:07:08.246Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "IUserService.cs",
+              "DocumentMoniker": "D:\\SymBios Office Project\\AppleWebAPIs\\Apple_SymBiosBroadbandAPI\\Repository\\IUserService.cs",
+              "RelativeDocumentMoniker": "Repository\\IUserService.cs",
+              "ToolTip": "D:\\SymBios Office Project\\AppleWebAPIs\\Apple_SymBiosBroadbandAPI\\Repository\\IUserService.cs",
+              "RelativeToolTip": "Repository\\IUserService.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAIA6wBUAAABYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-21T11:57:00.074Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "UnitOfWork.cs",
+              "DocumentMoniker": "D:\\SymBios Office Project\\AppleWebAPIs\\Apple_SymBiosBroadbandAPI\\Config\\UnitOfWork.cs",
+              "RelativeDocumentMoniker": "Config\\UnitOfWork.cs",
+              "ToolTip": "D:\\SymBios Office Project\\AppleWebAPIs\\Apple_SymBiosBroadbandAPI\\Config\\UnitOfWork.cs",
+              "RelativeToolTip": "Config\\UnitOfWork.cs",
+              "ViewState": "AQIAABoAAAAAAAAAAAAwwEcAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-24T10:54:57.758Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "ErrorHandlerMiddleware.cs",
+              "DocumentMoniker": "D:\\SymBios Office Project\\AppleWebAPIs\\Apple_SymBiosBroadbandAPI\\Config\\ErrorHandlerMiddleware.cs",
+              "RelativeDocumentMoniker": "Config\\ErrorHandlerMiddleware.cs",
+              "ToolTip": "D:\\SymBios Office Project\\AppleWebAPIs\\Apple_SymBiosBroadbandAPI\\Config\\ErrorHandlerMiddleware.cs",
+              "RelativeToolTip": "Config\\ErrorHandlerMiddleware.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-16T05:26:02.422Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "AdminController.cs",
+              "DocumentMoniker": "D:\\SymBios Office Project\\AppleWebAPIs\\Apple_SymBiosBroadbandAPI\\Controllers\\AdminController.cs",
+              "RelativeDocumentMoniker": "Controllers\\AdminController.cs",
+              "ToolTip": "D:\\SymBios Office Project\\AppleWebAPIs\\Apple_SymBiosBroadbandAPI\\Controllers\\AdminController.cs",
+              "RelativeToolTip": "Controllers\\AdminController.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAACYAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-10T10:42:36.774Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "24OnlineServices.cs",
+              "DocumentMoniker": "D:\\SymBios Office Project\\AppleWebAPIs\\Apple_SymBiosBroadbandAPI\\Utility\\24OnlineServices.cs",
+              "RelativeDocumentMoniker": "Utility\\24OnlineServices.cs",
+              "ToolTip": "D:\\SymBios Office Project\\AppleWebAPIs\\Apple_SymBiosBroadbandAPI\\Utility\\24OnlineServices.cs",
+              "RelativeToolTip": "Utility\\24OnlineServices.cs",
+              "ViewState": "AQIAABQAAAAAAAAAAAAAwEoAAAAfAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-14T05:16:42.572Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "MessagingUtility.cs",
+              "DocumentMoniker": "D:\\SymBios Office Project\\AppleWebAPIs\\Apple_SymBiosBroadbandAPI\\Utility\\MessagingUtility.cs",
+              "RelativeDocumentMoniker": "Utility\\MessagingUtility.cs",
+              "ToolTip": "D:\\SymBios Office Project\\AppleWebAPIs\\Apple_SymBiosBroadbandAPI\\Utility\\MessagingUtility.cs",
+              "RelativeToolTip": "Utility\\MessagingUtility.cs",
+              "ViewState": "AQIAAFMAAAAAAAAAAAAgwFoAAAANAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-13T11:23:36.387Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
