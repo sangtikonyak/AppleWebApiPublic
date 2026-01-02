@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Service Request Acknowledgement</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f7f7f7;
+        }
+
+        .email-container {
+            width: 100%;
+            max-width: 600px;
+            margin: 0 auto;
+            background-color: #ffffff;
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+        }
+
+        .header {
+            margin-bottom: 20px;
+        }
+
+        .header img {
+            max-width: 150px;
+            display: block;
+            margin-bottom: 10px;
+        }
+
+        .email-body {
+            font-size: 16px;
+            color: #333333;
+            line-height: 1.6;
+        }
+
+        .email-body p {
+            margin-bottom: 15px;
+        }
+
+        .footer {
+            font-size: 14px;
+            color: #888888;
+            text-align: center;
+            margin-top: 30px;
+        }
+
+        .footer a {
+            color: #4CAF50;
+            text-decoration: none;
+        }
+
+        .cta-button {
+            display: inline-block;
+            background-color: #4CAF50;
+            color: #ffffff;
+            padding: 12px 20px;
+            border-radius: 5px;
+            text-decoration: none;
+            margin-top: 20px;
+            text-align: center;
+        }
+
+        .cta-button:hover {
+            background-color: #45a049;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="email-container">
+        <div class="header">
+            <!-- Logo aligned to the left -->
+            <img src="http://symbiosbroadband.net/wp-content/uploads/2021/05/logo-symb.png" height="50" alt="SymBios">
+        </div>
+
+        <div class="email-body">
+            <p>Dear CustomerCare Team,</p>
+      
+            <h4><strong>#Reference Issue ID : </strong>[issueid]</h4>
+            <p>A user has submitted a new request and it is now in our system. Below are the details:</p>
+    
+            <p><strong>User Details:</strong></p>
+            <ul>
+                <li><strong>Name:</strong> [username]</li>
+                <li><strong>UserID:</strong> [userid]</li>
+            </ul>
+
+            <p> Kindly log in to Apple Billing to retrieve additional information regarding the raised request.</p>
+            <p style="padding-top: 10px;">This email was sent from a no-reply address and cannot accept incoming messages. Kindly do not reply to this email.</p>
+        </div>
+
+        <div class="footer">
+            SymBios Creations Private Limited
+        </div>        
+    </div>
+</body>
+
+</html>
